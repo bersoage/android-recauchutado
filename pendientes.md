@@ -27,7 +27,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] La charla de JustAnotherPlayer tiene que completar su ficha y sus pendientes.
 
 ## FlareBelt
-- [ ] Definir con el usuario qué hace, para qué dispositivo y cómo se relaciona con JustAnotherPlayer.
+- [x] Definir qué hace: biblioteca para Android TV, reproduce con JustAnotherPlayer (2026-12-04).
+- [ ] El usuario carga los 4 secretos de firma en el repo; después se publica la beta 1.
+- [ ] Beta 2: fuentes (USB, TV, SMB) y escaneo con huella.
 - [x] Agregar su `CLAUDE.md` (2026-12-04).
 
 ## General

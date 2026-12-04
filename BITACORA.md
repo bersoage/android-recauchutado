@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-04 · FlareBelt · charla de GestuBernS
+- Se subieron los docs de diseño del usuario y se armó la **beta 1**: esqueleto para Android TV, menú con el control,
+  Ajustes con actualizador desde GitHub y Acerca de con firma. Compila en CI.
+- Firma con keystore propio fuera del repo (secretos de GitHub). Falta que el usuario cargue los secretos para publicar.
+
+## 2026-12-04 · FlareBelt · charla de GestuBernS
 - Se sumó **FlareBelt** al proyecto (biblioteca de películas, series y episodios; repo recién creado). Ficha inicial en `apps/flarebelt.md`.
 - Se agregó su `CLAUDE.md` (después de darle permiso a la app de Claude sobre el repo).
 

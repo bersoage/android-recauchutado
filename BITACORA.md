@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-04 · GestuBernS · charla de Claude (Claude Code)
+- **Video de promoción solo de G2B** (sin Q'App), 34 s, 1920×1080, sin voz: `promo/gestuberns-solo-promo.html`.
+  Escenas: toques que van y vienen → 3 dedos ↑ recientes → 4 dedos • linterna → 2 dedos ↘ launchpad → placas → cierre.
+  La placa "Root o Shizuku" se cambió por "Cada gesto, lo que quieras" (regla 9: no hablar de permisos). Pendiente de visto bueno del usuario.
+- Decisión del usuario: las apps van a ser multi idioma (mínimo inglés, ruso, alemán y chino). Inglés como idioma por defecto.
+
 ## 2026-12-04 · GestuBernS · Codex
 - Se documentó la interfaz elegida de vidrio ahumado con el degradé amarillo a naranja del logo en [la guía de interfaz](apps/gestuberns-interfaz.md).
 

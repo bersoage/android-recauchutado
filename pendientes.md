@@ -16,6 +16,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## Q'App
 - [ ] Aplicar la [especificación pastel vigente](apps/qarentenapp-interfaz.md) a toda la interfaz y adjuntar las capturas de verificación.
+- [x] Implementar la [interfaz compacta aprobada](apps/qarentenapp-interfaz.md): tema, Grupos y panel flotante (beta 24, 2026-12-04).
 - [x] **C.** Grupos siempre en orden alfabético en todos lados y sacar "Subir/Bajar" (hecho por la charla de Q'App, 2026-12-03).
 - [x] **D.** Acerca de con el ícono grande a la derecha (hecho por la charla de Q'App, 2026-12-03).
 - [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).

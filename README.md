@@ -1,6 +1,6 @@
 # Android recauchutado
 
-Memoria compartida del proyecto de **Bernardo Soage (@Sr.BernS) · Corrientes, Argentina**: tres apps de Android que
+Memoria compartida del proyecto de **Bernardo Soage (@Sr.BernS) · Corrientes, Argentina**: cuatro apps de Android que
 reviven (o reemplazan) apps viejas y abandonadas, hechas con charlas de Claude.
 
 | App | Qué hace | Repo | Ficha |
@@ -8,6 +8,7 @@ reviven (o reemplazan) apps viejas y abandonadas, hechas con charlas de Claude.
 | **GestuBernS (G2B)** | Gestos multitáctiles y launchpad flotante (reemplazo de GMD Gesture Control) | [bersoage/GestuBernS](https://github.com/bersoage/GestuBernS) | [apps/gestuberns.md](apps/gestuberns.md) |
 | **QarentenApp (Q'App)** | Congela las apps que no usás, por grupos (reemplazo de App Quarantine Pro) | [bersoage/QarentenApp](https://github.com/bersoage/QarentenApp) | [apps/qarentenapp.md](apps/qarentenapp.md) |
 | **JustAnotherPlayer** | Reproductor para Android TV con panel de sonido propio (basado en Just Player) | [bersoage/JustAnotherPlayer](https://github.com/bersoage/JustAnotherPlayer) | [apps/justanotherplayer.md](apps/justanotherplayer.md) |
+| **FlareBelt** | Biblioteca de películas, series y episodios (en definición) | [bersoage/FlareBelt](https://github.com/bersoage/FlareBelt) | [apps/flarebelt.md](apps/flarebelt.md) |
 
 ## Si sos una charla de Claude
 

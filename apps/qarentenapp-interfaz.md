@@ -44,6 +44,8 @@ Aplicá estos roles desde el tema de Compose y reutilizalos en pantallas y compo
 
 ## Marca y ondas
 
+Usá los [tres PNG transparentes y las capas adaptativas del launcher](qarentenapp-recursos/README.md#png-para-integrar-en-android) como recursos de implementación.
+
 - **Símbolo.** Q formada por una cinta de cristal lavanda, ligeramente asimétrica, con facetas azul hielo en el arco superior y una cola inferior derecha curva. En el centro hay una baldosa azul con cuatro cuadrados marfil que representa una app en cuarentena. Un copo celeste pequeño queda integrado al arco superior derecho. Usá la geometría elegida en la referencia.
 - **Ícono de inicio.** Versiones sobre baldosa lavanda clara y ciruela. Usá capas para el ícono adaptativo con la Q, el copo y la cola dentro de la zona segura. Revisá máscaras Android y lectura a escala de launcher.
 - **Marca corta.** En Grupos, Q escarchada de **32–36 dp** a la izquierda de **Q’app** en texto legible. La versión corta dibujada con apostrofe lavanda y `app` azul hielo sirve como recurso de marca.

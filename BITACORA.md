@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-04 · Q’App · Codex
+- Se publicaron las marcas con alfa y las tres capas adaptativas del launcher en [los recursos visuales](apps/qarentenapp-recursos/README.md).
+
+## 2026-12-04 · Q’App · Codex
 - Se incorporaron al repo [los archivos visuales del rediseño pastel](apps/qarentenapp-recursos/README.md) para acompañar la guía de implementación.
 
 ## 2026-12-04 · Q’App · Codex

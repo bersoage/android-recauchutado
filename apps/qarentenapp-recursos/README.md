@@ -2,6 +2,23 @@
 
 Usá estos archivos junto con la [especificación vigente](../qarentenapp-interfaz.md). El repositorio incluye las imágenes para consultarlas directamente.
 
+## PNG para integrar en Android
+
+| Archivo | Uso |
+| --- | --- |
+| [q-escarchada.png](q-escarchada.png) | Q sola con alfa para el encabezado. |
+| [qapp.png](qapp.png) | Isologo corto con alfa. |
+| [quarentenapp.png](quarentenapp.png) | Isologo completo con alfa para Ajustes y Acerca de. |
+| [launcher-foreground.png](launcher-foreground.png) | Capa frontal a color con alfa. |
+| [launcher-background.png](launcher-background.png) | Capa de fondo ciruela opaca, a sangre. |
+| [launcher-monochrome.png](launcher-monochrome.png) | Máscara blanca con alfa para el ícono temático. |
+
+Los tres isologos se comprobaron sobre fondo claro y oscuro. Las tres capas del launcher tienen un lienzo de 432 × 432 px, equivalente a 108 × 108 dp en xxxhdpi. El arte frontal queda centrado dentro de la zona segura circular de 66 dp. Conservá el lienzo completo al importar las capas y dejá que Android aplique la máscara de forma. La máscara monocroma usa el canal alfa para que el sistema aplique su propio color.
+
+Guardá las capas con nombres Android en `drawable-xxxhdpi` y referencialas desde el recurso `adaptive-icon` existente. Usá `background` y `foreground` en la variante adaptativa y agregá `monochrome` en la variante para API 33 o posterior. Revisá también el fallback previo a API 26 si el proyecto lo conserva. La integración y prueba en un launcher Android se hacen en el repo de la app.
+
+## Maquetas y referencias visuales
+
 | Archivo | Uso |
 | --- | --- |
 | [grupos-claro-oscuro.webp](grupos-claro-oscuro.webp) | Grupos en pastel claro y oscuro, encabezado y estado del motor. |
@@ -18,4 +35,4 @@ Usá estos archivos junto con la [especificación vigente](../qarentenapp-interf
 | [grupo-sociales.webp](grupo-sociales.webp) | Muestra individual de Sociales. |
 | [grupo-trabajo.webp](grupo-trabajo.webp) | Muestra individual de Trabajo. |
 
-Los cuatro íconos de grupo son recortes de la maqueta para reproducir el estilo en el catálogo existente. Las marcas y los íconos de inicio son masters raster de referencia. Para Android, prepará sus capas adaptativas y verificá las máscaras y la lectura en tamaños chicos.
+Los cuatro íconos de grupo son recortes de la maqueta para reproducir el estilo en el catálogo existente. Las vistas WebP de las marcas y el ícono de inicio son referencias compuestas. Usá los PNG de arriba para la implementación.

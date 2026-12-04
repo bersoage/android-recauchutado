@@ -10,9 +10,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Más adelante: app anterior/siguiente con animación, gestos dibujados, transferencia táctil (root), versión para Play Store.
 
 ## Q'App
-- [ ] **C.** Grupos siempre en orden alfabético en todos lados y sacar "Subir/Bajar" (confirmado por el usuario).
-- [ ] **D.** Acerca de con el ícono grande a la derecha (confirmado por el usuario).
-- [ ] Propuesta (esperar confirmación): tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README.
+- [x] **C.** Grupos siempre en orden alfabético en todos lados y sacar "Subir/Bajar" (hecho por la charla de Q'App, 2026-12-03).
+- [x] **D.** Acerca de con el ícono grande a la derecha (hecho por la charla de Q'App, 2026-12-03).
+- [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).
 
 ## JustAnotherPlayer
 - [ ] La charla de JustAnotherPlayer tiene que completar su ficha y sus pendientes.

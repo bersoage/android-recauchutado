@@ -4,6 +4,12 @@ Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Format
 
 ## 2026-12-04 · general · charla de GestuBernS
 - Se creó este repo como memoria compartida de las tres apps.
+- Se agregó un `CLAUDE.md` en este repo y en los de GestuBernS, Q'App y JustAnotherPlayer que manda a leer este repo primero.
+
+## 2026-12-03 · Q'App · charla de Q'App (anotado por la charla de GestuBernS, según los commits)
+- Grupos siempre en orden alfabético y Acerca de con el ícono grande (pendientes C y D).
+- "Mejor con GestuBernS": tarjeta, línea en Acerca de y sección en el README.
+- Antes (2026-12-02): actualizar desde la app sin navegador, lista al instante, aviso de versión nueva.
 
 ## 2026-12-03 · GestuBernS · charla de GestuBernS
 - **Video de promoción** G2B + Q'App en HTML (37 s, 1920×1080, sin voz, efectos sutiles): `promo/gestuberns-promo.html`.

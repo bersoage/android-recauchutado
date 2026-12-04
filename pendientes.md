@@ -17,7 +17,6 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 ## Q'App
 - [x] Aplicar la [especificación pastel vigente](apps/qarentenapp-interfaz.md) a toda la interfaz y adjuntar las capturas de verificación (beta 25, 2026-12-04).
 - [ ] Probar la beta 25 en el celular: temas claro/oscuro, menú ⋮, panel flotante, widgets y accesos directos.
-- [ ] ¿Capa monocromo del ícono calada (hoy la Q sale rellena)?
 - [ ] (pedido 2026-12-04, para después) Encabezado: decir **QuarentenApp** entero (no «Q’app») y cambiar el menú ⋮ por una fila de pestañas: Grupos · Todas las apps · Auto agrupar · Ajustes · Acerca de (el usuario mandó una captura de referencia).
 - [x] Implementar la [interfaz compacta aprobada](apps/qarentenapp-interfaz.md): tema, Grupos y panel flotante (beta 24, 2026-12-04).
 - [x] **C.** Grupos siempre en orden alfabético en todos lados y sacar "Subir/Bajar" (hecho por la charla de Q'App, 2026-12-03).

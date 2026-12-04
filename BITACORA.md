@@ -11,7 +11,6 @@ Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Format
   - Íconos de grupo pastel con relieve (accesos directos y widgets también), copito si están congelados. Ícono de inicio adaptativo de GPT (con monocromo).
   - Panel flotante, Ajustes (marca + onda), Acerca de y detalle de grupo rehechos. Nombre visible: «Q’app» / «QuarentenApp».
 - Verificado: `assembleRelease`, tests y capturas claro/oscuro (Robolectric, solo local).
-- Ojo: la capa monocromo del ícono se ve como Q rellena; si molesta, pedir una calada.
 
 ## 2026-12-04 · Q'App · charla de Claude (Claude Code) · rediseño
 - **Rediseño «vidrio ciruela»** según [la guía](apps/qarentenapp-interfaz.md), salió como **beta 24** (2026-12-04, con el OK del usuario).
@@ -46,6 +45,11 @@ Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Format
 
 ## 2026-12-04 · Q’App · Codex
 - Se aprobó para prueba la [interfaz compacta de QuarentenApp](apps/qarentenapp-interfaz.md), con fondo sobrio, íconos escarchados multicolor y panel flotante sin alterar el fondo del celular.
+## 2026-12-04 · GestuBernS · charla de Claude (Claude Code)
+- **Video de promoción solo de G2B** (sin Q'App), 34 s, 1920×1080, sin voz: `promo/gestuberns-solo-promo.html`.
+  Escenas: toques que van y vienen → 3 dedos ↑ recientes → 4 dedos • linterna → 2 dedos ↘ launchpad → placas → cierre.
+  La placa "Root o Shizuku" se cambió por "Cada gesto, lo que quieras" (regla 9: no hablar de permisos). Pendiente de visto bueno del usuario.
+- Decisión del usuario: las apps van a ser multi idioma (mínimo inglés, ruso, alemán y chino). Inglés como idioma por defecto.
 
 ## 2026-12-04 · GestuBernS · Codex
 - Se documentó la interfaz elegida de vidrio ahumado con el degradé amarillo a naranja del logo en [la guía de interfaz](apps/gestuberns-interfaz.md).

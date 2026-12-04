@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-04 · FlareBelt · charla de GestuBernS
+- **Beta 4:** carpetas de Windows al estilo NOVA (lista las compartidas, indexar o explorar) y actualizador que muestra los errores y chequea cada vez que se entra.
+
+## 2026-12-04 · FlareBelt · charla de GestuBernS
 - **Beta 3:** fuentes de video (tele, USB, carpeta de Windows) con selector de carpetas propio, índice en Room, huella para movidos y renombrados, escaneo al abrir con pregunta antes de sacar, y "Reindexar y limpiar" con backup.
 
 ## 2026-12-04 · FlareBelt · charla de GestuBernS

@@ -26,5 +26,17 @@
   - Ajustes con actualizador y Acerca de con la firma y el diafragma grande a la derecha.
   - Firmada con la clave propia y publicada en Releases.
 - **Beta 2 (2026-12-04):** el control remoto entra al contenido (tarjetas enfocables, ← o Atrás vuelve al menú) y APK achicado con R8: de 42 MB a 3,3 MB.
-- **Orden de trabajo siguiente:** fuentes y escaneo → TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →
+- **Beta 3 (2026-12-04): fuentes y escaneo.**
+  - Fuentes: memoria de la tele, USB (por UUID del volumen) y carpeta compartida de Windows (smbj + BouncyCastle; host editable).
+  - Selector de carpetas propio dentro de la app.
+  - Índice en Room (`indice.db`, privado por ahora). Huella sha1(tamaño + 64 KB iniciales + 64 KB finales).
+  - Movidos y renombrados conservan la fecha de agregado. Las copias en otra fuente se muestran una vez.
+  - Escaneo al abrir (cada 10 min como mucho). Pregunta antes de sacar lo que falta. Fuente desconectada: no toca nada.
+  - "Reindexar y limpiar" con backup previo del índice (últimos 5, en la carpeta privada de la app).
+  - Pelis/Series separadas por nombre (S01E02 o 1x02). Listas perezosas (LazyColumn).
+  - Lógica de huella y plan probada en JVM. Nada probado todavía en la tele.
+  - **Ojo:** la contraseña de Windows queda en el índice privado de la app; cuidar eso cuando el backup vaya a una carpeta pública.
+  - **Falta de esta etapa:** escaneo periódico en segundo plano (WorkManager) y reescaneo al enchufar un USB.
+  - **Pendiente #1 de PENDIENTES.md:** por ahora un archivo reemplazado en la misma ruta conserva la fecha.
+- **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →
   marcar en bloque y agenda → backup → teléfono.

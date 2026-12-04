@@ -29,7 +29,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 ## FlareBelt
 - [x] Definir qué hace: biblioteca para Android TV, reproduce con JustAnotherPlayer (2026-12-04).
 - [x] Secretos de firma cargados y beta 1 publicada (2026-12-04).
-- [ ] Beta 2: fuentes (USB, TV, SMB) y escaneo con huella.
+- [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.
+- [ ] Escaneo periódico en segundo plano y al enchufar un USB.
+- [ ] Decidir con Ber el pendiente #1 (reemplazo de versión) y #2 (fecha de estreno) antes de TMDb.
 - [x] Agregar su `CLAUDE.md` (2026-12-04).
 
 ## General

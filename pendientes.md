@@ -4,7 +4,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## GestuBernS
 - [ ] Implementar y verificar la [especificación integral de GestuBernS](apps/gestuberns-interfaz.md). Adjuntar capturas de las cuatro pestañas, editor Básico y Avanzado, Acerca de y Launchpad flotante.
-- [x] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md) (rama `claude/rediseno-vidrio`, 2026-12-04).
+- [x] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md) (beta 17, 2026-12-04).
+- [ ] Probar la beta 17 en el celular: el rediseño, el launchpad sobre distintas apps y TalkBack.
 - [ ] Multi-idioma: extraer textos a `strings.xml`, inglés por defecto, después ruso, alemán y chino. Elegir licencia si se traduce en comunidad.
 - [ ] HyperOS mató el servicio: responder las 3 preguntas del diagnóstico (log, autowhitelist con root, alarma vigía).
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).

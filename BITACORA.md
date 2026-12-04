@@ -3,7 +3,7 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-04 · GestuBernS · charla de Claude (Claude Code) · rediseño
-- **Rediseño «vidrio ahumado»** implementado según [la guía](apps/gestuberns-interfaz.md), en la rama `claude/rediseno-vidrio` de GestuBernS (todavía **no** está en `main`).
+- **Rediseño «vidrio ahumado»** implementado según [la guía](apps/gestuberns-interfaz.md), salió como **beta 17** (2026-12-04, con el OK del usuario).
   - Tema nuevo «Vidrio ahumado» y resaltado «Sol» (amarillo del logo), por defecto. Componentes en `ui/Glass.kt`.
   - Gestos: tarjeta del último gesto con el estado del motor, filas nuevas, «Nuevo gesto» abajo.
   - Editor: vista previa animada (`ui/GesturePreview.kt`), Acción/Movimiento/Dedos/Ejecutar juntos, dedos 1–5 en línea, «Guardar gesto».

@@ -1,5 +1,7 @@
 # QarentenApp (Q'App)
 
+**Rediseño vigente.** [Especificación completa de la interfaz pastel](qarentenapp-interfaz.md).
+
 - **Repo:** https://github.com/bersoage/QarentenApp · **Paquete:** `app.qarentenapp`
 - **Reemplaza a:** App Quarantine Pro (descontinuada).
 - **Funciona con:** root o Shizuku.

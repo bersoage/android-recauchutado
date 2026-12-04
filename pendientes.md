@@ -28,7 +28,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## FlareBelt
 - [ ] Definir con el usuario qué hace, para qué dispositivo y cómo se relaciona con JustAnotherPlayer.
-- [ ] Agregar su `CLAUDE.md` (falta darle permiso a la app de Claude sobre el repo).
+- [x] Agregar su `CLAUDE.md` (2026-12-04).
 
 ## General
 - [ ] Botón de donación opcional ("☕ Invitame un cafecito"): falta el link del usuario (Cafecito / Ko-fi / GitHub Sponsors).

@@ -4,7 +4,7 @@ Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Format
 
 ## 2026-12-04 · FlareBelt · charla de GestuBernS
 - Se sumó **FlareBelt** al proyecto (biblioteca de películas, series y episodios; repo recién creado). Ficha inicial en `apps/flarebelt.md`.
-- Falta su `CLAUDE.md`: la app de Claude todavía no tiene permiso de escritura en ese repo.
+- Se agregó su `CLAUDE.md` (después de darle permiso a la app de Claude sobre el repo).
 
 ## 2026-12-04 · general · charla de Claude (Claude Code) · todo lo pendiente (con el OK del usuario para publicar sin esperar)
 - **GestuBernS beta 18** (rama `claude/g2b-integral` → `main`): repaso con la [especificación integral](apps/gestuberns-interfaz.md).

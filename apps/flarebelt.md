@@ -24,6 +24,7 @@
   - Esqueleto Compose, ícono adaptativo y banner de TV, fuentes Space Grotesk e Inter.
   - Menú lateral navegable con el control (Inicio, Pelis, Series, Empezadas, Agenda, Buscar, Ajustes) y barra abajo en teléfono.
   - Ajustes con actualizador y Acerca de con la firma y el diafragma grande a la derecha.
-  - Firmada con la clave propia y publicada en Releases (42 MB: sin achicar todavía).
+  - Firmada con la clave propia y publicada en Releases.
+- **Beta 2 (2026-12-04):** el control remoto entra al contenido (tarjetas enfocables, ← o Atrás vuelve al menú) y APK achicado con R8: de 42 MB a 3,3 MB.
 - **Orden de trabajo siguiente:** fuentes y escaneo → TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →
   marcar en bloque y agenda → backup → teléfono.

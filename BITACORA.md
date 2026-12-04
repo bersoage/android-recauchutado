@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-04 · FlareBelt · charla de GestuBernS
+- **Beta 2:** en la tele solo se podía navegar el menú; ahora las tarjetas de la derecha toman el foco, ← o Atrás vuelve al menú y el APK bajó de 42 MB a 3,3 MB.
+
+## 2026-12-04 · FlareBelt · charla de GestuBernS
 - Se subieron los docs de diseño del usuario y se armó la **beta 1**: esqueleto para Android TV, menú con el control,
   Ajustes con actualizador desde GitHub y Acerca de con firma. Compila en CI.
 - Firma con keystore propio fuera del repo (secretos de GitHub). Secretos cargados: beta 1 publicada y firmada.

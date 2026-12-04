@@ -3,7 +3,10 @@
 Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## GestuBernS
-- [ ] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md).
+- [x] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md) (rama `claude/rediseno-vidrio`, 2026-12-04).
+- [ ] Revisar el rediseño y dar el OK para pasarlo a `main` (sale como beta).
+- [ ] Multi-idioma: extraer textos a `strings.xml`, inglés por defecto, después ruso, alemán y chino. Elegir licencia si se traduce en comunidad.
+- [ ] HyperOS mató el servicio: responder las 3 preguntas del diagnóstico (log, autowhitelist con root, alarma vigía).
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).
 - [ ] ¿Ítems sueltos del launchpad y carpetas también en orden alfabético? (el usuario no respondió).
 - [ ] README: ampliar "Mejor con Q'App" con grupos por gesto, franja del launchpad y sincronización.

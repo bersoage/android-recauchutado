@@ -2,6 +2,16 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-04 · GestuBernS · charla de Claude (Claude Code) · rediseño
+- **Rediseño «vidrio ahumado»** implementado según [la guía](apps/gestuberns-interfaz.md), en la rama `claude/rediseno-vidrio` de GestuBernS (todavía **no** está en `main`).
+  - Tema nuevo «Vidrio ahumado» y resaltado «Sol» (amarillo del logo), por defecto. Componentes en `ui/Glass.kt`.
+  - Gestos: tarjeta del último gesto con el estado del motor, filas nuevas, «Nuevo gesto» abajo.
+  - Editor: vista previa animada (`ui/GesturePreview.kt`), Acción/Movimiento/Dedos/Ejecutar juntos, dedos 1–5 en línea, «Guardar gesto».
+  - Launchpad flotante con brillo y borde fino; se lee sobre apps claras y oscuras. Respeta los colores elegidos.
+  - Migración de config v4: los colores de fábrica pasan al look nuevo; lo elegido a mano no se toca.
+- Verificado: tests del motor, `assembleRelease`, capturas en oscuro y claro (Robolectric, solo local, no se subió).
+- Decisión: el multi-idioma (en por defecto, es/ru/de/zh) va **después** del rediseño.
+
 ## 2026-12-04 · GestuBernS · Codex
 - Se documentó la interfaz elegida de vidrio ahumado con el degradé amarillo a naranja del logo en [la guía de interfaz](apps/gestuberns-interfaz.md).
 

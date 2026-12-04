@@ -1,0 +1,20 @@
+# Bitácora
+
+Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
+
+## 2026-12-04 · general · charla de GestuBernS
+- Se creó este repo como memoria compartida de las tres apps.
+
+## 2026-12-03 · GestuBernS · charla de GestuBernS
+- **Video de promoción** G2B + Q'App en HTML (37 s, 1920×1080, sin voz, efectos sutiles): `promo/gestuberns-promo.html`.
+  Decisión: primero la versión final horizontal (YouTube / Play Store); los otros formatos (vertical) después.
+- **Beta 16:** pantalla dividida con mensajes según la causa y plan B con atajo de teclado por root.
+- **Beta 15:** lee los grupos de Q'App desde el espacio global (aislamiento de Android 11+) y los ordena alfabéticamente.
+- Se pasó a la charla de Q'App el documento de integración y los pendientes C y D.
+
+## 2026-12-02 · GestuBernS · charla de GestuBernS
+- **Betas 1 a 14:** nació GestuBernS (reemplazo de GMD).
+  - Motor con root o Shizuku, editor de gestos como GMD, modos con y sin accesibilidad, tiras de borde.
+  - Launchpad flotante, íconos dibujados, triple toque, importación del backup de GMD, íconos embebidos en backups.
+  - "Mejor con Q'App", grupos de Q'App (importar, franja en el launchpad, acción para gestos), Acerca de con firma y logo.
+- Reglas del usuario anotadas en [REGLAS.md](REGLAS.md).

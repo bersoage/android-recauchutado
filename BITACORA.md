@@ -2,6 +2,21 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-04 · general · charla de Claude (Claude Code) · todo lo pendiente (con el OK del usuario para publicar sin esperar)
+- **GestuBernS beta 18** (rama `claude/g2b-integral` → `main`): repaso con la [especificación integral](apps/gestuberns-interfaz.md).
+  - Vidrio ahumado con los valores exactos de la guía 3.1 (fondo #141415, superficies #222226/#2A292D, control #1B1B1E, texto #F4EFE5/#B9B4AB).
+  - Reflejo cálido muy suave arriba que se apaga antes de la lista (`glassBackground`).
+  - Barra de abajo propia y compacta (64 dp + inset) con cápsula ámbar; reemplaza la `NavigationBar` de 80 dp.
+  - Gestos: logo 36 dp y título 22 sp, filas de ~60 dp (entran 6 + «Nuevo gesto»), buscador con cruz para limpiar y aviso «Ningún gesto coincide».
+  - Selector de acción con filas de vidrio; listas sin el fondo propio de `ListItem`.
+  - Íconos de grupos de Q'app pastel, iguales a los de Q'app (`ui/QappIcon.kt`). Textos: «Q'app» en vez de «Q'App».
+  - Franja de Q'app del launchpad en lavanda oscuro (#302A3D); migración de config v5 solo para quien tenía el azul de fábrica. La paleta suma lavanda claro y lavanda.
+  - Acerca de: se sacó la frase de GMD (pedido del usuario: ya es una app independiente).
+  - Verificado: `testReleaseUnitTest`, `assembleRelease` y capturas de todas las pantallas en oscuro y claro (Robolectric, solo local). No se pudieron capturar los diálogos (editor de launchpad, Áreas y bordes).
+- **QuarentenApp beta 26** (rama `claude/pastel` → `main`): encabezado con **QuarentenApp** entero y las secciones en fila (GRUPOS · TODAS LAS APPS · AUTO AGRUPAR · AJUSTES · ACERCA DE) en vez del menú ⋮, como la captura del usuario.
+  - La capa monocromo del ícono ya era calada (el aviso de la entrada anterior era un error de la vista previa).
+- **Promo solo de GestuBernS** (`promo/gestuberns-solo-promo.html`) pasada a `main` desde `claude/promo-g2b-solo`.
+
 ## 2026-12-04 · Q'App · charla de Claude (Claude Code) · rediseño pastel
 - **Rediseño pastel** según [la especificación](apps/qarentenapp-interfaz.md) y [los recursos](apps/qarentenapp-recursos/README.md), salió como **beta 25** (reemplaza la ciruela de la beta 24; con el OK del usuario después de ver las capturas).
   - Temas «Claro pastel» y «Oscuro pastel» (lavanda #CDB4F7), «Según el sistema» por defecto. Fuente Nunito (OFL en `licenses/`). Piezas en `ui/Pastel.kt`; `Glass.kt` se borró.

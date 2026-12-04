@@ -22,7 +22,7 @@
 - `engine/`: Kotlin puro y con tests (`app/src/test`): lectura de `input_event`, protocolo multitáctil A/B y reconocedor.
 - `service/`: `Brain` (lógica común), `EngineService` (primer plano), `GestuService` (accesibilidad), `ActionRunner`, `TouchReader`.
 - `core/`: `Repo` (config.json), `Shell` (root/Shizuku con shell persistente), `Qapp` (lectura de grupos), `Updater`.
-- `ui/`: Compose. Pestañas Gestos / Launchpad / Estado / Ajustes. Look «vidrio ahumado» ([guía](gestuberns-interfaz.md)): piezas en `ui/Glass.kt`, vista previa del gesto en `ui/GesturePreview.kt`.
+- `ui/`: Compose. Pestañas Gestos / Launchpad / Estado / Ajustes. Look «vidrio ahumado» ([guía](gestuberns-interfaz.md), repaso integral en la beta 18): piezas en `ui/Glass.kt`, barra de abajo propia en `ui/Root.kt`, vista previa del gesto en `ui/GesturePreview.kt`, íconos pastel de grupos de Q'app en `ui/QappIcon.kt`.
 
 ## Compilar y publicar
 - Kotlin + Compose, AGP 8.5.2, Kotlin 2.0.20, `compileSdk/targetSdk 35`, `minSdk 29`.

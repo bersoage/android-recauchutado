@@ -3,9 +3,9 @@
 Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## GestuBernS
-- [ ] Implementar y verificar la [especificación integral de GestuBernS](apps/gestuberns-interfaz.md). Adjuntar capturas de las cuatro pestañas, editor Básico y Avanzado, Acerca de y Launchpad flotante.
+- [x] Implementar y verificar la [especificación integral de GestuBernS](apps/gestuberns-interfaz.md) (beta 18, 2026-12-04; capturas solo locales).
+- [ ] Probar la beta 18 en el celular: colores nuevos, barra compacta, franja de Q'app lavanda, diálogos (editor de launchpad, Áreas y bordes) que no se pudieron capturar.
 - [x] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md) (beta 17, 2026-12-04).
-- [ ] Probar la beta 17 en el celular: el rediseño, el launchpad sobre distintas apps y TalkBack.
 - [ ] Multi-idioma: extraer textos a `strings.xml`, inglés por defecto, después ruso, alemán y chino. Elegir licencia si se traduce en comunidad.
 - [ ] HyperOS mató el servicio: responder las 3 preguntas del diagnóstico (log, autowhitelist con root, alarma vigía).
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).
@@ -16,8 +16,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## Q'App
 - [x] Aplicar la [especificación pastel vigente](apps/qarentenapp-interfaz.md) a toda la interfaz y adjuntar las capturas de verificación (beta 25, 2026-12-04).
-- [ ] Probar la beta 25 en el celular: temas claro/oscuro, menú ⋮, panel flotante, widgets y accesos directos.
-- [ ] (pedido 2026-12-04, para después) Encabezado: decir **QuarentenApp** entero (no «Q’app») y cambiar el menú ⋮ por una fila de pestañas: Grupos · Todas las apps · Auto agrupar · Ajustes · Acerca de (el usuario mandó una captura de referencia).
+- [ ] Probar la beta 26 en el celular: temas claro/oscuro, secciones en fila, panel flotante, widgets y accesos directos.
+- [x] Encabezado **QuarentenApp** entero y secciones en fila en vez del menú ⋮ (beta 26, 2026-12-04).
 - [x] Implementar la [interfaz compacta aprobada](apps/qarentenapp-interfaz.md): tema, Grupos y panel flotante (beta 24, 2026-12-04).
 - [x] **C.** Grupos siempre en orden alfabético en todos lados y sacar "Subir/Bajar" (hecho por la charla de Q'App, 2026-12-03).
 - [x] **D.** Acerca de con el ícono grande a la derecha (hecho por la charla de Q'App, 2026-12-03).

@@ -16,7 +16,7 @@
 
 ## Arquitectura (resumen)
 - `data/Store.kt`: guarda la configuración en `filesDir/config.json` (formato `qarentenapp-backup`).
-- `core/Freezer.kt`: modos root / Shizuku. `core/Bitmaps.kt`: íconos de grupo pastel. `ui/Pastel.kt`: colores, Nunito y componentes del tema pastel.
+- `core/Freezer.kt`: modos root / Shizuku. `core/Bitmaps.kt`: íconos de grupo pastel. `ui/Pastel.kt`: colores, Nunito y componentes del tema pastel. Encabezado «QuarentenApp» con las secciones en fila (`BrandBar` en `ui/GroupsScreen.kt`, beta 26).
 - `ui/PopupActivity.kt`: ventana flotante (exportada; la usa G2B). `ui/ActionActivity.kt`: lanzar y alternar desde accesos directos.
 
 ## Compilar y publicar

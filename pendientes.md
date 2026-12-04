@@ -11,7 +11,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Más adelante: app anterior/siguiente con animación, gestos dibujados, transferencia táctil (root), versión para Play Store.
 
 ## Q'App
-- [ ] Implementar y probar en Android la [interfaz compacta aprobada](apps/qarentenapp-interfaz.md), incluido el panel flotante sobre fondos claros y oscuros.
+- [ ] Aplicar la [especificación pastel vigente](apps/qarentenapp-interfaz.md) a toda la interfaz y adjuntar las capturas de verificación.
 - [x] **C.** Grupos siempre en orden alfabético en todos lados y sacar "Subir/Bajar" (hecho por la charla de Q'App, 2026-12-03).
 - [x] **D.** Acerca de con el ícono grande a la derecha (hecho por la charla de Q'App, 2026-12-03).
 - [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).

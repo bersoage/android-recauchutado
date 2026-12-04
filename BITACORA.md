@@ -3,7 +3,7 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-04 · Q'App · charla de Claude (Claude Code) · rediseño
-- **Rediseño «vidrio ciruela»** según [la guía](apps/qarentenapp-interfaz.md), en la rama `claude/rediseno-vidrio` de QarentenApp (todavía **no** está en `main`).
+- **Rediseño «vidrio ciruela»** según [la guía](apps/qarentenapp-interfaz.md), salió como **beta 24** (2026-12-04, con el OK del usuario).
   - Fondo «Vidrio ciruela» por defecto de noche (migración v3: el azul noche de fábrica pasa a vidrio). Piezas en `ui/Glass.kt`.
   - Cian = congelar, ámbar = activas, siempre con texto. «Nuevo grupo» con degradé violeta a fucsia.
   - Grupos: encabezado compacto, buscador y filtro «Con apps activas», filas de ~54 dp con estado real. Orden alfabético intacto.

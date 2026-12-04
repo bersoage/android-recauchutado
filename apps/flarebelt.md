@@ -20,10 +20,10 @@
 - Link fijo: `https://github.com/bersoage/FlareBelt/releases/latest/download/FlareBelt.apk`
 
 ## Estado
-- **Beta 1 (código listo, 2026-12-04):**
+- **Beta 1 (publicada, 2026-12-04):**
   - Esqueleto Compose, ícono adaptativo y banner de TV, fuentes Space Grotesk e Inter.
   - Menú lateral navegable con el control (Inicio, Pelis, Series, Empezadas, Agenda, Buscar, Ajustes) y barra abajo en teléfono.
   - Ajustes con actualizador y Acerca de con la firma y el diafragma grande a la derecha.
-  - Compila en CI. Falta que el usuario cargue los secretos para que se publique.
+  - Firmada con la clave propia y publicada en Releases (42 MB: sin achicar todavía).
 - **Orden de trabajo siguiente:** fuentes y escaneo → TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →
   marcar en bloque y agenda → backup → teléfono.

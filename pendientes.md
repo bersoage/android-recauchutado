@@ -3,7 +3,7 @@
 Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## GestuBernS
-- [ ] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md).
+- [ ] Implementar y verificar la [especificación integral de GestuBernS](apps/gestuberns-interfaz.md). Adjuntar capturas de las cuatro pestañas, editor Básico y Avanzado, Acerca de y Launchpad flotante.
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).
 - [ ] ¿Ítems sueltos del launchpad y carpetas también en orden alfabético? (el usuario no respondió).
 - [ ] README: ampliar "Mejor con Q'App" con grupos por gesto, franja del launchpad y sincronización.

@@ -2,6 +2,9 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-04 · GestuBernS · Codex
+- Se amplió la [especificación integral del rediseño](apps/gestuberns-interfaz.md) y se adjuntaron [maqueta, capturas de densidad y logo](apps/gestuberns-recursos/README.md). El código y la prueba de una build quedan pendientes.
+
 ## 2026-12-04 · Q’App · Codex
 - Se publicaron las marcas con alfa y las tres capas adaptativas del launcher en [los recursos visuales](apps/qarentenapp-recursos/README.md).
 

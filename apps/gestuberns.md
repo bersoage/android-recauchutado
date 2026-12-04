@@ -1,5 +1,7 @@
 # GestuBernS (G2B)
 
+**Rediseño vigente:** [especificación integral de la interfaz](gestuberns-interfaz.md) y [recursos visuales](gestuberns-recursos/README.md).
+
 - **Repo:** https://github.com/bersoage/GestuBernS · **Paquete:** `app.gestuberns`
 - **Reemplaza a:** GMD Gesture Control (abandonada en 2018; binarios de 32 bits, `targetSdk 25`).
 - **Dispositivo del usuario:** Xiaomi 13 Ultra, HyperOS 3, Android 16 (pronto 17), **root con APatch**.

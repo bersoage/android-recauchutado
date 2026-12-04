@@ -16,6 +16,7 @@
 - `data/Store.kt`: guarda la configuración en `filesDir/config.json` (formato `qarentenapp-backup`).
 - `core/Freezer.kt`: modos root / Shizuku. `core/Bitmaps.kt`: íconos de grupo con carámbanos.
 - `ui/PopupActivity.kt`: ventana flotante (exportada; la usa G2B). `ui/ActionActivity.kt`: lanzar y alternar desde accesos directos.
+- Look «vidrio ciruela» ([guía](qarentenapp-interfaz.md)): piezas en `ui/Glass.kt` (cian congelar, ámbar activas, degradé violeta-fucsia). La ventana flotante no oscurece el fondo.
 
 ## Compilar y publicar
 - Kotlin + Compose, AGP 8.5.2, Kotlin 2.0.20, `targetSdk 35`. Cada push a `main` publica `beta-N` en Releases.

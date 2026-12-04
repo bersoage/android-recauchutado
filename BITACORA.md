@@ -2,6 +2,18 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-04 · Q'App · charla de Claude (Claude Code) · rediseño
+- **Rediseño «vidrio ciruela»** según [la guía](apps/qarentenapp-interfaz.md), en la rama `claude/rediseno-vidrio` de QarentenApp (todavía **no** está en `main`).
+  - Fondo «Vidrio ciruela» por defecto de noche (migración v3: el azul noche de fábrica pasa a vidrio). Piezas en `ui/Glass.kt`.
+  - Cian = congelar, ámbar = activas, siempre con texto. «Nuevo grupo» con degradé violeta a fucsia.
+  - Grupos: encabezado compacto, buscador y filtro «Con apps activas», filas de ~54 dp con estado real. Orden alfabético intacto.
+  - Panel flotante: vidrio dentro del contorno y la pantalla de atrás **sin oscurecer** (`backgroundDimEnabled=false`).
+  - Falta: logo completo «QuarentenApp» con la Q multicolor y el ícono de inicio nuevo. Las maquetas son links privados de ChatGPT; hacen falta las imágenes.
+- Verificado: `assembleRelease` y capturas en oscuro y claro (solo local).
+
+## 2026-12-04 · Q’App · Codex
+- Se aprobó para prueba la [interfaz compacta de QuarentenApp](apps/qarentenapp-interfaz.md), con fondo sobrio, íconos escarchados multicolor y panel flotante sin alterar el fondo del celular.
+
 ## 2026-12-04 · GestuBernS · charla de Claude (Claude Code) · rediseño
 - **Rediseño «vidrio ahumado»** implementado según [la guía](apps/gestuberns-interfaz.md), salió como **beta 17** (2026-12-04, con el OK del usuario).
   - Tema nuevo «Vidrio ahumado» y resaltado «Sol» (amarillo del logo), por defecto. Componentes en `ui/Glass.kt`.

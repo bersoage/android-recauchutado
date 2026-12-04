@@ -14,6 +14,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Más adelante: app anterior/siguiente con animación, gestos dibujados, transferencia táctil (root), versión para Play Store.
 
 ## Q'App
+- [x] Implementar la [interfaz compacta aprobada](apps/qarentenapp-interfaz.md): tema, Grupos y panel flotante (rama `claude/rediseno-vidrio`, 2026-12-04).
+- [ ] Revisar el rediseño de Q'App y dar el OK para pasarlo a `main` (sale como beta). Probar el panel desde widgets, accesos directos y G2B.
+- [ ] Logo completo «QuarentenApp» (Q multicolor con microbio) e ícono de inicio adaptativo: falta que el usuario pase las imágenes de las maquetas.
 - [x] **C.** Grupos siempre en orden alfabético en todos lados y sacar "Subir/Bajar" (hecho por la charla de Q'App, 2026-12-03).
 - [x] **D.** Acerca de con el ícono grande a la derecha (hecho por la charla de Q'App, 2026-12-03).
 - [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).

@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-04 · Q’App · Codex
+- Se guardó la [especificación integral del rediseño pastel](apps/qarentenapp-interfaz.md), con temas, marca, ondas, motor, estados y criterios de prueba.
+
+## 2026-12-04 · Q’App · Codex
 - Se aprobó para prueba la [interfaz compacta de QuarentenApp](apps/qarentenapp-interfaz.md), con fondo sobrio, íconos escarchados multicolor y panel flotante sin alterar el fondo del celular.
 
 ## 2026-12-04 · GestuBernS · Codex

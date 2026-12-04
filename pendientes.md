@@ -10,7 +10,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] HyperOS mató el servicio: responder las 3 preguntas del diagnóstico (log, autowhitelist con root, alarma vigía).
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).
 - [ ] ¿Ítems sueltos del launchpad y carpetas también en orden alfabético? (el usuario no respondió).
-- [ ] README: ampliar "Mejor con Q'App" con grupos por gesto, franja del launchpad y sincronización.
+- [x] README: ampliar "Mejor con Q'app" con grupos por gesto, franja del launchpad y sincronización (2026-12-04).
 - [ ] Video de promoción: correcciones del usuario, ¿voz? (sin voz / navegador / ElevenLabs), después formato vertical.
 - [ ] Más adelante: app anterior/siguiente con animación, gestos dibujados, transferencia táctil (root), versión para Play Store.
 

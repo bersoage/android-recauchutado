@@ -15,7 +15,9 @@ Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Format
   - Verificado: `testReleaseUnitTest`, `assembleRelease` y capturas de todas las pantallas en oscuro y claro (Robolectric, solo local). No se pudieron capturar los diálogos (editor de launchpad, Áreas y bordes).
 - **QuarentenApp beta 26** (rama `claude/pastel` → `main`): encabezado con **QuarentenApp** entero y las secciones en fila (GRUPOS · TODAS LAS APPS · AUTO AGRUPAR · AJUSTES · ACERCA DE) en vez del menú ⋮, como la captura del usuario.
   - La capa monocromo del ícono ya era calada (el aviso de la entrada anterior era un error de la vista previa).
+- **README de GestuBernS:** «Mejor con Q'app» ampliado con grupos por gesto, franja del launchpad y sincronización (sin beta, `[skip ci]`).
 - **Promo solo de GestuBernS** (`promo/gestuberns-solo-promo.html`) pasada a `main` desde `claude/promo-g2b-solo`.
+- **Quedan para el usuario** (necesitan el celular o una decisión suya): probar las betas 18 y 26, las 3 preguntas de HyperOS, si los ítems sueltos del launchpad van en orden alfabético, y la licencia antes del multi-idioma (inglés por defecto, después ruso, alemán y chino), que se arranca cuando la elija.
 
 ## 2026-12-04 · Q'App · charla de Claude (Claude Code) · rediseño pastel
 - **Rediseño pastel** según [la especificación](apps/qarentenapp-interfaz.md) y [los recursos](apps/qarentenapp-recursos/README.md), salió como **beta 25** (reemplaza la ciruela de la beta 24; con el OK del usuario después de ver las capturas).

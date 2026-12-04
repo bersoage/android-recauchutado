@@ -2,6 +2,17 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-04 · Q'App · charla de Claude (Claude Code) · rediseño pastel
+- **Rediseño pastel** según [la especificación](apps/qarentenapp-interfaz.md) y [los recursos](apps/qarentenapp-recursos/README.md), salió como **beta 25** (reemplaza la ciruela de la beta 24; con el OK del usuario después de ver las capturas).
+  - Temas «Claro pastel» y «Oscuro pastel» (lavanda #CDB4F7), «Según el sistema» por defecto. Fuente Nunito (OFL en `licenses/`). Piezas en `ui/Pastel.kt`; `Glass.kt` se borró.
+  - Migración de config v4: vidrio y azul noche de fábrica pasan a oscuro pastel; el acento de fábrica pasa a lavanda.
+  - Sin barra inferior: «Todas las apps», «Auto agrupar», «Ajustes» y «Acerca de» van al menú ⋮. Encabezado con la Q escarchada, «Q’app» y estado del motor (Root/Shizuku/inactivo).
+  - Estados con pastillas: copo «congelada(s)» azul y llama «descongelada(s)» ámbar, con singular/plural. Filas con chevron, sin switch.
+  - Íconos de grupo pastel con relieve (accesos directos y widgets también), copito si están congelados. Ícono de inicio adaptativo de GPT (con monocromo).
+  - Panel flotante, Ajustes (marca + onda), Acerca de y detalle de grupo rehechos. Nombre visible: «Q’app» / «QuarentenApp».
+- Verificado: `assembleRelease`, tests y capturas claro/oscuro (Robolectric, solo local).
+- Ojo: la capa monocromo del ícono se ve como Q rellena; si molesta, pedir una calada.
+
 ## 2026-12-04 · Q'App · charla de Claude (Claude Code) · rediseño
 - **Rediseño «vidrio ciruela»** según [la guía](apps/qarentenapp-interfaz.md), salió como **beta 24** (2026-12-04, con el OK del usuario).
   - Fondo «Vidrio ciruela» por defecto de noche (migración v3: el azul noche de fábrica pasa a vidrio). Piezas en `ui/Glass.kt`.

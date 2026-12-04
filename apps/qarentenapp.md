@@ -8,7 +8,7 @@
 
 ## Qué hace (según su README)
 - Congela y descongela apps (`pm disable-user` / `pm enable`), por **grupos** con nombre, ícono (más de 100) y color.
-  El ícono del grupo lleva **carámbanos** cuando está congelado.
+  Ícono de grupo pastel con relieve; congelado lleva un **copito** (desde la beta 25).
 - **Ventana flotante del grupo** con "Congelar todas" y "Descongelar todas".
 - **Tres widgets:** app, grupo y ventana de grupo.
 - **Protección por grupo** con huella, bloqueo del celular o contraseña propia.
@@ -16,7 +16,7 @@
 
 ## Arquitectura (resumen)
 - `data/Store.kt`: guarda la configuración en `filesDir/config.json` (formato `qarentenapp-backup`).
-- `core/Freezer.kt`: modos root / Shizuku. `core/Bitmaps.kt`: íconos de grupo con carámbanos.
+- `core/Freezer.kt`: modos root / Shizuku. `core/Bitmaps.kt`: íconos de grupo pastel. `ui/Pastel.kt`: colores, Nunito y componentes del tema pastel.
 - `ui/PopupActivity.kt`: ventana flotante (exportada; la usa G2B). `ui/ActionActivity.kt`: lanzar y alternar desde accesos directos.
 
 ## Compilar y publicar

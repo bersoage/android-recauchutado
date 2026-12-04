@@ -4,6 +4,8 @@
 
 ## Referencias aprobadas
 
+**[Abrí los archivos visuales directamente en este repositorio](qarentenapp-recursos/README.md).** El índice tiene las maquetas, los dos isologos, los dos íconos de inicio y muestras individuales de los íconos pastel.
+
 1. [Grupos en claro y oscuro con el encabezado de motor](https://chatgpt.com/library?file_id=libfile_0266ef1285508191b3a141390d9ab30e&account_id=personal). Referencia principal de composición y jerarquía.
 2. [Indicadores con llama y copo](https://chatgpt.com/library?file_id=libfile_97713967108081919127688ae36434d4&account_id=personal). Referencia de los estados. El orden de ejemplo allí cede ante el orden alfabético.
 3. [Q escarchada clara y oscura](https://chatgpt.com/library?file_id=libfile_36c133a0b83081919a07b2df4e51e3bd&account_id=personal) e [isologos Q’app y QuarentenApp](https://chatgpt.com/library?file_id=libfile_ceb6a30eb8dc81918c7a17a1b929bc59&account_id=personal).

@@ -2,6 +2,9 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-04 · GestuBernS · Codex
+- Se documentó la interfaz elegida de vidrio ahumado con el degradé amarillo a naranja del logo en [la guía de interfaz](apps/gestuberns-interfaz.md).
+
 ## 2026-12-04 · general · charla de GestuBernS
 - Se creó este repo como memoria compartida de las tres apps.
 - Se agregó un `CLAUDE.md` en este repo y en los de GestuBernS, Q'App y JustAnotherPlayer que manda a leer este repo primero.

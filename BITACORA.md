@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-05 · FlareBelt · charla de GestuBernS
+- **Beta 6:** en la tele los campos del formulario de Windows se encimaban con el teclado, y al darle Enter se salía sin cartel (posible crash). Ahora cada dato se edita en su propio cartelito, hay caja negra que muestra el último error al abrir y más reglas de R8 para smbj/dcerpc.
+
+## 2026-12-05 · FlareBelt · charla de GestuBernS
 - **Beta 5:** el formulario de Windows ahora se maneja con el control: foco inicial en la IP, ↑↓ entre renglones y "Siguiente" del teclado. Antes el foco caía en la contraseña y no subía.
 
 ## 2026-12-04 · FlareBelt · charla de GestuBernS

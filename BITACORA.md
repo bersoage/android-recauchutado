@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-05 · FlareBelt · charla de GestuBernS
+- **Regla de navegación con el control** acordada con Ber y escrita en `docs/UI.md` de FlareBelt: flechas de a un elemento; ← sin nada más a la izquierda va al menú (sección actual); Volver sube un nivel; → desde el menú vuelve adonde estabas.
+- **Beta 8:** implementada para el nivel 1 (focusProperties exit + focusRestorer + BackHandler).
+
+## 2026-12-05 · FlareBelt · charla de GestuBernS
 - **Beta 7:** «PCs en red» (idea de Ber): cada PC guardada con sus carpetas; agregar carpeta sin repetir datos, editar PC vale para todas sus carpetas, búsqueda de PCs en la red (puerto 445 + nombre NetBIOS) y ✓ en lo ya indexado. Migración de Room 1→2.
 
 ## 2026-12-05 · FlareBelt · charla de GestuBernS

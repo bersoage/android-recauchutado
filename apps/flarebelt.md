@@ -47,5 +47,6 @@
 - **Beta 6 (2026-12-05):** formulario de Windows con renglones que abren un cartelito de un solo campo, caja negra (`files/ultimo-error.txt`, se muestra al abrir) y keep de guava/commons/slf4j en R8. APK 12,8 MB.
 - **Beta 7 (2026-12-05):** tabla `pcs` (Room v2, migración probada con sqlite) y `sources.pcId`; host/usuario/contraseña se copian de la PC a sus carpetas. `Discover`: /24 de cada interfaz, puerto 445 (400 ms, 48 a la vez) y nombre por NBSTAT (UDP 137). No probado en la tele.
 - **Beta 8 (2026-12-05):** navegación con el control según `docs/UI.md` → «Navegación con el control». **Toda pantalla nueva (niveles 2+) tiene que respetarla**: Volver sube un nivel y deja el foco en lo elegido.
+- **Beta 9 (2026-12-05):** arreglo del cierre de la beta 8. **Lección:** nunca apuntar el foco (focusProperties, focusRestorer) a un FocusRequester de un ítem de LazyColumn: puede no estar dibujado.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →
   marcar en bloque y agenda → backup → teléfono.

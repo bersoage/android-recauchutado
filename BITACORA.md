@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-05 · FlareBelt · charla de GestuBernS
+- **Beta 7:** «PCs en red» (idea de Ber): cada PC guardada con sus carpetas; agregar carpeta sin repetir datos, editar PC vale para todas sus carpetas, búsqueda de PCs en la red (puerto 445 + nombre NetBIOS) y ✓ en lo ya indexado. Migración de Room 1→2.
+
+## 2026-12-05 · FlareBelt · charla de GestuBernS
 - **Beta 6:** en la tele los campos del formulario de Windows se encimaban con el teclado, y al darle Enter se salía sin cartel (posible crash). Ahora cada dato se edita en su propio cartelito, hay caja negra que muestra el último error al abrir y más reglas de R8 para smbj/dcerpc.
 
 ## 2026-12-05 · FlareBelt · charla de GestuBernS

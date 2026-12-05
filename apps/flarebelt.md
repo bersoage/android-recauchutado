@@ -43,5 +43,6 @@
     En cada una, "Indexar" o explorar subcarpetas. El usuario pidió explícitamente este flujo.
   - Actualizador: errores visibles en el aviso con "Reintentar", chequeo en cada onStart (cada 15 min) y plan B ACTION_INSTALL_PACKAGE.
     La beta 2 no se actualizaba a la 3: causa exacta sin confirmar.
+- **Beta 5 (2026-12-05):** formulario de Windows navegable con el control (campos fijos sin LazyColumn, FocusRequester por campo, ↑↓ forzados, ImeAction Next/Done).
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →
   marcar en bloque y agenda → backup → teléfono.

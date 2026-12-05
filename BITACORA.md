@@ -2,6 +2,9 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-05 · FlareBelt · charla de GestuBernS
+- **Beta 5:** el formulario de Windows ahora se maneja con el control: foco inicial en la IP, ↑↓ entre renglones y "Siguiente" del teclado. Antes el foco caía en la contraseña y no subía.
+
 ## 2026-12-04 · FlareBelt · charla de GestuBernS
 - **Beta 4:** carpetas de Windows al estilo NOVA (lista las compartidas, indexar o explorar) y actualizador que muestra los errores y chequea cada vez que se entra.
 

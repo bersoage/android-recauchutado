@@ -46,8 +46,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Probar la beta 16 (reproduce y devuelve el %; faltaba ver la versión y el foco → beta 17).
 - [x] Capítulo como nivel 3, versión en el botón, foco al volver del reproductor, menú al nivel 1 (beta 17).
 - [x] Análisis técnico: HDR10/HLG/DV con perfil, audio con Atmos, subtítulos, insignias y filtros (beta 18).
-- [ ] Probar la beta 17 y 18 con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido?
-- [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt; que "Pausar" también frene el análisis.
+- [x] Lista de reproductores, idiomas por nombre de pista, botones de versión con datos técnicos en cuadros, Pausar frena el análisis (beta 19).
+- [ ] Probar la beta 19: ¿pregunta con qué reproductor? ¿idiomas bien? ¿botones de versión y cuadros? ¿Pausar frena el análisis?
+- [ ] Probar con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido?
+- [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt.
 - [ ] Nombre e imagen de cada capítulo desde TMDb (detalle de temporada).
 - [ ] Siguiente: Simkl (login con código, sincronizar lo visto, scrobble).
 - [ ] Ber: borrar a mano las releases `build-log-2`, `build-log-14` y `build-log-19` en GitHub (la sesión no tiene permiso).

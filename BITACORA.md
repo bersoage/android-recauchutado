@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Beta 18 probada: "Preguntar cada vez" iba derecho a Just y los idiomas de subtítulos se leían mal. Ber pidió botones de versión en el encabezado (siempre con una elegida) y abajo todo el espacio para los datos técnicos, con los subtítulos en un cuadro aparte en columnas.
+- **Beta 19** (18d7807, CI verde): lista propia de reproductores (`Player.players/pick/picking`, diálogo `PickPlayer`, en Ajustes se fija cualquiera); idioma por nombre de pista si no hay etiqueta (`trackLang`, `forcedByName`, sin asumir inglés, `TECH_PARSER` 2 → se reanaliza todo); `VersionPicker` en el encabezado con la mejor preelegida, `TechPanel` con cuadros Video / Audio / Subtítulos / Archivo; "Pausar" también frena el análisis (`Library.pauseAnalysis`). Esto corrige lo que decían mal las notas de la 18.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Beta 16 probada: la reproducción anda y Just devuelve el % (16%). Ber pidió: ver qué versión se reproduce, el capítulo como nivel 3, que el foco no se vaya al menú al volver del reproductor, que tocar una sección del menú vuelva siempre a su nivel 1, y el análisis técnico (HDR, DV, audio). Decidió que lo visto y la posición se comparten entre versiones (no tocar).
 - **Beta 17** (bc3d278): nivel 3 de capítulo, Nav con "desde dónde" por nivel, botón único Reproducir/Retomar con la calidad, foco al botón al volver del reproductor (`Player.returned`), menú siempre al nivel 1.
 - **Beta 18** (991141c): `scan/Tech.kt` lector propio MKV/MP4 (29 tests JVM con archivos de ffmpeg y un MKV con DV armado a mano), tabla `tech` (Room v6), análisis en segundo plano, insignias, tres renglones por versión, "Reproducir 4K DV", filtros Dolby Vision y Audio en español. Ojo: las notas de la beta 18 dicen que el análisis "pausa con el resto", pero "Pausar" solo frena los escaneos; el análisis sigue.

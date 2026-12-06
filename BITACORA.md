@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-06 · Herramientas · charla de GestuBernS
+Ber pidió instalar graphify y ver cómo ahorrar tokens con eso. Se instaló en el contenedor y se probó con una copia de FlareBelt. Todo anotado en [herramientas/graphify.md](herramientas/graphify.md) para que lo aprendan las charlas nuevas.
+- Sirve: grafo del código sin gastar tokens, preguntas ~5 veces más baratas que leer los archivos.
+- Falla en Kotlin con `; private set` en el mismo renglón (24 renglones en FlareBelt y GestuBernS): propuesto pasarlos a dos renglones, sin hacer.
+- PC de Ber (BER-PC): las carpetas "Desktop" y "FlareBelt" de Remote Control figuran como no disponibles para las sesiones en la nube. Ber preguntó si usar D: en vez de C:. Ver pendientes.
+
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
 Ber pidió marcar temporada, ofrecer los anteriores al marcar (y los siguientes al desmarcar) y ordenar capítulos del primero o del más nuevo. Ber dijo "hacelo" a la propuesta con las opciones recomendadas: no preguntar al terminar en el reproductor, contar también lo emitido según TMDb y usar un orden para todas las series.
 - **Beta 26** (d47c8de, CI verde): `scan/Marks.kt` (puro, probado), `Library.episodesFor` (trae de TMDb las temporadas que falten, `Tmdb.seasonNumbers`), `Player.markMany/restore`, `Simkl.changedMany` (un solo envío), DAO `putWatches/watchesStarting`, `Show.upToDate`. En la ficha: "Al día" con "Deshacer", marcar o desmarcar la temporada, pregunta "Sí, todos / Solo este", "Orden: del primero / del más nuevo" (`ViewPrefs.episodesNewest`), botones de la cabecera en FlowRow. 42 tests JVM. No se probó en la tele.

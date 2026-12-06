@@ -71,3 +71,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## General
 - [ ] Botón de donación opcional ("☕ Invitame un cafecito"): falta el link del usuario (Cafecito / Ko-fi / GitHub Sponsors).
+
+## Herramientas
+- [ ] graphify en el script de arranque del entorno "Android recauchutado" (Ber aprueba el cartel). Ver [herramientas/graphify.md](herramientas/graphify.md).
+- [ ] Pasar los `; private set` a dos renglones en FlareBelt y GestuBernS para que graphify lea bien Kotlin (esperar "hacelo").
+- [ ] Hook de graphify en modo suave en FlareBelt y GestuBernS, con `graphify-out/` en `.gitignore`.
+- [ ] PC de Ber: Remote Control no ofrece "Desktop" ni "FlareBelt" (BER-PC) a las sesiones en la nube. Probar: actualizar la app de Claude en la PC; en Ajustes → Claude Code → Remote Control permitir que las sesiones en la nube usen la carpeta; si sigue, probar una carpeta en D: (no hay certeza de que la unidad sea la causa). Alternativa segura: trabajar en una sesión que corra en la PC (app de escritorio o `claude remote-control` en esa carpeta).

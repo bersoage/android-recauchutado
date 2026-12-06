@@ -7,6 +7,7 @@ Ninguna charla sabe lo que hicieron las otras, salvo lo que esté escrito acá.
 1. Leé [REGLAS.md](REGLAS.md). Son obligatorias.
 2. Leé la ficha de la app en la que vas a trabajar (`apps/…`) y, si toca G2B o Q'App, [integracion/gestuberns-qapp.md](integracion/gestuberns-qapp.md).
 3. Mirá las últimas entradas de [BITACORA.md](BITACORA.md) y [pendientes.md](pendientes.md).
+4. Para buscar en el código gastando menos tokens: [herramientas/graphify.md](herramientas/graphify.md) (instalarlo al arrancar, solo `graphify update .`).
 
 ## Al terminar algo (OBLIGATORIO)
 Cada vez que se publique un cambio (un commit, una beta, un documento, una decisión del usuario):

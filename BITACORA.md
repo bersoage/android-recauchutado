@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Ber: "hacelo" a Quitar/Eliminar y a seguir con Simkl en paralelo.
+- **Beta 23** (ed96900, CI verde): cuadro "Quitar o borrar" en las fichas de peli, capítulo y Otros (versión elegida): "No es peli ni serie", "Quitar de la biblioteca" (tabla `excluded`, Room v8, Ajustes → Excluidos) y "Eliminar archivo" (`scan/Remove.kt`: SMB con permiso DELETE revisado antes y otra vez al borrar; local con `MediaStore.createDeleteRequest` o directo con acceso a todos los archivos; doble confirmación; se elige la copia).
+- **Beta 24** (a933abe, CI verde): Simkl con AUTH V2 (el V1 se da de baja ~abril 2027). `simkl/SimklSync.kt` (puro, probado: parseo de all-items, merge "gana lo más reciente / la cola local manda", cuerpos de history y scrobble) y `simkl/Simkl.kt` (device flow, refresh, cola en prefs, activities + date_from, ids_only para lo sacado, scrobble start/pause, `pageUrl`). Tarjeta en Ajustes y "Ver en Simkl". 38 tests JVM. **Sin probar contra Simkl:** falta el client_id. Se creó el entorno "Android recauchutado" (red con api.simkl.com y los docs).
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Beta 21 probada: foco, orden de series por el último capítulo y nombres de capítulos andan bien. Ber pidió los subtítulos en 3 columnas, solo el idioma.
 - **Beta 22** (5bd6e7f, CI verde): `TechPanel` → Subtítulos sin Formato ni Nombre, idiomas en 3 columnas llenadas de arriba abajo.
 - Siguiente: Simkl. Bloqueado: hace falta el `client_id` de Simkl (secreto `SIMKL_CLIENT_ID`, lo carga Ber) y que la red de la sesión deje entrar a api.simkl.com para leer los docs y probar.

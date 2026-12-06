@@ -56,8 +56,13 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Foco que se iba al menú al indexar y otras 7 causas (beta 21).
 - [x] Probar la beta 21 (foco, orden por último capítulo y nombres: anduvo).
 - [x] Subtítulos en 3 columnas (beta 22).
-- [ ] Ber: registrar la app en Simkl y cargar el secreto `SIMKL_CLIENT_ID` en GitHub; habilitar api.simkl.com en la red de la sesión.
-- [ ] Siguiente: Simkl (login con código, sincronizar lo visto, scrobble).
+- [x] Red de la sesión con api.simkl.com (entorno "Android recauchutado").
+- [x] Quitar de la biblioteca, Eliminar archivo, "No es peli ni serie" en la ficha (beta 23).
+- [x] Simkl: login, sincronización, cola, scrobble y "Ver en Simkl" (beta 24, sin probar).
+- [ ] Ber: registrar FlareBelt en Simkl con **AUTH V2**, tipo "TV, devices & command line", y pasar el client_id (es público) o cargarlo como secreto `SIMKL_CLIENT_ID`.
+- [ ] Probar Simkl con la cuenta de Ber: login, primera sincronización, marcar/desmarcar en los dos lados, scrobble.
+- [ ] Probar la beta 23: quitar, volver a mostrar, eliminar en la PC y en la tele.
+- [ ] Simkl pendiente: playback entre dispositivos (`/sync/playback`), marcar en bloque y Próximamente.
 - [ ] Ber: borrar a mano las releases `build-log-2`, `build-log-14` y `build-log-19` en GitHub (la sesión no tiene permiso).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [x] Agregar su `CLAUDE.md` (2026-12-04).

@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Beta 14 (7500fdc, CI verde): tercera línea con la ruta completa de cada archivo (`//PC/compartida/…` o `/storage/…`), indexación y TMDb siguen con la app cerrada (aviso de Android con "Pausar"), WorkManager cada 6 h y al enchufar USB (solo en Automática), maqueta de serie a "Próximamente", nota de TMDb comercial en PENDIENTES. Las releases `build-log-2` y `build-log-14` no se pudieron borrar desde la sesión (403): las borra Ber a mano.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 - **Beta 12 confirmada** por Ber ("parece que anda bien").
 - **Beta 13:** nivel 2 (ficha de peli, serie u otro video a pantalla completa, reemplaza al cartel flotante) y nivel 3 "Buscar en TMDb" para corregir como NOVA: título/año editables, Peli/Serie, todas o una versión, "No es peli ni serie", corregir temporada/capítulo, "Volver a lo automático". Corrección manual por huella (`matches.manual`). Volver sube un nivel y devuelve el foco a la carátula.
 

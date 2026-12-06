@@ -37,7 +37,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Indexar en segundo plano con la app cerrada (beta 14).
 - [ ] Probar la beta 11 en la tele: ¿reconoce bien? Anotar los nombres que fallen.
 - [x] Corrección manual de coincidencias y pasar un Otro video a Peli o Serie (beta 13).
-- [ ] Probar la beta 13: ficha, Volver con foco en la carátula, Buscar en TMDb, y que haya llegado sola por el actualizador.
+- [x] Probar la beta 13 (anduvo bien).
+- [x] Ruta completa, segundo plano, escaneo periódico y por USB, maqueta y nota TMDb (beta 14).
+- [ ] Probar la beta 14: tercera línea con la ruta, cerrar la app indexando (aviso), enchufar un USB, y que haya llegado sola por el actualizador.
+- [ ] Ber: borrar a mano las releases `build-log-2` y `build-log-14` en GitHub (la sesión no tiene permiso).
 - [ ] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [ ] ¿Borrar la release vacía `build-log-2`? (Ber no respondió).
 - [x] Agregar su `CLAUDE.md` (2026-12-04).

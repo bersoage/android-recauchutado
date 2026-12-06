@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+- **Beta 11: TMDb.** Parser de nombres adaptado de NOVA (Apache 2.0, con créditos), identificación por huella (tabla `matches`) y pelis/series de TMDb (tabla `titles`, Room v3). Tres grupos: Pelis (grilla por estreno mundial), Series (grilla) y **Otros videos** (sección nueva). Varias versiones = una sola peli; la fecha de agregada es de la peli, así que reemplazar 1080p por 4K no la vuelve "recién agregada". "Agenda" pasó a "Próximamente". Atribución de TMDb en Acerca de. Probado en JVM (parser, armado de la biblioteca y elección del resultado); TMDb real sin probar (desde la sesión no hay acceso a TMDb).
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 - **Docs con lo de la ficha de NOVA** (charla del 5 dic en claude.ai, con capturas en `docs/charlas/` de FlareBelt): "Próximamente" / "Soon" reemplaza a Agenda; fecha de estreno siempre mundial; el reemplazo de versión conserva todo; REQUISITOS §13 (ficha de peli: versiones, subtítulos preferidos, póster y fondo elegibles, reparto con fotos, Quitar / Eliminar con doble confirmación solo si la fuente se puede escribir) y §14 (subtítulos online al final). Se mantuvieron §2b y la regla de navegación, que el zip no traía.
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS

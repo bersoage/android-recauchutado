@@ -32,7 +32,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.
 - [ ] Escaneo periódico en segundo plano y al enchufar un USB.
 - [x] Decidir reemplazo de versión (conserva todo) y fecha de estreno (mundial) (2026-12-06).
-- [ ] Beta 11: TMDb (parser de nombres de NOVA, grupos Pelis / Series / Otros videos, pósters, atribución).
+- [x] Beta 11: TMDb, grupos Pelis / Series / Otros videos, carátulas y atribución (2026-12-06).
+- [ ] Probar la beta 11 en la tele: ¿reconoce bien? Anotar los nombres que fallen.
+- [ ] Corrección manual de coincidencias (y pasar un Otro video a Peli o Serie).
 - [ ] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [ ] ¿Borrar la release vacía `build-log-2`? (Ber no respondió).
 - [x] Agregar su `CLAUDE.md` (2026-12-04).

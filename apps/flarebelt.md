@@ -49,6 +49,7 @@
 - **Beta 8 (2026-12-05):** navegación con el control según `docs/UI.md` → «Navegación con el control». **Toda pantalla nueva (niveles 2+) tiene que respetarla**: Volver sube un nivel y deja el foco en lo elegido.
 - **Beta 9 (2026-12-05):** arreglo del cierre de la beta 8. **Lección:** nunca apuntar el foco (focusProperties, focusRestorer) a un FocusRequester de un ítem de LazyColumn: puede no estar dibujado.
 - **Beta 10 (2026-12-06):** ver BITACORA. Escala por `LocalDensity` (TV ×0,75 × Chico 0,85 / Normal 1 / Grande 1,18), guardada en SharedPreferences «ajustes».
+- **Beta 11 (2026-12-06):** TMDb. `NameParser` (NOVA), `Match.pickCandidate` (sin año pide título casi igual: mejor Otros videos que una carátula equivocada), `Tmdb` (un pedido de detalle con `translations`: es-AR → es-MX → es-ES → original), Coil para carátulas, Room v3 (`matches` por huella, `titles` con `addedAt` de la peli). Cartel de detalle con versiones; la ficha completa va en la etapa de pantallas. APK 13,3 MB.
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

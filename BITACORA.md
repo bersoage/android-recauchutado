@@ -9,6 +9,11 @@ Ber quiere un nombre prolijo del APK de Just para recomendarlo desde el código 
 - Se le pasó a la sesión de FlareBelt: botón que baje e instale Just con ese link (a proponer a Ber).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: lo que cambia en Simkl solo aparece con el botón manual. Causa: `Simkl.syncSoon()` no se llamaba desde ningún lado (la entrada de la beta 24 decía que estaba en `onStart`). "Hacelo" a 1 y 2.
+- **Beta 30** (5783d96, CI verde): sincroniza al entrar (como mucho cada 1 min) y cada 10 min con la app a la vista. Primero `/sync/activities`, baja datos solo si cambió algo.
+- Ber pidió una sección **Próximamente** como el "Next" de la app de Simkl (captura): pendiente de propuesta.
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: con la indexación automática Pelis y Series quedaban vacías ("la indexación debe ser de fondo mientras veo lo ya indexado"), que Otros videos vaya dentro de Index, y un botón para bajar Just desde Ajustes (Just publicó un APK con nombre fijo). Ber dijo "hacé todo": van las opciones recomendadas.
 - **Beta 29** (1b575a3, CI verde): biblioteca que no se vacía (armado que no se cancela), Otros videos como tarjeta y nivel 2 de Index, botón Instalar/Actualizar JustAnotherPlayer en Reproducción y en el cartel de "no hay reproductor".
 - No se pudo confirmar la causa con `adb`: la tele está en otra red (192.168.2.x) que la PC (192.168.1.x).

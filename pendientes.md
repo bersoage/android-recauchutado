@@ -71,6 +71,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Ítem **Index** en el menú lateral con todo lo del índice separado de Ajustes (beta 28).
 - [ ] Probar la beta 28: Index con Fuentes, Indexación, TMDb, Análisis y Excluidos; Ajustes más corto.
 - [x] Pelis/Series ya no quedan vacías al indexar, Otros videos dentro de Index, botón para instalar JustAnotherPlayer (beta 29).
+- [x] Simkl se sincroniza solo al entrar y cada 10 min (beta 30; antes `syncSoon()` no se llamaba nunca).
+- [ ] Probar la beta 30: cambiar algo en Simkl desde el celular y entrar a FlareBelt.
 - [ ] Probar la beta 29: abrir la app indexando (¿se ven las pelis?), Index → Otros videos → Ver → Volver, Ajustes → Instalar/Actualizar Just.
 - [ ] `adb` a la tele: la PC está en 192.168.1.x y la tele en 192.168.2.128 (otra red, no hay ping). Ponerlas en la misma red y activar Depuración por red.
 - [ ] Simkl pendiente: playback entre dispositivos (`/sync/playback`) y Próximamente.

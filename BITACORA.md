@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Beta 15 anda, pero el foco se iba al menú al tocar un orden (cambiaba el tipo de botón). Beta 16 (304f776, CI verde; un intento antes falló por un `source()` duplicado en el DAO, log `build-log-19`): arreglo del foco + reproducción con JustAnotherPlayer. Todos los archivos van por un servidor HTTP propio en 127.0.0.1 (como NOVA, que ya andaba con Just), API de MX Player con `return_result`; visto por umbral (80–95%, 90 por defecto) o `playback_completion`, si no empezada con posición. Tabla `watch` (Room v5). Retomar/Desde el principio/Marcar vista, Seguir viendo, Empezadas y filtro Todas/No vistas/Empezadas. Simkl sigue pendiente.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Beta 14 confirmada por Ber ("anda bien"). Beta 15 (dd3a687, CI verde): orden en Pelis (Estreno, Nombre, Agregada, Puntaje, Tamaño) y Series (Nombre, Estreno, Último en el disco, Puntaje), en las dos direcciones, filtro "Solo 4K", todo guardado; Inicio con filas Estrenos más nuevos, Series con capítulos nuevos, Mejor puntuadas y En 4K; fondo de TMDb en las fichas. Decisión: "No vistas"/"Empezadas"/"Seguir viendo" esperan a la reproducción (el visto sale de ahí; Simkl solo sincroniza).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS

@@ -60,6 +60,7 @@
 - **Beta 19 (2026-12-06):** `Player.players/pick/picking` + `PickPlayer` en MainActivity; `Tech.trackLang/forcedByName`, `TECH_PARSER = 2`, `unanalyzed(parser)`; `Library.pauseAnalysis/resumeAnalysis`; Levels: `Head(below)`, `VersionPicker`, `TechPanel` (`InfoBox`, `InfoLine`, `Table`), sin `Versions`.
 - **Beta 20 (2026-12-06):** `Tech.langName/langBase/bcp` (Locale de Android + `B_CODES`), `trackLang(code, name, untagged)`, `TECH_PARSER = 3`; `Library.probe(s)` y conectada al abrir en `scanSource`; `Player.play` prueba la fuente antes de avisar "desconectada".
 - **Beta 21 (2026-12-06):** `ui/FocusKeep.kt` (`FocusKeep`, `Modifier.keep(key, vecinas)`), `rescue()` y `inMenu` en `TvRoot`; `posterGrid` por número de fila + `key()` por peli; `Pill` siempre `Button`. `EpisodeInfoRow`/`SeasonFetchRow` (Room v7), `Tmdb.season`, `Library.fetchSeasons`, `Episode.name/airDate/still/overview`, `Show.latest/lastAired`, `buildLib(..., episodeInfos, base)`, `dayLabel` en Levels.
+- **Beta 22 (2026-12-06):** subtítulos en 3 columnas, solo idioma (`TechPanel`).
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

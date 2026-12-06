@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Beta 21 probada: foco, orden de series por el último capítulo y nombres de capítulos andan bien. Ber pidió los subtítulos en 3 columnas, solo el idioma.
+- **Beta 22** (5bd6e7f, CI verde): `TechPanel` → Subtítulos sin Formato ni Nombre, idiomas en 3 columnas llenadas de arriba abajo.
+- Siguiente: Simkl. Bloqueado: hace falta el `client_id` de Simkl (secreto `SIMKL_CLIENT_ID`, lo carga Ber) y que la red de la sesión deje entrar a api.simkl.com para leer los docs y probar.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Ber: al indexar, cada peli nueva mandaba el foco a "Inicio" del menú ("hay muchas cosas que llevan al mismo foco, buscá todas"), y Series → Estreno debe ordenar por el estreno del último capítulo del disco ("una serie de 2024 con un capítulo de ayer no puede quedar en 2024").
 - **Beta 21** (702c33d, CI verde): red de seguridad del foco (`ui/FocusKeep.kt`, `Modifier.keep`, `rescue()` en TvRoot: si el contenido pierde el foco y no está en el menú, vuelve a lo mismo o a una vecina). Causas arregladas: filas de la grilla con clave de la primera peli (ahora por número y cada carátula por su peli), filas de Inicio, Otros que pasan a Pelis, capítulos de la serie, `Pill` que cambiaba de tipo, botones de Indexación que se van, renglón "sin analizar" enfocable. Capítulos desde TMDb (`Tmdb.season`, tablas `episode_info` y `season_fetch`, Room v7, `fetchSeasons` tras identificar), `Show.latest/lastAired`, orden Estreno por el último capítulo, "Último: T2 E5 · fecha" en la carátula, nombre/argumento/imagen en capítulos. 34 tests JVM. Lo del foco no se pudo probar sin la tele.
 

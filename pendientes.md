@@ -54,7 +54,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt.
 - [x] Nombre, estreno e imagen de cada capítulo desde TMDb; Series → Estreno por el último capítulo (beta 21).
 - [x] Foco que se iba al menú al indexar y otras 7 causas (beta 21).
-- [ ] Probar la beta 21: indexar con el foco en la grilla, en Otros y en Pausar; orden de Series por Estreno; nombres de capítulos.
+- [x] Probar la beta 21 (foco, orden por último capítulo y nombres: anduvo).
+- [x] Subtítulos en 3 columnas (beta 22).
+- [ ] Ber: registrar la app en Simkl y cargar el secreto `SIMKL_CLIENT_ID` en GitHub; habilitar api.simkl.com en la red de la sesión.
 - [ ] Siguiente: Simkl (login con código, sincronizar lo visto, scrobble).
 - [ ] Ber: borrar a mano las releases `build-log-2`, `build-log-14` y `build-log-19` en GitHub (la sesión no tiene permiso).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".

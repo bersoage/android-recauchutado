@@ -9,6 +9,12 @@ Ber quiere un nombre prolijo del APK de Just para recomendarlo desde el código 
 - Se le pasó a la sesión de FlareBelt: botón que baje e instale Just con ese link (a proponer a Ber).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: que el usuario elija cada cuánto indexar y sincronizar, y una sección Próximamente como el "Next" de Simkl (captura). "Hacé todo": opciones recomendadas, y en Próximamente entran las series que se ven en Simkl + las del interruptor.
+- **Beta 31** (7cc4b6c, CI verde): Index → «Revisar el disco» (al abrir / 1 h / 6 h / 1 día / a mano) y «Al enchufar un USB»; Ajustes → Simkl «Traer cambios» (10 min / 30 / 1 h / a mano).
+- **Beta 32** (e12d19a, CI verde): pantalla Próximamente (Hoy / Esta semana / Más adelante, cuenta regresiva), interruptor en la ficha, apagado solo al terminar la serie. Falta la sección gris en la ficha.
+- Nada probado en la tele.
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: lo que cambia en Simkl solo aparece con el botón manual. Causa: `Simkl.syncSoon()` no se llamaba desde ningún lado (la entrada de la beta 24 decía que estaba en `onStart`). "Hacelo" a 1 y 2.
 - **Beta 30** (5783d96, CI verde): sincroniza al entrar (como mucho cada 1 min) y cada 10 min con la app a la vista. Primero `/sync/activities`, baja datos solo si cambió algo.
 - Ber pidió una sección **Próximamente** como el "Next" de la app de Simkl (captura): pendiente de propuesta.

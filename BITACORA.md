@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+- **Beta 12 confirmada** por Ber ("parece que anda bien").
+- **Beta 13:** nivel 2 (ficha de peli, serie u otro video a pantalla completa, reemplaza al cartel flotante) y nivel 3 "Buscar en TMDb" para corregir como NOVA: título/año editables, Peli/Serie, todas o una versión, "No es peli ni serie", corregir temporada/capítulo, "Volver a lo automático". Corrección manual por huella (`matches.manual`). Volver sube un nivel y devuelve el foco a la carátula.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 - **Beta 12:** con la 11, Ber vio "150 videos esperando TMDb" y el escaneo trabado en Desktop (TMDb esperaba a que terminara todo). Ahora: motor de escaneo por carpeta (`scan/Engine.kt`, probado en JVM: pausar/seguir, red cortada, archivo lento, movidos) con estado guardado en `scan_state` (Room v4); fuentes en paralelo; TMDb en paralelo (4 a la vez) disparado por cada tanda nueva; Ajustes → Indexación (Automática/Manual, Pausar/Seguir/Cancelar); cartel al abrir con pausadas; huella con límite de 30 s. Actualizador: plan B por github.com/…/releases/latest (la API sin token tiene 60/h por IP y con CGNAT se agota) y errores con la causa.
 - Intento de usar la PC de Ber (BER-PC) por Remote Control: aparece pero "not available" para sesiones en la nube. Se sigue desde la nube.
 

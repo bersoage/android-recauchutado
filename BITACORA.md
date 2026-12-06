@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Beta 16 probada: la reproducción anda y Just devuelve el % (16%). Ber pidió: ver qué versión se reproduce, el capítulo como nivel 3, que el foco no se vaya al menú al volver del reproductor, que tocar una sección del menú vuelva siempre a su nivel 1, y el análisis técnico (HDR, DV, audio). Decidió que lo visto y la posición se comparten entre versiones (no tocar).
+- **Beta 17** (bc3d278): nivel 3 de capítulo, Nav con "desde dónde" por nivel, botón único Reproducir/Retomar con la calidad, foco al botón al volver del reproductor (`Player.returned`), menú siempre al nivel 1.
+- **Beta 18** (991141c): `scan/Tech.kt` lector propio MKV/MP4 (29 tests JVM con archivos de ffmpeg y un MKV con DV armado a mano), tabla `tech` (Room v6), análisis en segundo plano, insignias, tres renglones por versión, "Reproducir 4K DV", filtros Dolby Vision y Audio en español. Ojo: las notas de la beta 18 dicen que el análisis "pausa con el resto", pero "Pausar" solo frena los escaneos; el análisis sigue.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Beta 15 anda, pero el foco se iba al menú al tocar un orden (cambiaba el tipo de botón). Beta 16 (304f776, CI verde; un intento antes falló por un `source()` duplicado en el DAO, log `build-log-19`): arreglo del foco + reproducción con JustAnotherPlayer. Todos los archivos van por un servidor HTTP propio en 127.0.0.1 (como NOVA, que ya andaba con Just), API de MX Player con `return_result`; visto por umbral (80–95%, 90 por defecto) o `playback_completion`, si no empezada con posición. Tabla `watch` (Room v5). Retomar/Desde el principio/Marcar vista, Seguir viendo, Empezadas y filtro Todas/No vistas/Empezadas. Simkl sigue pendiente.
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS

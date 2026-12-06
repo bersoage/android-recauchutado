@@ -96,6 +96,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 24 (2026-12-06):** `simkl/SimklSync.kt` + `simkl/Simkl.kt`, `BuildConfig.SIMKL_CLIENT_ID` (secreto `SIMKL_CLIENT_ID` o `simkl.clientId`), ganchos en `Player.play/onResult/mark`, `Simkl.syncSoon()` en `onStart`, `SimklCard`, `SimklLink`. DAO `titlesNow/watchesNow`.
 - **Beta 25 (2026-12-06):** client_id de Simkl por defecto en `app/build.gradle.kts` (App #8277538, AUTH V2 con PIN, sin client_secret).
 - **Beta 26 (2026-12-06):** `scan/Marks.kt`, `Library.episodesFor`, `Tmdb.seasonNumbers`, `Player.markMany/restore`, `Simkl.changedMany`, DAO `putWatches/watchesStarting`, `Show.upToDate`, `ViewPrefs.episodesNewest`, `Ask` (diálogo con foco en "sí").
+- **Beta 27 (2026-12-06):** `Ask(title, note, danger)` en Levels (con `danger` el foco arranca en No), Quitar y Eliminar con Sí / No; `ui/Aviso.kt` (`Aviso.show`, `AvisoHost` en MainActivity: cartelito abajo, sin foco, 5 s).
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

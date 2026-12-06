@@ -64,6 +64,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 23: quitar, volver a mostrar, eliminar en la PC y en la tele.
 - [x] Marcar en bloque: temporada, "Al día", anteriores/siguientes, orden de capítulos (beta 26).
 - [ ] Probar la beta 26 en la tele.
+- [x] Quitar y Eliminar con Sí / No, foco en No al borrar y aviso al quitar (beta 27).
+- [ ] Probar la beta 27: Quitar → aviso → Ajustes → Excluidos → Volver a mostrar; Eliminar con el foco en No.
+- [ ] Ítem **Index** en el menú lateral con todo lo del índice separado de Ajustes (propuesto, esperar "hacelo").
 - [ ] Simkl pendiente: playback entre dispositivos (`/sync/playback`) y Próximamente.
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".

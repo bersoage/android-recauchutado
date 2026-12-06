@@ -3,6 +3,12 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber, probando la 23: al quitar una peli no sabía cómo traerla de vuelta. Pidió que Quitar y Eliminar pregunten "¿estás seguro? sí / no". "Hacelo" a la propuesta de tres puntos.
+- **Beta 27** (2ec64fb, CI verde, compilada antes en la PC): Quitar con Sí / No y "Para volver a mostrarla: Ajustes → Excluidos" resaltado; aviso abajo al quitar; Eliminar con Sí / No, "No se puede deshacer" y el foco en No.
+- Gh logueado con la cuenta de Ber; se borraron `build-log-2/14/19` con su OK.
+- Ber pidió un ítem lateral **Index** con todo lo del índice aparte: propuesto, sin hacer.
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Primera sesión propia de FlareBelt, corriendo en la PC (`C:\dev\FlareBelt`). Ber dijo "hacelo" a preparar la PC.
 - Instalado: GitHub CLI (winget), SDK de Android (cmdline-tools, android-35, build-tools 34, platform-tools/adb) en `C:\Android\Sdk`, Gradle 8.9 en `C:\Android\gradle-8.9`. Licencias del SDK aceptadas. `ANDROID_HOME`, `JAVA_HOME`, `PATH` y `JAVA_TOOL_OPTIONS` (arreglo del loopback de Java) como variables del usuario. `local.properties` con `sdk.dir` (no va al repo).
 - Beta 26 compila acá (`assembleDebug`) y pasan los 42 tests JVM. Sin cambios de código.

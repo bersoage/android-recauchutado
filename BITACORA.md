@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Ber pidió marcar temporada, ofrecer los anteriores al marcar (y los siguientes al desmarcar) y ordenar capítulos del primero o del más nuevo. Ber dijo "hacelo" a la propuesta con las opciones recomendadas: no preguntar al terminar en el reproductor, contar también lo emitido según TMDb y usar un orden para todas las series.
+- **Beta 26** (d47c8de, CI verde): `scan/Marks.kt` (puro, probado), `Library.episodesFor` (trae de TMDb las temporadas que falten, `Tmdb.seasonNumbers`), `Player.markMany/restore`, `Simkl.changedMany` (un solo envío), DAO `putWatches/watchesStarting`, `Show.upToDate`. En la ficha: "Al día" con "Deshacer", marcar o desmarcar la temporada, pregunta "Sí, todos / Solo este", "Orden: del primero / del más nuevo" (`ViewPrefs.episodesNewest`), botones de la cabecera en FlowRow. 42 tests JVM. No se probó en la tele.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Ber registró FlareBelt en Simkl (AUTH V2, PIN, App #8277538, sin client_secret) y pasó el client_id, que Simkl marca como público.
 - **Beta 25** (4d58c47, CI verde): client_id de Simkl por defecto en `app/build.gradle.kts` (el secreto `SIMKL_CLIENT_ID` o `simkl.clientId` lo pisan). Probado en vivo: `POST /oauth2/device` devolvió un código. Los tokens del usuario solo quedan en el aparato. Falta que Ber lo pruebe con su cuenta.
 

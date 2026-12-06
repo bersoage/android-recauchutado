@@ -9,6 +9,11 @@ Ber quiere un nombre prolijo del APK de Just para recomendarlo desde el código 
 - Se le pasó a la sesión de FlareBelt: botón que baje e instale Just con ese link (a proponer a Ber).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: con la indexación automática Pelis y Series quedaban vacías ("la indexación debe ser de fondo mientras veo lo ya indexado"), que Otros videos vaya dentro de Index, y un botón para bajar Just desde Ajustes (Just publicó un APK con nombre fijo). Ber dijo "hacé todo": van las opciones recomendadas.
+- **Beta 29** (1b575a3, CI verde): biblioteca que no se vacía (armado que no se cancela), Otros videos como tarjeta y nivel 2 de Index, botón Instalar/Actualizar JustAnotherPlayer en Reproducción y en el cartel de "no hay reproductor".
+- No se pudo confirmar la causa con `adb`: la tele está en otra red (192.168.2.x) que la PC (192.168.1.x).
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: "agregá un ítem lateral que se llame Index, quiero todo lo que es índice de archivos separado". "Hacelo" a la propuesta.
 - **Beta 28** (d306aa1, CI verde): ítem **Index** entre Buscar y Ajustes con Fuentes, Indexación, TMDb, Análisis técnico y Excluidos. Ajustes solo con lo general. `docs/UI.md` al día.
 

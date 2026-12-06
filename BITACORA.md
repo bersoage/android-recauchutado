@@ -2,6 +2,13 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-06 · FlareBelt · charla de GestuBernS
+Ber: "meté todo desde que arrancamos FlareBelt y le damos su propia sesión".
+- [apps/flarebelt-charla.md](apps/flarebelt-charla.md): todos los mensajes de Ber sobre FlareBelt, textuales (sin secretos).
+- `apps/flarebelt.md` → "Cómo trabaja una sesión de FlareBelt": arranque, trato con Ber, compilar/publicar, lecciones del foco, Simkl, red.
+- Repo de FlareBelt: `tools/jvmtest/` con los 42 tests JVM (antes vivían en un directorio temporal de la sesión).
+- Se abre una sesión nueva solo para FlareBelt; la charla de GestuBernS deja de tocar FlareBelt.
+
 ## 2026-12-06 · Herramientas · charla de GestuBernS
 Ber pidió instalar graphify y ver cómo ahorrar tokens con eso. Se instaló en el contenedor y se probó con una copia de FlareBelt. Todo anotado en [herramientas/graphify.md](herramientas/graphify.md) para que lo aprendan las charlas nuevas.
 - Sirve: grafo del código sin gastar tokens, preguntas ~5 veces más baratas que leer los archivos.

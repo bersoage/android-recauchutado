@@ -19,6 +19,36 @@
 - Al usuario se le pasa el **link de descarga** en un bloque de código, no el APK.
 - Link fijo: `https://github.com/bersoage/FlareBelt/releases/latest/download/FlareBelt.apk`
 
+## Cómo trabaja una sesión de FlareBelt (traspaso del 2026-12-06)
+Desde el 2026-12-06 FlareBelt tiene **su propia sesión**. Antes se hizo entera en la charla de GestuBernS (betas 1 a 26).
+Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arrancar:
+1. Leer `LEER-PRIMERO.md` y `REGLAS.md` de este hub, esta ficha, la charla y las últimas entradas de BITACORA y pendientes.
+2. Leer **todos** los docs del repo de FlareBelt (`CLAUDE.md`, `docs/`). Ber: "igual siempre lee los docs por que estan re completos".
+3. Instalar graphify si conviene: [../herramientas/graphify.md](../herramientas/graphify.md).
+
+**Con Ber:**
+- Primero se propone, después se hace: nada hasta "hacelo" (o "dale" a una propuesta concreta). Si dice "hacé todo" sin elegir entre opciones, van las recomendadas y se avisa.
+- Castellano rioplatense, corto, irreverente; le gustan las puteadas ("boludo").
+- Propuestas numeradas con la opción recomendada marcada; así contesta "1 si 2 no 3 bien".
+- Al terminar cada beta: link de descarga en bloque de código + qué probar.
+- Los grupos se muestran siempre ordenados alfabéticamente.
+
+**Compilar y publicar:**
+- `git push` a `main` → GitHub Actions compila, firma y publica la beta (el mensaje del commit es la lista de cambios que ve la app). Firmar los commits con «@Sr.BernS - Bernardo Soage - Corrientes Argentina» en el cuerpo.
+- Esperar el resultado: `gh run list -R bersoage/FlareBelt -L 1 --json status,conclusion,headSha`. Si falla, el log queda como asset de una release `build-log-N`.
+- No hay SDK de Android en el contenedor: lo que no se puede compilar acá se revisa a mano y se deja que el CI diga. Errores que ya pasaron: funciones repetidas en el DAO (`Db.kt`, dos veces), imports faltantes.
+- Tests JVM: `tools/jvmtest/` del repo (`gradle test -q`, 42 tests). Correrlos antes de cada push que toque lógica pura.
+
+**Lecciones del foco (Android TV), no repetir:**
+- Nunca cambiar el tipo de un composable que puede tener el foco (`Pill` siempre es `Button`; cambian colores y texto).
+- Items con `key()` por identidad, nunca por posición; `Modifier.keep(clave, vecinas)` en todo lo que pueda desaparecer o moverse (red de seguridad `FocusKeep` + `rescue()` en `TvRoot`).
+- Nunca apuntar el foco a un `FocusRequester` de un ítem de LazyColumn (puede no estar dibujado).
+- Navegación por niveles (docs/UI.md): Volver sube un nivel y deja el foco en lo elegido; tocar una sección del menú vuelve a su nivel 1.
+
+**Simkl:** AUTH V2 con PIN, sin client_secret. El client_id es público y está en `app/build.gradle.kts`. Los tokens del usuario quedan solo en el aparato, nunca en el repo. Límites: 1 POST/s, 10 GET/s. Cada aparato conecta la cuenta de quien ingresa el PIN.
+
+**Red:** el entorno "Android recauchutado" deja entrar a api.simkl.com (y TMDb). La PC de Ber (BER-PC) por Remote Control no está disponible para sesiones en la nube (ver pendientes).
+
 ## Estado
 - **Beta 1 (publicada, 2026-12-04):**
   - Esqueleto Compose, ícono adaptativo y banner de TV, fuentes Space Grotesk e Inter.

@@ -68,6 +68,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Ber: borrar a mano las releases `build-log-2`, `build-log-14` y `build-log-19` en GitHub (la sesión no tiene permiso).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [x] Agregar su `CLAUDE.md` (2026-12-04).
+- [x] Traspaso a su propia sesión: charla, cómo trabajar y tests JVM en el repo (2026-12-06).
 
 ## General
 - [ ] Botón de donación opcional ("☕ Invitame un cafecito"): falta el link del usuario (Cafecito / Ko-fi / GitHub Sponsors).

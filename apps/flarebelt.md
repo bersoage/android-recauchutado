@@ -36,7 +36,8 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 **Compilar y publicar:**
 - `git push` a `main` → GitHub Actions compila, firma y publica la beta (el mensaje del commit es la lista de cambios que ve la app). Firmar los commits con «@Sr.BernS - Bernardo Soage - Corrientes Argentina» en el cuerpo.
 - Esperar el resultado: `gh run list -R bersoage/FlareBelt -L 1 --json status,conclusion,headSha`. Si falla, el log queda como asset de una release `build-log-N`.
-- No hay SDK de Android en el contenedor: lo que no se puede compilar acá se revisa a mano y se deja que el CI diga. Errores que ya pasaron: funciones repetidas en el DAO (`Db.kt`, dos veces), imports faltantes.
+- **Sesión local en la PC de Ber (desde 2026-12-06):** repo en `C:\dev\FlareBelt`, SDK en `C:\Android\Sdk` (platforms;android-35, build-tools 34, platform-tools con `adb`), Gradle 8.9 en `C:\Android\gradle-8.9` (la misma del CI), `gh` en `C:\Program Files\GitHub CLI`. Compilar antes de cada push: `gradle :app:assembleDebug` (anda, ~70 MB el debug). Ojo: Java tiraba `Unable to establish loopback connection`; se arregla con `JAVA_TOOL_OPTIONS=-Djdk.net.unixdomain.tmpdir=C:\Android\tmp` (ya quedó como variable del usuario).
+- En las sesiones de la nube no hay SDK: lo que no se puede compilar se revisa a mano y se deja que el CI diga. Errores que ya pasaron: funciones repetidas en el DAO (`Db.kt`, dos veces), imports faltantes.
 - Tests JVM: `tools/jvmtest/` del repo (`gradle test -q`, 42 tests). Correrlos antes de cada push que toque lógica pura.
 
 **Lecciones del foco (Android TV), no repetir:**

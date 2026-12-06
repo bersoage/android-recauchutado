@@ -70,6 +70,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Agregar su `CLAUDE.md` (2026-12-04).
 - [x] Traspaso a su propia sesión: charla, cómo trabajar y tests JVM en el repo (2026-12-06).
 
+- [x] PC de Ber lista para compilar: `gh`, SDK de Android 35, Gradle 8.9 y `adb`; la beta 26 compila y pasan los 42 tests JVM (2026-12-06).
+- [ ] Ber: correr `gh auth login` en la PC (una vez) para que la sesión vea el CI y borre los `build-log-*`.
+- [ ] Opcional: depuración por red en la tele para instalar y leer logs con `adb connect <ip-de-la-tele>`.
+
 ## General
 - [ ] Botón de donación opcional ("☕ Invitame un cafecito"): falta el link del usuario (Cafecito / Ko-fi / GitHub Sponsors).
 

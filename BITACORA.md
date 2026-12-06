@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Primera sesión propia de FlareBelt, corriendo en la PC (`C:\dev\FlareBelt`). Ber dijo "hacelo" a preparar la PC.
+- Instalado: GitHub CLI (winget), SDK de Android (cmdline-tools, android-35, build-tools 34, platform-tools/adb) en `C:\Android\Sdk`, Gradle 8.9 en `C:\Android\gradle-8.9`. Licencias del SDK aceptadas. `ANDROID_HOME`, `JAVA_HOME`, `PATH` y `JAVA_TOOL_OPTIONS` (arreglo del loopback de Java) como variables del usuario. `local.properties` con `sdk.dir` (no va al repo).
+- Beta 26 compila acá (`assembleDebug`) y pasan los 42 tests JVM. Sin cambios de código.
+- Falta: `gh auth login` lo hace Ber.
+
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
 Ber: "meté todo desde que arrancamos FlareBelt y le damos su propia sesión".
 - [apps/flarebelt-charla.md](apps/flarebelt-charla.md): todos los mensajes de Ber sobre FlareBelt, textuales (sin secretos).

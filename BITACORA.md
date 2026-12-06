@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: "agregá un ítem lateral que se llame Index, quiero todo lo que es índice de archivos separado". "Hacelo" a la propuesta.
+- **Beta 28** (d306aa1, CI verde): ítem **Index** entre Buscar y Ajustes con Fuentes, Indexación, TMDb, Análisis técnico y Excluidos. Ajustes solo con lo general. `docs/UI.md` al día.
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber, probando la 23: al quitar una peli no sabía cómo traerla de vuelta. Pidió que Quitar y Eliminar pregunten "¿estás seguro? sí / no". "Hacelo" a la propuesta de tres puntos.
 - **Beta 27** (2ec64fb, CI verde, compilada antes en la PC): Quitar con Sí / No y "Para volver a mostrarla: Ajustes → Excluidos" resaltado; aviso abajo al quitar; Eliminar con Sí / No, "No se puede deshacer" y el foco en No.
 - Gh logueado con la cuenta de Ber; se borraron `build-log-2/14/19` con su OK.

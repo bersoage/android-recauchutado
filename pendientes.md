@@ -65,13 +65,13 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Marcar en bloque: temporada, "Al día", anteriores/siguientes, orden de capítulos (beta 26).
 - [ ] Probar la beta 26 en la tele.
 - [ ] Simkl pendiente: playback entre dispositivos (`/sync/playback`) y Próximamente.
-- [ ] Ber: borrar a mano las releases `build-log-2`, `build-log-14` y `build-log-19` en GitHub (la sesión no tiene permiso).
+- [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [x] Agregar su `CLAUDE.md` (2026-12-04).
 - [x] Traspaso a su propia sesión: charla, cómo trabajar y tests JVM en el repo (2026-12-06).
 
 - [x] PC de Ber lista para compilar: `gh`, SDK de Android 35, Gradle 8.9 y `adb`; la beta 26 compila y pasan los 42 tests JVM (2026-12-06).
-- [ ] Ber: correr `gh auth login` en la PC (una vez) para que la sesión vea el CI y borre los `build-log-*`.
+- [x] Ber corrió `gh auth login` en la PC: la sesión ve el CI y publica (2026-12-06).
 - [ ] Opcional: depuración por red en la tele para instalar y leer logs con `adb connect <ip-de-la-tele>`.
 
 ## General

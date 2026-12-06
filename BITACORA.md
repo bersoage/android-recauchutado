@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+- **Docs con lo de la ficha de NOVA** (charla del 5 dic en claude.ai, con capturas en `docs/charlas/` de FlareBelt): "Próximamente" / "Soon" reemplaza a Agenda; fecha de estreno siempre mundial; el reemplazo de versión conserva todo; REQUISITOS §13 (ficha de peli: versiones, subtítulos preferidos, póster y fondo elegibles, reparto con fotos, Quitar / Eliminar con doble confirmación solo si la fuente se puede escribir) y §14 (subtítulos online al final). Se mantuvieron §2b y la regla de navegación, que el zip no traía.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 - **Beta 10:** botones que nunca se desactivan (un botón desactivado perdía el foco y la tele saltaba a Inicio), menú que solo cambia de sección si el usuario se mueve en él, interfaz 25 % más chica en TV con «Tamaño de la interfaz», menú lateral que entra entero y tecla Atrás.
 - Anotado en `docs/REQUISITOS.md` de FlareBelt: tres grupos Pelis / Series / **Otros videos** (pedido de Ber, para la etapa de TMDb). Reglas nuevas en `docs/UI.md`.
 

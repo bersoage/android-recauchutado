@@ -31,7 +31,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Secretos de firma cargados y beta 1 publicada (2026-12-04).
 - [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.
 - [ ] Escaneo periódico en segundo plano y al enchufar un USB.
-- [ ] Decidir con Ber el pendiente #1 (reemplazo de versión) y #2 (fecha de estreno) antes de TMDb.
+- [x] Decidir reemplazo de versión (conserva todo) y fecha de estreno (mundial) (2026-12-06).
+- [ ] Beta 11: TMDb (parser de nombres de NOVA, grupos Pelis / Series / Otros videos, pósters, atribución).
+- [ ] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
+- [ ] ¿Borrar la release vacía `build-log-2`? (Ber no respondió).
 - [x] Agregar su `CLAUDE.md` (2026-12-04).
 
 ## General

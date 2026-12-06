@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Ber: al indexar, cada peli nueva mandaba el foco a "Inicio" del menú ("hay muchas cosas que llevan al mismo foco, buscá todas"), y Series → Estreno debe ordenar por el estreno del último capítulo del disco ("una serie de 2024 con un capítulo de ayer no puede quedar en 2024").
+- **Beta 21** (702c33d, CI verde): red de seguridad del foco (`ui/FocusKeep.kt`, `Modifier.keep`, `rescue()` en TvRoot: si el contenido pierde el foco y no está en el menú, vuelve a lo mismo o a una vecina). Causas arregladas: filas de la grilla con clave de la primera peli (ahora por número y cada carátula por su peli), filas de Inicio, Otros que pasan a Pelis, capítulos de la serie, `Pill` que cambiaba de tipo, botones de Indexación que se van, renglón "sin analizar" enfocable. Capítulos desde TMDb (`Tmdb.season`, tablas `episode_info` y `season_fetch`, Room v7, `fetchSeasons` tras identificar), `Show.latest/lastAired`, orden Estreno por el último capítulo, "Último: T2 E5 · fecha" en la carátula, nombre/argumento/imagen en capítulos. 34 tests JVM. Lo del foco no se pudo probar sin la tele.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Beta 19 probada: el selector de reproductor, los botones de versión y la detección de DV/Atmos andan. Fallaban los idiomas de subtítulos (faltaban idiomas y los MKV sin marca salían sin idioma) y al pausar una fuente nueva lo indexado quedaba "desconectada".
 - **Beta 20** (ab1bc0e, CI verde): idiomas como NOVA (`langName` con la lista de Android en castellano y variante, `langBase`, códigos B→ISO; MKV sin marca = inglés salvo que el nombre diga otro; "und" = sin idioma; `TECH_PARSER` 3). La fuente queda conectada apenas se abre en `scanSource`; `Library.probe` al reproducir algo "desconectado" (idea de Ber). 33 tests JVM. Duda resuelta como NOVA: si la pista está marcada, manda la marca aunque el nombre diga "Latino".
 

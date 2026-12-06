@@ -49,10 +49,12 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Lista de reproductores, idiomas por nombre de pista, botones de versión con datos técnicos en cuadros, Pausar frena el análisis (beta 19).
 - [x] Probar la beta 19 (anduvo, salvo idiomas de subtítulos y "desconectada" al pausar → beta 20).
 - [x] Idiomas como NOVA y fuentes conectadas al abrir / probadas al reproducir (beta 20).
-- [ ] Probar la beta 20: ¿salen todos los idiomas de subtítulos? ¿Pausar una fuente nueva ya no la deja desconectada?
+- [ ] Probar la beta 20: ¿salen todos los idiomas de subtítulos? ¿Pausar una fuente nueva ya no la deja desconectada? ¿Reproducir prueba la fuente?
 - [ ] Probar con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido?
 - [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt.
-- [ ] Nombre e imagen de cada capítulo desde TMDb (detalle de temporada).
+- [x] Nombre, estreno e imagen de cada capítulo desde TMDb; Series → Estreno por el último capítulo (beta 21).
+- [x] Foco que se iba al menú al indexar y otras 7 causas (beta 21).
+- [ ] Probar la beta 21: indexar con el foco en la grilla, en Otros y en Pausar; orden de Series por Estreno; nombres de capítulos.
 - [ ] Siguiente: Simkl (login con código, sincronizar lo visto, scrobble).
 - [ ] Ber: borrar a mano las releases `build-log-2`, `build-log-14` y `build-log-19` en GitHub (la sesión no tiene permiso).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".

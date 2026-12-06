@@ -30,19 +30,18 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Definir qué hace: biblioteca para Android TV, reproduce con JustAnotherPlayer (2026-12-04).
 - [x] Secretos de firma cargados y beta 1 publicada (2026-12-04).
 - [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.
-- [ ] Escaneo periódico en segundo plano y al enchufar un USB.
+- [x] Escaneo periódico en segundo plano y al enchufar un USB (beta 14).
 - [x] Decidir reemplazo de versión (conserva todo) y fecha de estreno (mundial) (2026-12-06).
 - [x] Beta 11: TMDb, grupos Pelis / Series / Otros videos, carátulas y atribución (2026-12-06).
-- [ ] Probar la beta 12 en la tele (instalar por USB una vez más): Desktop, pausar/seguir, TMDb, y que la 13 llegue sola por el actualizador.
-- [ ] Indexar en segundo plano con la app cerrada (beta 14).
+- [x] Probar la beta 12 en la tele (instalar por USB una vez más): Desktop, pausar/seguir, TMDb, y que la 13 llegue sola por el actualizador.
+- [x] Indexar en segundo plano con la app cerrada (beta 14).
 - [ ] Probar la beta 11 en la tele: ¿reconoce bien? Anotar los nombres que fallen.
 - [x] Corrección manual de coincidencias y pasar un Otro video a Peli o Serie (beta 13).
 - [x] Probar la beta 13 (anduvo bien).
 - [x] Ruta completa, segundo plano, escaneo periódico y por USB, maqueta y nota TMDb (beta 14).
-- [ ] Probar la beta 14: tercera línea con la ruta, cerrar la app indexando (aviso), enchufar un USB, y que haya llegado sola por el actualizador.
+- [x] Probar la beta 14 (anduvo bien): tercera línea con la ruta, cerrar la app indexando (aviso), enchufar un USB, y que haya llegado sola por el actualizador.
 - [ ] Ber: borrar a mano las releases `build-log-2` y `build-log-14` en GitHub (la sesión no tiene permiso).
-- [ ] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
-- [ ] ¿Borrar la release vacía `build-log-2`? (Ber no respondió).
+- [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [x] Agregar su `CLAUDE.md` (2026-12-04).
 
 ## General

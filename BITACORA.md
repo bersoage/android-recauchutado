@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Beta 14 confirmada por Ber ("anda bien"). Beta 15 (dd3a687, CI verde): orden en Pelis (Estreno, Nombre, Agregada, Puntaje, Tamaño) y Series (Nombre, Estreno, Último en el disco, Puntaje), en las dos direcciones, filtro "Solo 4K", todo guardado; Inicio con filas Estrenos más nuevos, Series con capítulos nuevos, Mejor puntuadas y En 4K; fondo de TMDb en las fichas. Decisión: "No vistas"/"Empezadas"/"Seguir viendo" esperan a la reproducción (el visto sale de ahí; Simkl solo sincroniza).
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Beta 14 (7500fdc, CI verde): tercera línea con la ruta completa de cada archivo (`//PC/compartida/…` o `/storage/…`), indexación y TMDb siguen con la app cerrada (aviso de Android con "Pausar"), WorkManager cada 6 h y al enchufar USB (solo en Automática), maqueta de serie a "Próximamente", nota de TMDb comercial en PENDIENTES. Las releases `build-log-2` y `build-log-14` no se pudieron borrar desde la sesión (403): las borra Ber a mano.
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS

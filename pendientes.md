@@ -40,6 +40,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Probar la beta 13 (anduvo bien).
 - [x] Ruta completa, segundo plano, escaneo periódico y por USB, maqueta y nota TMDb (beta 14).
 - [x] Probar la beta 14 (anduvo bien): tercera línea con la ruta, cerrar la app indexando (aviso), enchufar un USB, y que haya llegado sola por el actualizador.
+- [x] Orden y filtro (sin "no vistas"), más filas en Inicio y fondo en la ficha (beta 15).
+- [ ] Probar la beta 15 en la tele.
+- [ ] Siguiente: reproducción con JustAnotherPlayer y umbral de visto (trae "No vistas", "Empezadas" y "Seguir viendo").
 - [ ] Ber: borrar a mano las releases `build-log-2` y `build-log-14` en GitHub (la sesión no tiene permiso).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [x] Agregar su `CLAUDE.md` (2026-12-04).

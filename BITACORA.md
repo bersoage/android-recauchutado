@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Ber registró FlareBelt en Simkl (AUTH V2, PIN, App #8277538, sin client_secret) y pasó el client_id, que Simkl marca como público.
+- **Beta 25** (4d58c47, CI verde): client_id de Simkl por defecto en `app/build.gradle.kts` (el secreto `SIMKL_CLIENT_ID` o `simkl.clientId` lo pisan). Probado en vivo: `POST /oauth2/device` devolvió un código. Los tokens del usuario solo quedan en el aparato. Falta que Ber lo pruebe con su cuenta.
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Ber: "hacelo" a Quitar/Eliminar y a seguir con Simkl en paralelo.
 - **Beta 23** (ed96900, CI verde): cuadro "Quitar o borrar" en las fichas de peli, capítulo y Otros (versión elegida): "No es peli ni serie", "Quitar de la biblioteca" (tabla `excluded`, Room v8, Ajustes → Excluidos) y "Eliminar archivo" (`scan/Remove.kt`: SMB con permiso DELETE revisado antes y otra vez al borrar; local con `MediaStore.createDeleteRequest` o directo con acceso a todos los archivos; doble confirmación; se elige la copia).
 - **Beta 24** (a933abe, CI verde): Simkl con AUTH V2 (el V1 se da de baja ~abril 2027). `simkl/SimklSync.kt` (puro, probado: parseo de all-items, merge "gana lo más reciente / la cola local manda", cuerpos de history y scrobble) y `simkl/Simkl.kt` (device flow, refresh, cola en prefs, activities + date_from, ids_only para lo sacado, scrobble start/pause, `pageUrl`). Tarjeta en Ajustes y "Ver en Simkl". 38 tests JVM. **Sin probar contra Simkl:** falta el client_id. Se creó el entorno "Android recauchutado" (red con api.simkl.com y los docs).

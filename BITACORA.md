@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-06 · JustAnotherPlayer · charla de GestuBernS
+Ber quiere un nombre prolijo del APK de Just para recomendarlo desde el código de FlareBelt.
+- **Beta 14** (508c725, CI verde): cada beta sube `JustAnotherPlayer.apk` (nombre fijo) a la release `beta`. Link fijo: `https://github.com/bersoage/justanotherplayer/releases/download/beta/JustAnotherPlayer.apk` (probado, baja). El número va en el título de la release ("JustAnotherPlayer beta 14") y `UpdateChecker` lo lee de ahí; si no, busca el nombre viejo con número.
+- Transición: también sube `JustAnotherPlayer-betaN.apk` para que el Just instalado (beta 13) vea la actualización. Sacarlo cuando la tele tenga la 14 o más nueva.
+- Se le pasó a la sesión de FlareBelt: botón que baje e instale Just con ese link (a proponer a Ber).
+
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: "agregá un ítem lateral que se llame Index, quiero todo lo que es índice de archivos separado". "Hacelo" a la propuesta.
 - **Beta 28** (d306aa1, CI verde): ítem **Index** entre Buscar y Ajustes con Fuentes, Indexación, TMDb, Análisis técnico y Excluidos. Ajustes solo con lo general. `docs/UI.md` al día.

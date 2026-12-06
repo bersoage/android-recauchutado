@@ -24,6 +24,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).
 
 ## JustAnotherPlayer
+- [ ] Cuando la tele tenga Just beta 14 o más nueva: sacar del workflow la copia `JustAnotherPlayer-betaN.apk` (queda solo el nombre fijo).
+- [ ] FlareBelt: botón que baje e instale Just con el link fijo (lo propone la sesión de FlareBelt).
 - [ ] La charla de JustAnotherPlayer tiene que completar su ficha y sus pendientes.
 
 ## FlareBelt

@@ -15,6 +15,8 @@
 
 ## Compilar y publicar
 - Gradle (Groovy), `minSdk 24`, `targetSdk 36`, sabores `latest` / `legacy` y de distribución.
-- Workflow `beta.yml`: cada push publica en la Release **`beta`** (`JustAnotherPlayer-betaN.apk`).
+- Workflow `beta.yml`: cada push publica en la Release **`beta`** el APK con **nombre fijo** `JustAnotherPlayer.apk` (desde la beta 14) y el número en el título de la release.
+- **Link fijo** (para recomendarlo desde otras apps): `https://github.com/bersoage/justanotherplayer/releases/download/beta/JustAnotherPlayer.apk`
+- `UpdateChecker` lee el número del título; por compatibilidad también entiende `JustAnotherPlayer-betaN.apk`, que se sigue subiendo durante la transición.
 
 > Esta ficha la escribió la charla de G2B leyendo el repo. **La charla de JustAnotherPlayer tiene que completarla y corregirla.**

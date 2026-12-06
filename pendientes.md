@@ -47,7 +47,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Capítulo como nivel 3, versión en el botón, foco al volver del reproductor, menú al nivel 1 (beta 17).
 - [x] Análisis técnico: HDR10/HLG/DV con perfil, audio con Atmos, subtítulos, insignias y filtros (beta 18).
 - [x] Lista de reproductores, idiomas por nombre de pista, botones de versión con datos técnicos en cuadros, Pausar frena el análisis (beta 19).
-- [ ] Probar la beta 19: ¿pregunta con qué reproductor? ¿idiomas bien? ¿botones de versión y cuadros? ¿Pausar frena el análisis?
+- [x] Probar la beta 19 (anduvo, salvo idiomas de subtítulos y "desconectada" al pausar → beta 20).
+- [x] Idiomas como NOVA y fuentes conectadas al abrir / probadas al reproducir (beta 20).
+- [ ] Probar la beta 20: ¿salen todos los idiomas de subtítulos? ¿Pausar una fuente nueva ya no la deja desconectada?
 - [ ] Probar con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido?
 - [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt.
 - [ ] Nombre e imagen de cada capítulo desde TMDb (detalle de temporada).

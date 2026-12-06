@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · charla de GestuBernS
+Beta 19 probada: el selector de reproductor, los botones de versión y la detección de DV/Atmos andan. Fallaban los idiomas de subtítulos (faltaban idiomas y los MKV sin marca salían sin idioma) y al pausar una fuente nueva lo indexado quedaba "desconectada".
+- **Beta 20** (ab1bc0e, CI verde): idiomas como NOVA (`langName` con la lista de Android en castellano y variante, `langBase`, códigos B→ISO; MKV sin marca = inglés salvo que el nombre diga otro; "und" = sin idioma; `TECH_PARSER` 3). La fuente queda conectada apenas se abre en `scanSource`; `Library.probe` al reproducir algo "desconectado" (idea de Ber). 33 tests JVM. Duda resuelta como NOVA: si la pista está marcada, manda la marca aunque el nombre diga "Latino".
+
+## 2026-12-06 · FlareBelt · charla de GestuBernS
 Beta 18 probada: "Preguntar cada vez" iba derecho a Just y los idiomas de subtítulos se leían mal. Ber pidió botones de versión en el encabezado (siempre con una elegida) y abajo todo el espacio para los datos técnicos, con los subtítulos en un cuadro aparte en columnas.
 - **Beta 19** (18d7807, CI verde): lista propia de reproductores (`Player.players/pick/picking`, diálogo `PickPlayer`, en Ajustes se fija cualquiera); idioma por nombre de pista si no hay etiqueta (`trackLang`, `forcedByName`, sin asumir inglés, `TECH_PARSER` 2 → se reanaliza todo); `VersionPicker` en el encabezado con la mejor preelegida, `TechPanel` con cuadros Video / Audio / Subtítulos / Archivo; "Pausar" también frena el análisis (`Library.pauseAnalysis`). Esto corrige lo que decían mal las notas de la 18.
 

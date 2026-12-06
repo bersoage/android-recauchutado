@@ -2,6 +2,10 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-06 · FlareBelt · charla de GestuBernS
+- **Beta 10:** botones que nunca se desactivan (un botón desactivado perdía el foco y la tele saltaba a Inicio), menú que solo cambia de sección si el usuario se mueve en él, interfaz 25 % más chica en TV con «Tamaño de la interfaz», menú lateral que entra entero y tecla Atrás.
+- Anotado en `docs/REQUISITOS.md` de FlareBelt: tres grupos Pelis / Series / **Otros videos** (pedido de Ber, para la etapa de TMDb). Reglas nuevas en `docs/UI.md`.
+
 ## 2026-12-05 · FlareBelt · charla de GestuBernS
 - **Beta 9:** la caja negra atrapó un cierre en la beta 8 (→ desde el menú: «FocusRequester is not initialized» por el plan B de `focusRestorer` hacia un ítem perezoso no dibujado). Ahora `focusRestorer()` sin plan B.
 

@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: "seguí, hacelo" (después de probar la 44). Se hizo lo que quedaba programable sin archivos de prueba.
+- **Beta 45** (12aec73, CI verde): Universos en Sagas. `Universe`/`UNIVERSES` y `sagas(movies, universes)` en `scan/Sagas.kt` (probado; universos primero, id negativo), `Tmdb.moviesWithKeywords` (`/discover/movie?with_keywords=a|b`, hasta 10 páginas), `SagaRepo.universes` + `fillUniverses()` (prefs "u-1"/"u-2", cada 7 días, un intento por hora como mucho). Palabras clave verificadas en themoviedb.org: MCU 180547 (83 pelis), DCEU 229266 (17), DCU 312528. Sin carátula propia: usa la de la primera peli y dice "N pelis".
+- Queda: análisis HDR10+/DTS-HD/DTS:X/3D (hace falta un archivo de muestra de cada uno).
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: el botón de Just en Ajustes decía «Actualizar» y bajaba una y otra vez sin mirar la versión. Eligió la opción B (comparar con GitHub).
 - **Beta 44** (f9e2b40, CI verde): `Player.justBeta` (lee "beta N" del versionName de Just), `JustInstall.latest()` (título de la release `beta` como el UpdateChecker de Just; API y, si falla, la página; caché 1 h). El botón: Instalar / «Actualizar a beta N» / «✓ … al día» (tocarlo vuelve a fijarse). Sin saber la última, no baja a ciegas.
 - Aparte, en la PC: se instalaron 55 skills de usuario (frontend-design, last30days sin su hook Stop, 53 de marketing) y `~/.claude/CLAUDE.md` con las 6 reglas de claude-token-efficient, sin su hook de auto-commit con `--no-verify`.

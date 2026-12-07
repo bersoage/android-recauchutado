@@ -93,7 +93,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] (Ber: "anda todo") Probar la beta 38: Explorar en una carpeta local y en una de la PC; portadas; tocar un video sin indexar (agrega + Buscar en TMDb); tachado ✗ de un quitado y sacarlo de Excluidos.
 - [x] Fuentes anidadas: cada archivo una vez, Eliminar saca todas las filas, aviso al agregar (beta 40).
 - [x] (Ber: "quedó increíble") Probar la beta 40: reindexar la carpeta de afuera (se limpian repetidos); eliminar un archivo de la subcarpeta y que desaparezca; agregar una carpeta anidada y ver el aviso.
-- [ ] Sagas: Universo Marvel / DC enteros por palabra clave de TMDb (más adelante).
+- [x] Sagas: Universo Marvel / DC por palabra clave de TMDb (beta 45).
+- [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?
 - [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).
 - [x] (Ber: "quedó muy bien") Probar la beta 44: Ajustes › Reproductor con Just al día (no tiene que bajar nada) y sin Just (Instalar).
 - [ ] Probar las betas 41, 42 y 43: ficha de serie con «Próximamente» prendido; pausar en otro dispositivo con Simkl y retomar en la tele; ficha de una peli con .srt al lado.

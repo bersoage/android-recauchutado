@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer
+Ber probó la beta 15: "anda perfecto". Pidió el interruptor de traducción en el menú de subtítulos, velocidad y pista de audio como íconos en la barra, y Ajustes con un solo click. "Hacelo".
+- **Beta 16** (b0e431f): barra con Abrir, Subtítulos, Pista de audio, Velocidad, Aspecto, Sonido, PiP, Ajustes. Pista y velocidad son los botones `exo_audio_track` / `exo_playback_speed` de Media3 (abren sus listas). La ruedita abre los Ajustes de Just con un click.
+- `SubtitleMenu`: panel propio a la derecha con Ninguno, pistas, «Traducir al …» y «Mostrar también el original»; los cambios se ven al momento (`SubtitleTranslator.refresh`). Volver de Ajustes también aplica en el video que corre (en la 15 no).
+- Probado en emulador: barra y menú se ven bien, cambiar de pista anda. No probado: foco con control remoto (el emulador estaba en modo táctil) y la ruedita.
+
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 - Beta 60: «Quitar la serie de la biblioteca» (opción A: solo local, sin Simkl, lo nuevo entra solo), Excluidos agrupado por serie, y el consejo de Just dice que traduce los subtítulos incorporados (Ajustes y README).
 

@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+- Beta 59: búsqueda automática de lo no reconocido (semanal y al cambiar las reglas, `RECOGNIZER` en Library: subirlo cuando cambie el reconocimiento), botón en Otros videos con fecha, «Escanear» por carpeta en Fuentes, y relectura de .srt externos (una vez por día por fuente). Con la beta 58, Ber bajó de 18 a 6 no reconocidos.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 - Beta 58: análisis de todos los no reconocidos de Otros videos y arreglos: filtro de cámara roto (tomaba «Wake…2025», «War…2026», «Watchmen…» como videos de celular), título de TMDb al principio del nombre con el mismo año (Star Wars, F1), segunda búsqueda en es-ES y en-US, búsqueda sin año (Godfather Coda), apóstrofo, [grupo] adelante, AKA (Love and Monsters, Thunderbolts), carpetas Sample y aviso de extras. Test JVM con los nombres reales.
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)

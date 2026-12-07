@@ -7,6 +7,7 @@ Ber: al volver de Ajustes el video quedaba en negro (video en red desde FlareBel
 - **Beta 17** (49a11a0): la ruedita pausa y conserva el reproductor (antes se liberaba en onStop y se rearmaba en onStart); al volver sigue si estaba reproduciendo. No se reprodujo el negro en emulador; sospecha: «Igualar frecuencia de cuadros» esperando el cambio de pantalla (preguntado a Ber).
 - Teléfono vertical: quedan Subtítulos y Pista de audio, el resto va a un ⋮ (PopupMenu). En TV y horizontal, todo igual.
 - No probado: vista vertical en emulador (la app fuerza horizontal con video apaisado).
+- Ber probó la 17: "anda todo de 10 por ahora".
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 - Beta 63: buscador con forma de buscador (lupa, micrófono) y botonera Todo/0-9/A-Z con Ñ; la letra ignora artículos (El, La, The…).

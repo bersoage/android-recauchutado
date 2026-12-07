@@ -30,7 +30,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Beta 15 probada: "anda perfecto".
 - [x] Beta 16: interruptor de traducción en el menú de subtítulos, pista de audio y velocidad en la barra, Ajustes con un click.
 - [x] Beta 17: Ajustes no rearma el reproductor (negro al volver) y ⋮ en teléfono vertical.
-- [ ] Probar la beta 17: volver de Ajustes con video de FlareBelt, y la barra en vertical. ¿Ber tiene prendido «Igualar frecuencia de cuadros»?
+- [x] Probar la beta 17 (Ber: "anda todo de 10"): volver de Ajustes con video de FlareBelt, y la barra en vertical. ¿Ber tiene prendido «Igualar frecuencia de cuadros»?
 - [ ] Probar la beta 16 con el control: foco al abrir el menú de subtítulos (¿en la pista elegida?) y al cerrarlo (¿vuelve al botón?), íconos de pista y velocidad, ruedita.
 - [ ] (viejo, ya probado) Probar la beta 15 en la tele: video con subtítulos en inglés incrustados (¿traduce? ¿tarda en aparecer la primera línea?), «Mostrar también el original», cambiar el idioma destino. En el emulador no se pudo ver la traducción (el paquete no bajó por el proxy).
 - [ ] Traducción, beta siguiente: adivinar el idioma de pistas sin etiqueta (ML Kit Language ID) y, si se pide, PGS/VobSub con OCR.

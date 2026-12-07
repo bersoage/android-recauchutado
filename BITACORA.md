@@ -2,6 +2,16 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer
+Ber pidió traducir los subtítulos incrustados como PotPlayer, versión "fiaca": todo automático, nada de bajar cosas a mano.
+- **Beta 15** (c71cc24): `SubtitleTranslator` con ML Kit Translate (en el aparato, sin clave). Sin subtítulos en el idioma destino, elige sola la mejor pista (inglés primero, evita forzadas) y la muestra traducida; si el audio ya está en ese idioma, nada. Traduce por adelantado al leer el archivo (envoltura del `SubtitleParser.Factory`) y en pantalla (envoltura del `TextOutput`); si una línea no está en 0,7 s, muestra la original.
+- Ajustes › Subtítulo: «Traducir subtítulos automáticamente» (prendido), «Traducir siempre al» (idioma del aparato de entrada), «Mostrar también el original» (apagado; chico y gris). Menú de pistas: «Inglés → Español (traducido)».
+- Paquete de idioma: se baja solo al abrir Just (DownloadManager); Google no deja meterlo en el APK. Decisión de Ber: así, sin cartel.
+- Arreglo: `setSelectedTracks` aplicaba solo la última pista recordada (audio), se perdía la de subtítulos.
+- APK 47 MB (antes 54): bibliotecas comprimidas (`useLegacyPackaging`) y sin el traductor para x86.
+- Probado en emulador: abre, elige la pista sola, arranca la descarga. La traducción en pantalla no se vio (el paquete no bajó en el emulador). Ber dijo que tiene videos para probar: pedírselos la próxima.
+- Quedan afuera: pistas sin idioma anotado y subtítulos de imagen (PGS/VobSub).
+
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 - Beta 59: búsqueda automática de lo no reconocido (semanal y al cambiar las reglas, `RECOGNIZER` en Library: subirlo cuando cambie el reconocimiento), botón en Otros videos con fecha, «Escanear» por carpeta en Fuentes, y relectura de .srt externos (una vez por día por fuente). Con la beta 58, Ber bajó de 18 a 6 no reconocidos.
 

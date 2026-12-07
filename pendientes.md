@@ -25,7 +25,11 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## JustAnotherPlayer
 - [ ] Cuando la tele tenga Just beta 14 o más nueva: sacar del workflow la copia `JustAnotherPlayer-betaN.apk` (queda solo el nombre fijo).
-- [ ] FlareBelt: botón que baje e instale Just con el link fijo (lo propone la sesión de FlareBelt).
+- [x] FlareBelt: botón que baje e instale Just con el link fijo (FlareBelt beta 29).
+- [x] Traducción automática de subtítulos con ML Kit, idioma destino y "mostrar original" (beta 15).
+- [ ] Probar la beta 15 en la tele: video con subtítulos en inglés incrustados (¿traduce? ¿tarda en aparecer la primera línea?), «Mostrar también el original», cambiar el idioma destino. En el emulador no se pudo ver la traducción (el paquete no bajó por el proxy).
+- [ ] Traducción, beta siguiente: adivinar el idioma de pistas sin etiqueta (ML Kit Language ID) y, si se pide, PGS/VobSub con OCR.
+- [ ] Pedirle a Ber videos de muestra (tipos de subtítulos que tiene) antes de probar cosas de subtítulos.
 - [ ] La charla de JustAnotherPlayer tiene que completar su ficha y sus pendientes.
 
 ## FlareBelt

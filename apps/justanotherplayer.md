@@ -10,11 +10,17 @@
 - **Efectos:** graves, agudos y eco.
 - **Sincronía de audio flotante** (±3000 ms) y **de subtítulos** (±10 s); subtítulos ANSI con acentos.
 - **Recuerda cada video** (pistas, modo, velocidad, sincronías, sonido).
+- **Traducción automática de subtítulos** (beta 15, `SubtitleTranslator`): ML Kit en el aparato. Sin subtítulos en el idioma
+  destino, elige una pista y la traduce; opciones en Ajustes › Subtítulo (traducir, idioma destino, mostrar original).
+  El paquete de idioma se baja solo al abrir. No traduce PGS/VobSub ni pistas sin idioma (todavía).
 - Búfer de red configurable, **Dolby Vision o HDR10** a elección, diseño propio en rojo.
 - Avisa de betas nuevas y las baja desde GitHub (con confirmación).
 
 ## Compilar y publicar
-- Gradle (Groovy), `minSdk 24`, `targetSdk 36`, sabores `latest` / `legacy` y de distribución.
+- Gradle (Groovy), `minSdk 24`, `targetSdk 36`, `compileSdk 37`, sabores `latest` / `legacy` y de distribución.
+- Bibliotecas nativas comprimidas en el APK; el traductor (`libtranslate_jni.so`) solo para ARM.
+- Compilar en una sesión en la nube: Maven Central limita a Gradle (429); usar un `--init-script` con el espejo
+  `https://maven-central.storage-download.googleapis.com/maven2/` (no va al repo).
 - Workflow `beta.yml`: cada push publica en la Release **`beta`** el APK con **nombre fijo** `JustAnotherPlayer.apk` (desde la beta 14) y el número en el título de la release.
 - **Link fijo** (para recomendarlo desde otras apps): `https://github.com/bersoage/justanotherplayer/releases/download/beta/JustAnotherPlayer.apk`
 - `UpdateChecker` lee el número del título; por compatibilidad también entiende `JustAnotherPlayer-betaN.apk`, que se sigue subiendo durante la transición.

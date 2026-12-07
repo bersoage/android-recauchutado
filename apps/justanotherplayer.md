@@ -15,6 +15,7 @@
   El paquete de idioma se baja solo al abrir. No traduce PGS/VobSub ni pistas sin idioma (todavía).
 - **Barra** (beta 16): Abrir, Subtítulos (menú propio `SubtitleMenu` con pistas y traducción), Pista de audio, Velocidad,
 - **Vertical en teléfono** (beta 17): solo Subtítulos y Pista de audio + ⋮ con el resto. **Ajustes** (beta 17) pausa y conserva el reproductor, no lo rearma.
+- **Idioma detectado** (beta 18): pistas de texto sin idioma → ML Kit Language ID con las primeras líneas; «Inglés (SRT) (detectado)», se traducen igual. README con sección «Mejor con FlareBelt».
   Aspecto, Sonido, PiP, Ajustes (un click).
 - Búfer de red configurable, **Dolby Vision o HDR10** a elección, diseño propio en rojo.
 - Avisa de betas nuevas y las baja desde GitHub (con confirmación).

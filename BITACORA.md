@@ -2,6 +2,13 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer (3)
+Ber: "anda todo de 10" con la 17. Pidió (sí/sí): idioma de pistas sin etiqueta y README con lo lindo de usar Just con FlareBelt. PGS/VobSub: no.
+- **Beta 18** (e12981d): ML Kit Language ID (`language-id:17.0.6`, modelo adentro del APK, sin libs x86) adivina el idioma de pistas de texto sin idioma con sus primeras 6 líneas / 120 letras (en el parser, durante la extracción). La pista se llama «Inglés (SRT) (detectado)» y se traduce como las demás. Al detectar se vuelve a elegir la pista automática, salvo que se hayan tocado los subtítulos a mano (`SubtitleMenu.userChose`).
+- README: sección «🤝 Mejor con FlareBelt» y la traducción en «Subtítulos».
+- Probado en emulador con mkv de subtítulo SRT «und»: detectó inglés, eligió la pista sola y el menú dice «Inglés (SRT) (detectado) → Español (traducido)». La traducción en sí no se vio (el emulador no bajó el paquete). Vertical en emulador: se vio el ⋮.
+- Ojo: los subtítulos externos cargados aparte (archivo .srt al lado) no pasan por el detector.
+
 ## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer (2)
 Ber: al volver de Ajustes el video quedaba en negro (video en red desde FlareBelt), y en el teléfono vertical la barra quedaba aplastada. "Hacelo".
 - **Beta 17** (49a11a0): la ruedita pausa y conserva el reproductor (antes se liberaba en onStop y se rearmaba en onStart); al volver sigue si estaba reproduciendo. No se reprodujo el negro en emulador; sospecha: «Igualar frecuencia de cuadros» esperando el cambio de pantalla (preguntado a Ber).

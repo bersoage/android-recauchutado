@@ -94,8 +94,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Fuentes anidadas: cada archivo una vez, Eliminar saca todas las filas, aviso al agregar (beta 40).
 - [x] (Ber: "quedó increíble") Probar la beta 40: reindexar la carpeta de afuera (se limpian repetidos); eliminar un archivo de la subcarpeta y que desaparezca; agregar una carpeta anidada y ver el aviso.
 - [x] Sagas: Universo Marvel / DC por palabra clave de TMDb (beta 45).
-- [ ] Probar la beta 48: Explorar › Los Simpsons › «Es una serie» → elegir → vista previa → Aplicar; volver a escanear y ver que lo nuevo entra solo; Quitar asignación desde la ficha.
-- [ ] Probar la beta 49: tarjetas de temporada, abrir una, volver (foco en la tarjeta), marcar temporada.
+- [x] Probar la beta 48: Explorar › Los Simpsons › «Es una serie» → elegir → vista previa → Aplicar; volver a escanear y ver que lo nuevo entra solo; Quitar asignación desde la ficha.
+- [x] Probar la beta 49: tarjetas de temporada, abrir una, volver (foco en la tarjeta), marcar temporada.
 - [ ] Decidir: excluir serie entera (A quitar / B excluir por TMDb).
 - [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?

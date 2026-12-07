@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber probó 48 y 49: "quedó todo muy bien". Pidió imagen en cada capítulo y, si no hay, el póster de la temporada. "Hacelo".
+- **Beta 50** (CI verde): `EpisodeRow` con la imagen del capítulo (`still` de TMDb, w300, apagada si está visto); sin imagen, póster de la temporada (`seasonPoster`, de `/tv/{id}`) o de la serie. En la pantalla del capítulo, el póster de la cabecera es el de la temporada.
+- Excluir serie: Ber dijo "solo local"; se le preguntó si significa "sin tocar Simkl" u "opción A". Sin respuesta todavía.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: 30 temporadas de Los Simpsons y 12 de Big Bang, solo reconoció un capítulo; no puede aceptar uno por uno. Pidió asignar carpeta raíz → serie y carpetas de temporada, y que la temporada sea nivel 3. "Hacelo".
 - **Beta 48** (CI verde): carpeta → serie. Explorar › adentro de una carpeta «Es una serie» → TMDb (solo series) → vista previa `FolderL` (capítulos y temporadas que salen, subcarpetas sin número: «Es la temporada…»/«Ignorar», archivos sin número) → Aplicar. La regla (`scan/Folders.kt` puro + `FolderRepo`, prefs «carpetas») manda sobre el nombre también en escaneos futuros (`identifyOne`). Ficha de la serie: «Carpeta asignada» + Quitar asignación. Tests `FoldersTest` (4).
 - **Beta 49** (CI verde): serie nivel 2 con tarjetas de temporada (póster TMDb de `/tv/{id}`, una consulta, en memoria), temporada nivel 3 (`SeasonL`), capítulo nivel 4. Series de una temporada: capítulos directo.

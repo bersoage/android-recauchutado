@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: al salir de una carpeta en Explorar, el foco se iba al menú lateral.
+- **Beta 39** (28322f8, CI verde): la lista de Explorar arranca en la fila elegida al volver (LazyListState con el índice de `Nav.returnKey`; si no, esa fila no estaba compuesta y el foco se escapaba) y `first` va en la primera fila (antes solo en «Volver» mientras cargaba). Lección: en un nivel con LazyColumn, `Nav.mark` solo sirve si la fila está compuesta.
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber quiere recorrer las carpetas indexadas con el control para ver si falta algo. Pidió: botón «Explorar» al lado de «Quitar», portada chiquita en lo indexado, video sin indexar → agregar buscando en TMDb, quitados tachados con ✗ roja que preguntan si sacarlos de Excluidos. "Hacelo".
 - **Beta 38** (3d99771, CI verde): `SourceFs.listAll` (Local y SMB, todos los archivos), `scan/Explore.kt` puro (`exploreEntries`, `fromIndex`, probado; 54 tests JVM), `Library.explore` y `Library.addOne` (huella + Otro video con MatchRow "other" para que el identificador no lo pise mientras se busca), `Level.ExploreL` + `ui/ExploreUi.kt`. `Ask`, `Pill` y `openSearch` pasaron a `internal`. No probado en la tele.
 

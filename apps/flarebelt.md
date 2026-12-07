@@ -109,6 +109,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 36 (2026-12-06):** Sagas pasa a ser ítem del menú lateral (`Section.SAGAS`, debajo de Series), limpio, sin filtros; fuera el botón de Pelis.
 - **Beta 37 (2026-12-06):** «¿Es esta?» para lo que TMDb no reconoce: búsqueda tolerante (`queryVariants`, `spelling`, `pickSuggestion`), `SuggestRepo`, `Library.suggestPending`, pregunta en la ficha del Otro video y `Level.ConfirmL` (Index › Por confirmar). Nunca asigna sola; "No" no vuelve a preguntar.
 - **Beta 38 (2026-12-06):** Explorar: botón al lado de «Quitar» en cada carpeta de Fuentes; `Level.ExploreL`, `ui/ExploreUi.kt`, `scan/Explore.kt`, `Library.explore/addOne`, `SourceFs.listAll`.
+- **Beta 39 (2026-12-06):** Explorar: Atrás vuelve a la carpeta elegida (no al menú).
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

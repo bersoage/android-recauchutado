@@ -89,6 +89,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] «¿Es esta?» para videos que TMDb no reconoce + Index › Por confirmar (beta 37).
 - [ ] Probar la beta 37: "Piter Acending" tiene que preguntar por Jupiter Ascending (la primera vez busca después de identificar); Sí → Pelis, No → no vuelve a preguntar.
 - [x] Explorar carpetas indexadas desde Fuentes (beta 38).
+- [ ] Probar la beta 39: entrar a subcarpetas en Explorar y volver con Atrás (el foco queda en la carpeta, no en el menú).
 - [ ] Probar la beta 38: Explorar en una carpeta local y en una de la PC; portadas; tocar un video sin indexar (agrega + Buscar en TMDb); tachado ✗ de un quitado y sacarlo de Excluidos.
 - [ ] Sagas: Universo Marvel / DC enteros por palabra clave de TMDb (más adelante).
 - [ ] Próximamente en la ficha de la serie: capítulos por salir en gris (REQUISITOS §9).

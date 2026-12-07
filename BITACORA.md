@@ -3,6 +3,12 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: «Por confirmar» pierde el foco y se va a Inicio del menú; pasa en las secciones nuevas. Pidió que revisar y arreglar el foco sea regla.
+- **Beta 46** (3791606, CI verde): causa: al borrarse lo enfocado, Android pone el foco en el primer enfocable de la ventana (Inicio del menú) antes de que corra el rescate, y el rescate no actuaba si el foco estaba en el menú. Ahora `MainActivity` sabe si el usuario fue al menú (← o Volver, `userToMenu`); si el foco cae en el menú solo (hasta 1 s después de perderlo el contenido), se devuelve al contenido.
+- Regla nueva en `CLAUDE.md` de FlareBelt y `docs/UI.md` "Foco": revisar el foco al abrir, al volver y cuando algo desaparece, antes de publicar.
+- Ber solo tiene archivos HDR10 y DV+HDR (ya se detectan): HDR10+/DTS-HD/DTS:X/3D quedan sin muestras, se dejan.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: "seguí, hacelo" (después de probar la 44). Se hizo lo que quedaba programable sin archivos de prueba.
 - **Beta 45** (12aec73, CI verde): Universos en Sagas. `Universe`/`UNIVERSES` y `sagas(movies, universes)` en `scan/Sagas.kt` (probado; universos primero, id negativo), `Tmdb.moviesWithKeywords` (`/discover/movie?with_keywords=a|b`, hasta 10 páginas), `SagaRepo.universes` + `fillUniverses()` (prefs "u-1"/"u-2", cada 7 días, un intento por hora como mucho). Palabras clave verificadas en themoviedb.org: MCU 180547 (83 pelis), DCEU 229266 (17), DCU 312528. Sin carátula propia: usa la de la primera peli y dice "N pelis".
 - Queda: análisis HDR10+/DTS-HD/DTS:X/3D (hace falta un archivo de muestra de cada uno).

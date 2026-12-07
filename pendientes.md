@@ -53,7 +53,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Idiomas como NOVA y fuentes conectadas al abrir / probadas al reproducir (beta 20).
 - [ ] Probar la beta 20: ¿salen todos los idiomas de subtítulos? ¿Pausar una fuente nueva ya no la deja desconectada? ¿Reproducir prueba la fuente?
 - [ ] Probar con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido?
-- [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt (hecho en la beta 43).
+- [ ] (Sin muestras: Ber solo tiene HDR10 y DV+HDR) Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt (hecho en la beta 43).
 - [x] Nombre, estreno e imagen de cada capítulo desde TMDb; Series → Estreno por el último capítulo (beta 21).
 - [x] Foco que se iba al menú al indexar y otras 7 causas (beta 21).
 - [x] Probar la beta 21 (foco, orden por último capítulo y nombres: anduvo).
@@ -94,6 +94,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Fuentes anidadas: cada archivo una vez, Eliminar saca todas las filas, aviso al agregar (beta 40).
 - [x] (Ber: "quedó increíble") Probar la beta 40: reindexar la carpeta de afuera (se limpian repetidos); eliminar un archivo de la subcarpeta y que desaparezca; agregar una carpeta anidada y ver el aviso.
 - [x] Sagas: Universo Marvel / DC por palabra clave de TMDb (beta 45).
+- [ ] Probar la beta 46: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?
 - [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).
 - [x] (Ber: "quedó muy bien") Probar la beta 44: Ajustes › Reproductor con Just al día (no tiene que bajar nada) y sin Just (Instalar).

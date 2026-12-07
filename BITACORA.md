@@ -2,6 +2,9 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+- Beta 61 (Ber: "todos los pendientes en una beta"): buscador de la biblioteca, backup .zip con todo (con contraseñas y sesión de Simkl, a pedido de Ber) en Documentos/FlareBelt y en «FlareBelt backup» de la PC con copia diaria, restaurar con reinicio y oferta al resetear la tele; ficha con reparto, elegir póster/fondo y subtítulos preferidos; teléfono con barra Inicio/Pelis/Series/Buscar/Más. Subtítulos online quedan: necesitan una cuenta y clave de OpenSubtitles.
+
 ## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer
 Ber probó la beta 15: "anda perfecto". Pidió el interruptor de traducción en el menú de subtítulos, velocidad y pista de audio como íconos en la barra, y Ajustes con un solo click. "Hacelo".
 - **Beta 16** (b0e431f): barra con Abrir, Subtítulos, Pista de audio, Velocidad, Aspecto, Sonido, PiP, Ajustes. Pista y velocidad son los botones `exo_audio_track` / `exo_playback_speed` de Media3 (abren sus listas). La ruedita abre los Ajustes de Just con un click.

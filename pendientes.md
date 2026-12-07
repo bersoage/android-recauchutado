@@ -79,6 +79,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Elegir cada cuánto indexar (Index) y cada cuánto traer de Simkl (Ajustes) (beta 31).
 - [x] Próximamente estilo "Next" de Simkl: series que se ven en Simkl + interruptor en la ficha (beta 32).
 - [ ] Probar las betas 31 y 32: opciones de tiempo; Próximamente con la cuenta de Ber (¿aparecen sus series de Simkl? ¿la hora coincide con la app de Simkl?).
+- [x] Lo del disco que Simkl no tiene → «Plan to watch» al sincronizar (beta 33).
+- [ ] Probar la beta 33: aviso «Se agregaron N…» y que aparezcan en Plan to watch de Simkl. Vision Quest: Ber la vio afuera, tocar «Al día».
 - [ ] Próximamente en la ficha de la serie: capítulos por salir en gris (REQUISITOS §9).
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".

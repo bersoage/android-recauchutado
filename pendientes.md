@@ -119,10 +119,11 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Decidir: excluir serie entera → A (beta 60).
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
+- [ ] FlareBelt: probar beta 67: borrar un archivo desde la ficha y ver que desaparezca sin reindexar; Ajustes con beta nueva → botón rojo «Actualizar a la beta N»; Just con versión nueva → rojo.
 - [ ] FlareBelt: probar beta 66: Pelis y Series › Calidad / HDR / Formato (cada OK cambia, el foco queda en el botón); buscar «asa» no trae «Bellas artes».
 - [ ] FlareBelt: probar beta 65: Buscar › escribir › cerrar el teclado con Atrás › abajo a Aceptar / OK reabre teclado / Atrás cierra.
 - [x] FlareBelt: probar beta 62 (Ber: 61 ok; 62 se trababa al cerrar el teclado → beta 65): Buscar con «Aceptar» de la ventanita (no se cuelga, el foco vuelve al renglón). Beta 61 probada por Ber: backup, reparto y teléfono bien; falta Imágenes › elegir póster y subtítulos «+N idiomas más».
-- [ ] FlareBelt: subtítulos online (OpenSubtitles): Ber tiene que crear cuenta y clave de API; la clave va como secreto, nunca en el repo.
+- [ ] FlareBelt: subtítulos online (OpenSubtitles): Ber tiene que crear cuenta y un «consumer» (clave de API, una por app; cada usuario entra con su cuenta: 20/día gratis, 5/día sin cuenta); la clave va como secreto, nunca en el repo.
 - [x] FlareBelt: probar beta 60 (Ber: ok): ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.
 - [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?

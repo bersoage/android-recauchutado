@@ -3,6 +3,13 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: 30 temporadas de Los Simpsons y 12 de Big Bang, solo reconoció un capítulo; no puede aceptar uno por uno. Pidió asignar carpeta raíz → serie y carpetas de temporada, y que la temporada sea nivel 3. "Hacelo".
+- **Beta 48** (CI verde): carpeta → serie. Explorar › adentro de una carpeta «Es una serie» → TMDb (solo series) → vista previa `FolderL` (capítulos y temporadas que salen, subcarpetas sin número: «Es la temporada…»/«Ignorar», archivos sin número) → Aplicar. La regla (`scan/Folders.kt` puro + `FolderRepo`, prefs «carpetas») manda sobre el nombre también en escaneos futuros (`identifyOne`). Ficha de la serie: «Carpeta asignada» + Quitar asignación. Tests `FoldersTest` (4).
+- **Beta 49** (CI verde): serie nivel 2 con tarjetas de temporada (póster TMDb de `/tv/{id}`, una consulta, en memoria), temporada nivel 3 (`SeasonL`), capítulo nivel 4. Series de una temporada: capítulos directo.
+- Limitación conocida: si la carpeta asignada está indexada por una fuente anidada aparte, los capítulos nuevos de esa fuente no toman la regla solos (Aplicar sí los pasa).
+- Sigue sin respuesta: excluir serie entera (A quitar / B excluir por TMDb, recomendada B).
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: el foco en Por confirmar se sigue yendo al menú al responder Sí o No (la 46 no alcanzó).
 - **Beta 47** (CI verde): en vez de rescatar después, el foco se mueve antes: al tocar Sí/No pasa al Sí de la fila vecina (abajo, si no arriba) antes de que la fila se borre; si era la última, a "Volver". Segundo intento con scroll si la vecina no estaba en pantalla. Las filas tienen `Nav.mark` para volver de "Ver".
 

@@ -115,6 +115,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] FlareBelt: probar beta 58 con «Volver a buscar los no reconocidos» y mandar capturas de lo que quede en Otros videos.
 - [ ] FlareBelt: probar beta 59 (Escanear por carpeta, botón en Otros videos). (Los 6 no reconocidos que quedaban, Ber los cargó a mano.)
 - [x] Decidir: excluir serie entera → A (beta 60).
+- [ ] FlareBelt: probar beta 63: Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
 - [ ] FlareBelt: probar beta 62: Buscar con «Aceptar» de la ventanita (no se cuelga, el foco vuelve al renglón). Beta 61 probada por Ber: backup, reparto y teléfono bien; falta Imágenes › elegir póster y subtítulos «+N idiomas más».
 - [ ] FlareBelt: subtítulos online (OpenSubtitles): Ber tiene que crear cuenta y clave de API; la clave va como secreto, nunca en el repo.
 - [ ] FlareBelt: probar beta 60: ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.

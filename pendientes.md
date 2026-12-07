@@ -113,14 +113,14 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 57: Explorar › carpeta › «Volver a escanear esta carpeta» con un archivo agregado/borrado.
 - [ ] Spider-Man: Ber manda capturas de Otros (beta 56) tras «Volver a buscar»; posible arreglo: buscar también separando palabras pegadas.
 - [x] FlareBelt: probar beta 58 con «Volver a buscar los no reconocidos» y mandar capturas de lo que quede en Otros videos.
-- [ ] FlareBelt: probar beta 59 (Escanear por carpeta, botón en Otros videos). (Los 6 no reconocidos que quedaban, Ber los cargó a mano.)
+- [x] FlareBelt: probar beta 59 (Ber: ok) (Escanear por carpeta, botón en Otros videos). (Los 6 no reconocidos que quedaban, Ber los cargó a mano.)
 - [x] Decidir: excluir serie entera → A (beta 60).
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
 - [ ] FlareBelt: probar beta 65: Buscar › escribir › cerrar el teclado con Atrás › abajo a Aceptar / OK reabre teclado / Atrás cierra.
-- [ ] FlareBelt: probar beta 62: Buscar con «Aceptar» de la ventanita (no se cuelga, el foco vuelve al renglón). Beta 61 probada por Ber: backup, reparto y teléfono bien; falta Imágenes › elegir póster y subtítulos «+N idiomas más».
+- [x] FlareBelt: probar beta 62 (Ber: 61 ok; 62 se trababa al cerrar el teclado → beta 65): Buscar con «Aceptar» de la ventanita (no se cuelga, el foco vuelve al renglón). Beta 61 probada por Ber: backup, reparto y teléfono bien; falta Imágenes › elegir póster y subtítulos «+N idiomas más».
 - [ ] FlareBelt: subtítulos online (OpenSubtitles): Ber tiene que crear cuenta y clave de API; la clave va como secreto, nunca en el repo.
-- [ ] FlareBelt: probar beta 60: ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.
+- [x] FlareBelt: probar beta 60 (Ber: ok): ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.
 - [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?
 - [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).

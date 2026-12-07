@@ -95,6 +95,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] (Ber: "quedó increíble") Probar la beta 40: reindexar la carpeta de afuera (se limpian repetidos); eliminar un archivo de la subcarpeta y que desaparezca; agregar una carpeta anidada y ver el aviso.
 - [ ] Sagas: Universo Marvel / DC enteros por palabra clave de TMDb (más adelante).
 - [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).
+- [ ] Probar la beta 44: Ajustes › Reproductor con Just al día (no tiene que bajar nada) y sin Just (Instalar).
 - [ ] Probar las betas 41, 42 y 43: ficha de serie con «Próximamente» prendido; pausar en otro dispositivo con Simkl y retomar en la tele; ficha de una peli con .srt al lado.
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".

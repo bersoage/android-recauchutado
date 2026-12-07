@@ -114,6 +114,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 41 (2026-12-06):** capítulos por salir en gris en la ficha de la serie (con «Próximamente» prendido).
 - **Beta 42 (2026-12-06):** retomar desde otro dispositivo con Simkl (`/sync/playback`).
 - **Beta 43 (2026-12-06):** subtítulos externos (.srt, .ass…) en la ficha.
+- **Beta 44 (2026-12-07):** el botón de Just compara la versión instalada con la última de GitHub (Instalar / Actualizar a beta N / Al día).
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

@@ -2,6 +2,11 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: el botón de Just en Ajustes decía «Actualizar» y bajaba una y otra vez sin mirar la versión. Eligió la opción B (comparar con GitHub).
+- **Beta 44** (f9e2b40, CI verde): `Player.justBeta` (lee "beta N" del versionName de Just), `JustInstall.latest()` (título de la release `beta` como el UpdateChecker de Just; API y, si falla, la página; caché 1 h). El botón: Instalar / «Actualizar a beta N» / «✓ … al día» (tocarlo vuelve a fijarse). Sin saber la última, no baja a ciegas.
+- Aparte, en la PC: se instalaron 55 skills de usuario (frontend-design, last30days sin su hook Stop, 53 de marketing) y `~/.claude/CLAUDE.md` con las 6 reglas de claude-token-efficient, sin su hook de auto-commit con `--no-verify`.
+
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: "seguí con todos los pendientes que puedas de una vez". Se hicieron los que no piden decisión ni prueba en la tele, de a una beta y esperando cada CI:
 - **Beta 41** (CI verde): Próximamente en la ficha de la serie (REQUISITOS §9): `upcomingEpisodes`/`upcomingLine` en `scan/Soon.kt` (probados), `Library.upcomingFor`, `UpcomingSection` (renglones grises enfocables solo para que la lista baje).

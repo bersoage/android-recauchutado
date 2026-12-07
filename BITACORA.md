@@ -2,6 +2,9 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+- Beta 60: «Quitar la serie de la biblioteca» (opción A: solo local, sin Simkl, lo nuevo entra solo), Excluidos agrupado por serie, y el consejo de Just dice que traduce los subtítulos incorporados (Ajustes y README).
+
 ## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer
 Ber pidió traducir los subtítulos incrustados como PotPlayer, versión "fiaca": todo automático, nada de bajar cosas a mano.
 - **Beta 15** (c71cc24): `SubtitleTranslator` con ML Kit Translate (en el aparato, sin clave). Sin subtítulos en el idioma destino, elige sola la mejor pista (inglés primero, evita forzadas) y la muestra traducida; si el audio ya está en ese idioma, nada. Traduce por adelantado al leer el archivo (envoltura del `SubtitleParser.Factory`) y en pantalla (envoltura del `TextOutput`); si una línea no está en 0,7 s, muestra la original.

@@ -109,7 +109,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Spider-Man: Ber manda capturas de Otros (beta 56) tras «Volver a buscar»; posible arreglo: buscar también separando palabras pegadas.
 - [x] FlareBelt: probar beta 58 con «Volver a buscar los no reconocidos» y mandar capturas de lo que quede en Otros videos.
 - [ ] FlareBelt: probar beta 59 (Escanear por carpeta, botón en Otros videos). (Los 6 no reconocidos que quedaban, Ber los cargó a mano.)
-- [ ] Decidir: excluir serie entera (A quitar / B excluir por TMDb).
+- [x] Decidir: excluir serie entera → A (beta 60).
+- [ ] FlareBelt: probar beta 60: ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.
 - [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?
 - [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).

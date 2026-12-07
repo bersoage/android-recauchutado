@@ -91,7 +91,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Explorar carpetas indexadas desde Fuentes (beta 38).
 - [ ] Probar la beta 39: entrar a subcarpetas en Explorar y volver con Atrás (el foco queda en la carpeta, no en el menú).
 - [x] (Ber: "anda todo") Probar la beta 38: Explorar en una carpeta local y en una de la PC; portadas; tocar un video sin indexar (agrega + Buscar en TMDb); tachado ✗ de un quitado y sacarlo de Excluidos.
-- [ ] Fuentes anidadas (carpeta indexada adentro de otra): archivo dos veces en el índice; «Eliminar» saca una sola. Propuesto beta 40: avisar al agregar, contar una vez, Eliminar saca todas las filas del mismo archivo (esperar "hacelo").
+- [x] Fuentes anidadas: cada archivo una vez, Eliminar saca todas las filas, aviso al agregar (beta 40).
+- [ ] Probar la beta 40: reindexar la carpeta de afuera (se limpian repetidos); eliminar un archivo de la subcarpeta y que desaparezca; agregar una carpeta anidada y ver el aviso.
 - [ ] Sagas: Universo Marvel / DC enteros por palabra clave de TMDb (más adelante).
 - [ ] Próximamente en la ficha de la serie: capítulos por salir en gris (REQUISITOS §9).
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).

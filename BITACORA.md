@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: al eliminar un archivo seguía visible y reproducible. Causa (él mismo la encontró): una carpeta indexada adentro de otra indexada, el archivo estaba dos veces en el índice y «Eliminar» sacaba una sola fila. Beta 38 probada: "anda todo". "Hacelo" para el arreglo.
+- **Beta 40** (a5a5dc0, CI verde): `scan/Nest.kt` puro (`placeOf`, `pathKey`, `insideOf`, `skipDirs`, `underSkip`, `samePlace`, `overlapping`, `SkipFs`; 59 tests JVM). `scanSource` saltea las subcarpetas con fuente propia (`SkipFs` + `storeSkipping`, así no cuentan como faltantes) y `dropNested` borra las filas repetidas que la de adentro ya tiene. `Remover.copies` muestra una copia por archivo y `delete` saca todas las filas del mismo archivo. Al agregar carpeta, `Dlg.Nested` avisa. Explorar cuenta lo indexado por la de adentro (`indexedPaths`). Lección: `SourceFs by fs` delega también `walk()`, hubo que pisarlo con `super<SourceFs>.walk()` (lo atrapó un test).
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: al salir de una carpeta en Explorar, el foco se iba al menú lateral.
 - **Beta 39** (28322f8, CI verde): la lista de Explorar arranca en la fila elegida al volver (LazyListState con el índice de `Nav.returnKey`; si no, esa fila no estaba compuesta y el foco se escapaba) y `first` va en la primera fila (antes solo en «Volver» mientras cargaba). Lección: en un nivel con LazyColumn, `Nav.mark` solo sirve si la fila está compuesta.
 

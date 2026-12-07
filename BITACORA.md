@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: "Hacelo" (A, B, C y leer «Serie - 01»).
+- **Beta 53** (CI verde): `NameParser.parseDashEpisode` («Serie (x) - 07 [2022…]» → T1E7, año de los corchetes). `Match.stripEdition` + `pickRerelease` (sin palabras de edición, título ≥0.9 y año TMDb ≤ año del archivo) como segundo intento en `findMovie`. `WhyRepo` (prefs «porque»): cómo se buscó y qué contestó TMDb, en la ficha del Otro video; la búsqueda de parecidos agrega "tampoco encontré algo parecido". Tests `EditionTest` (3).
+- Lo que ya estaba en Otros se reprocesa con Index › «Volver a buscar los no reconocidos».
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: Avengers.Endgame.Encore.2026.IMAX no se reconoció ni fue a Por confirmar; Three Body Problem «- 01 [2022…]» asignada como serie daba «0 capítulos · 15 sin número» y seguía en Por confirmar como peli.
 - Avengers: el nombre se lee bien (Avengers Endgame Encore, 2026); TMDb tiene Endgame 2019 → palabra extra + año distinto. Propuesto A (ignorar palabras de edición), B (reestreno: año posterior y título igual → aceptar), C (mostrar en la ficha por qué no se reconoció). Esperando "hacelo".
 - **Beta 52** (CI verde): `folderItem`: capítulos sueltos en la raíz de la carpeta asignada sin temporada en el nombre → temporada 1. Al aplicar, sus «¿Es esta?» se borran (`SuggestRepo.done`).

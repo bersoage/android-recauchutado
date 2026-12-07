@@ -3,6 +3,13 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: "seguí con todos los pendientes que puedas de una vez". Se hicieron los que no piden decisión ni prueba en la tele, de a una beta y esperando cada CI:
+- **Beta 41** (CI verde): Próximamente en la ficha de la serie (REQUISITOS §9): `upcomingEpisodes`/`upcomingLine` en `scan/Soon.kt` (probados), `Library.upcomingFor`, `UpcomingSection` (renglones grises enfocables solo para que la lista baje).
+- **Beta 42** (bbcf770, CI verde): Simkl `/sync/playback` (formato confirmado en la doc nueva, api.simkl.org/openapi.json; Apiary se apaga en oct 2026): `parsePlayback`/`applyPlayback` en `SimklSync.kt` (probados), `Simkl.pullPlayback` en cada sync. La pausa de allá gana si es más nueva que `lastPlayed` + 1 min y no se vio después; % → ms con la duración guardada o la del análisis.
+- **Beta 43** (34c9709, CI verde): subtítulos externos en el cuadro Subtítulos: `scan/Subs.kt` (`externalSubs`, probado), `Library.externalSubsOf` (mira la carpeta al abrir la ficha, caché por huella). 67 tests JVM.
+- Quedan para Ber: probar betas; Marvel/DC por palabra clave (él lo dejó para más adelante); análisis HDR10+/DTS-HD/3D (necesita archivos de prueba).
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: al eliminar un archivo seguía visible y reproducible. Causa (él mismo la encontró): una carpeta indexada adentro de otra indexada, el archivo estaba dos veces en el índice y «Eliminar» sacaba una sola fila. Beta 38 probada: "anda todo". "Hacelo" para el arreglo.
 - **Beta 40** (a5a5dc0, CI verde): `scan/Nest.kt` puro (`placeOf`, `pathKey`, `insideOf`, `skipDirs`, `underSkip`, `samePlace`, `overlapping`, `SkipFs`; 59 tests JVM). `scanSource` saltea las subcarpetas con fuente propia (`SkipFs` + `storeSkipping`, así no cuentan como faltantes) y `dropNested` borra las filas repetidas que la de adentro ya tiene. `Remover.copies` muestra una copia por archivo y `delete` saca todas las filas del mismo archivo. Al agregar carpeta, `Dlg.Nested` avisa. Explorar cuenta lo indexado por la de adentro (`indexedPaths`). Lección: `SourceFs by fs` delega también `walk()`, hubo que pisarlo con `super<SourceFs>.walk()` (lo atrapó un test).
 

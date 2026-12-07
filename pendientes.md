@@ -53,7 +53,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Idiomas como NOVA y fuentes conectadas al abrir / probadas al reproducir (beta 20).
 - [ ] Probar la beta 20: ¿salen todos los idiomas de subtítulos? ¿Pausar una fuente nueva ya no la deja desconectada? ¿Reproducir prueba la fuente?
 - [ ] Probar con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido?
-- [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt.
+- [ ] Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt (hecho en la beta 43).
 - [x] Nombre, estreno e imagen de cada capítulo desde TMDb; Series → Estreno por el último capítulo (beta 21).
 - [x] Foco que se iba al menú al indexar y otras 7 causas (beta 21).
 - [x] Probar la beta 21 (foco, orden por último capítulo y nombres: anduvo).
@@ -75,7 +75,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 30: cambiar algo en Simkl desde el celular y entrar a FlareBelt.
 - [ ] Probar la beta 29: abrir la app indexando (¿se ven las pelis?), Index → Otros videos → Ver → Volver, Ajustes → Instalar/Actualizar Just.
 - [ ] `adb` a la tele: la PC está en 192.168.1.x y la tele en 192.168.2.128 (otra red, no hay ping). Ponerlas en la misma red y activar Depuración por red.
-- [ ] Simkl pendiente: playback entre dispositivos (`/sync/playback`).
+- [x] Simkl: playback entre dispositivos (`/sync/playback`, beta 42).
 - [x] Elegir cada cuánto indexar (Index) y cada cuánto traer de Simkl (Ajustes) (beta 31).
 - [x] Próximamente estilo "Next" de Simkl: series que se ven en Simkl + interruptor en la ficha (beta 32).
 - [ ] Probar las betas 31 y 32: opciones de tiempo; Próximamente con la cuenta de Ber (¿aparecen sus series de Simkl? ¿la hora coincide con la app de Simkl?).
@@ -94,7 +94,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Fuentes anidadas: cada archivo una vez, Eliminar saca todas las filas, aviso al agregar (beta 40).
 - [x] (Ber: "quedó increíble") Probar la beta 40: reindexar la carpeta de afuera (se limpian repetidos); eliminar un archivo de la subcarpeta y que desaparezca; agregar una carpeta anidada y ver el aviso.
 - [ ] Sagas: Universo Marvel / DC enteros por palabra clave de TMDb (más adelante).
-- [ ] Próximamente en la ficha de la serie: capítulos por salir en gris (REQUISITOS §9).
+- [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).
+- [ ] Probar las betas 41, 42 y 43: ficha de serie con «Próximamente» prendido; pausar en otro dispositivo con Simkl y retomar en la tele; ficha de una peli con .srt al lado.
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [x] Agregar su `CLAUDE.md` (2026-12-04).

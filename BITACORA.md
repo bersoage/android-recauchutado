@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber quiere recorrer las carpetas indexadas con el control para ver si falta algo. Pidió: botón «Explorar» al lado de «Quitar», portada chiquita en lo indexado, video sin indexar → agregar buscando en TMDb, quitados tachados con ✗ roja que preguntan si sacarlos de Excluidos. "Hacelo".
+- **Beta 38** (3d99771, CI verde): `SourceFs.listAll` (Local y SMB, todos los archivos), `scan/Explore.kt` puro (`exploreEntries`, `fromIndex`, probado; 54 tests JVM), `Library.explore` y `Library.addOne` (huella + Otro video con MatchRow "other" para que el identificador no lo pise mientras se busca), `Level.ExploreL` + `ui/ExploreUi.kt`. `Ask`, `Pill` y `openSearch` pasaron a `internal`. No probado en la tele.
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: Sagas tiene que ser un ítem del menú, debajo de Series, limpio (sin vistas/no vistas/4K). Y para "Piter Acending" quería que la app pregunte si es Jupiter Ascending. "Hacé todo".
 - **Beta 36** (24b87d5, CI verde): `Section.SAGAS` debajo de Series (también en la barra del teléfono), sin filtros ni orden; se sacó el botón «Sagas» de Pelis (`ViewPrefs.movieSagas`). La fila de Inicio sigue.
 - **Beta 37** (3752572, CI verde): «¿Es esta?». `queryVariants`, `spelling` (Dice de pares de letras) y `pickSuggestion` en `scan/Match.kt` (probados, 52 tests JVM); `SuggestRepo` (prefs "sugerencias": sugerencia por huella, ya buscados, respondidos No); `Library.suggestPending` después de identificar (Otros videos no marcados a mano, 3 a la vez). Ficha del Otro video: Sí / No / Buscar otra; Index › Por confirmar arriba de Otros videos. Comprobado en la web de TMDb: "piter acending" no trae nada, "acending" trae Jupiter Ascending. Sin clave de TMDb en la PC no se probó en vivo.

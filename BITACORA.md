@@ -3,6 +3,12 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: Spider-Man sigue sin reconocerse; quiere mandar capturas de todo lo no reconocido y reescanear por carpeta.
+- **Beta 56** (CI verde): `OtherRow` muestra el nombre exacto del archivo y el «por qué» de `WhyRepo`.
+- Spider-Man: se le preguntó si usó «Volver a buscar» y qué dice el por qué. Hipótesis: TMDb no devuelve nada para «SpiderMan 3» (habría que buscar también separando palabras pegadas). Sin clave TMDb en local.properties no se puede probar acá.
+- Propuesto «Volver a escanear esta carpeta» en Explorar. Esperando "hacelo".
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: "Hacelo" (filtro con/sin subtítulos en el idioma de Android).
 - **Beta 55** (CI verde): `SubFilter` + `subsIn` en `scan/Sort.kt` (internos no forzados + externos; serie «con» si todos los capítulos, «sin» si falta alguno; desconocido solo en «todas»). `ExtSubsRepo` (prefs «subs_externos») se llena en segundo plano después del análisis (`scanExternalSubs`, una lectura por carpeta) y al abrir la ficha. Botón rotativo en Pelis y Series, guardado en `ViewPrefs`. Tests `SubFilterTest` (2).
 - Limitación: un .srt agregado después de mirar la carpeta no se ve en el filtro hasta abrir la ficha de ese video.

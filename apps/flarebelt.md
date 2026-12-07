@@ -126,6 +126,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 53 (2026-12-07):** reestrenos/ediciones, «Serie - 01» como capítulo, y por qué no se reconoció algo en su ficha.
 - **Beta 54 (2026-12-07):** «SpiderMan» = «Spider-Man» al comparar con TMDb.
 - **Beta 55 (2026-12-07):** filtro de subtítulos en el idioma de la tele (todas/con/sin), internos y externos.
+- **Beta 56 (2026-12-07):** Otros videos: nombre del archivo y por qué no se reconoció en cada fila.
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

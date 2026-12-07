@@ -3,6 +3,9 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+- Beta 58: análisis de todos los no reconocidos de Otros videos y arreglos: filtro de cámara roto (tomaba «Wake…2025», «War…2026», «Watchmen…» como videos de celular), título de TMDb al principio del nombre con el mismo año (Star Wars, F1), segunda búsqueda en es-ES y en-US, búsqueda sin año (Godfather Coda), apóstrofo, [grupo] adelante, AKA (Love and Monsters, Thunderbolts), carpetas Sample y aviso de extras. Test JVM con los nombres reales.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: "Hacelo" (reescanear por carpeta).
 - **Beta 57** (CI verde): `Library.scanFolder/scanDir`: `runPass` con la cola arrancando en la carpeta y un `ScanStore` filtrado a esa carpeta (faltantes solo de ahí) que no guarda estado (no pisa el escaneo pausado de la fuente). Usa el mismo lugar de trabajos que la fuente (si ya se escanea, avisa). Botón en el encabezado de Explorar con avance y resumen; la lista se pone al día al terminar. Test `FolderScanTest`.
 

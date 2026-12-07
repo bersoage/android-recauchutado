@@ -103,6 +103,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 55: Pelis/Series › «Subtítulos en español: todas/con/sin»; esperar que termine el análisis para que cuente los .srt.
 - [ ] Probar la beta 57: Explorar › carpeta › «Volver a escanear esta carpeta» con un archivo agregado/borrado.
 - [ ] Spider-Man: Ber manda capturas de Otros (beta 56) tras «Volver a buscar»; posible arreglo: buscar también separando palabras pegadas.
+- [ ] FlareBelt: probar beta 58 con «Volver a buscar los no reconocidos» y mandar capturas de lo que quede en Otros videos.
 - [ ] Decidir: excluir serie entera (A quitar / B excluir por TMDb).
 - [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?

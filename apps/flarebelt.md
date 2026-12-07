@@ -106,6 +106,8 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 33 (2026-12-06):** `missingInSimkl` + `addToListBody` (SimklSync, probados) y `Simkl.addMissing` al final de `sync` (si cambió el hash de lo del disco o cada 6 h; prefs `sentToList` para no reenviar; POST `/sync/add-to-list` de a 50). 47 tests JVM.
 - **Beta 34 (2026-12-06):** `SimklCard` primera en Index, fuera de Ajustes.
 - **Beta 35 (2026-12-06):** Sagas. `TitleRow.collectionId/collection` (Room v9, -1 = sin mirar), `Tmdb.Details.collectionId`, `Tmdb.collection`, `Library.fillCollections` (completa las viejas en `onStart`, 3 a la vez), `scan/Sagas.kt` (puro, probado: `sagas`, `sagaName`), `SagaRepo` (prefs "sagas", 30 días), `ViewPrefs.movieSagas`, `SagaPoster`, `Level.SagaL` + `SagaScreen` (`Screen(scroll = false)` porque adentro va un LazyColumn), fila «Sagas» en Inicio. 49 tests JVM.
+- **Beta 36 (2026-12-06):** Sagas pasa a ser ítem del menú lateral (`Section.SAGAS`, debajo de Series), limpio, sin filtros; fuera el botón de Pelis.
+- **Beta 37 (2026-12-06):** «¿Es esta?» para lo que TMDb no reconoce: búsqueda tolerante (`queryVariants`, `spelling`, `pickSuggestion`), `SuggestRepo`, `Library.suggestPending`, pregunta en la ficha del Otro video y `Level.ConfirmL` (Index › Por confirmar). Nunca asigna sola; "No" no vuelve a preguntar.
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

@@ -2,6 +2,11 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: Sagas tiene que ser un ítem del menú, debajo de Series, limpio (sin vistas/no vistas/4K). Y para "Piter Acending" quería que la app pregunte si es Jupiter Ascending. "Hacé todo".
+- **Beta 36** (24b87d5, CI verde): `Section.SAGAS` debajo de Series (también en la barra del teléfono), sin filtros ni orden; se sacó el botón «Sagas» de Pelis (`ViewPrefs.movieSagas`). La fila de Inicio sigue.
+- **Beta 37** (3752572, CI verde): «¿Es esta?». `queryVariants`, `spelling` (Dice de pares de letras) y `pickSuggestion` en `scan/Match.kt` (probados, 52 tests JVM); `SuggestRepo` (prefs "sugerencias": sugerencia por huella, ya buscados, respondidos No); `Library.suggestPending` después de identificar (Otros videos no marcados a mano, 3 a la vez). Ficha del Otro video: Sí / No / Buscar otra; Index › Por confirmar arriba de Otros videos. Comprobado en la web de TMDb: "piter acending" no trae nada, "acending" trae Jupiter Ascending. Sin clave de TMDb en la PC no se probó en vivo.
+
 ## 2026-12-06 · JustAnotherPlayer · charla de GestuBernS
 Ber quiere un nombre prolijo del APK de Just para recomendarlo desde el código de FlareBelt.
 - **Beta 14** (508c725, CI verde): cada beta sube `JustAnotherPlayer.apk` (nombre fijo) a la release `beta`. Link fijo: `https://github.com/bersoage/justanotherplayer/releases/download/beta/JustAnotherPlayer.apk` (probado, baja). El número va en el título de la release ("JustAnotherPlayer beta 14") y `UpdateChecker` lo lee de ahí; si no, busca el nombre viejo con número.

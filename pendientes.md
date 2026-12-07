@@ -84,6 +84,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Simkl como primera tarjeta de Index (beta 34).
 - [x] Sagas de TMDb en Pelis, nivel de saga y fila en Inicio (beta 35).
 - [ ] Probar la beta 35: Pelis → Sagas (¿aparecen John Wick y otras?, «N de M»), abrir una saga, fila en Inicio. La primera vez tarda: completa las pelis viejas en segundo plano.
+- [x] Sagas como ítem del menú lateral, debajo de Series, sin filtros (beta 36).
+- [ ] Probar la beta 36: Sagas en el menú (tele y teléfono), Pelis sin el botón Sagas.
+- [x] «¿Es esta?» para videos que TMDb no reconoce + Index › Por confirmar (beta 37).
+- [ ] Probar la beta 37: "Piter Acending" tiene que preguntar por Jupiter Ascending (la primera vez busca después de identificar); Sí → Pelis, No → no vuelve a preguntar.
 - [ ] Sagas: Universo Marvel / DC enteros por palabra clave de TMDb (más adelante).
 - [ ] Próximamente en la ficha de la serie: capítulos por salir en gris (REQUISITOS §9).
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).

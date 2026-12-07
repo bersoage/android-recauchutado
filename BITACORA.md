@@ -3,6 +3,7 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+- Beta 62: Ber probó la 61 (backup, reparto y teléfono bien). Buscar se colgaba con «Aceptar» de la ventanita: se cierra el teclado antes de cerrarla, en todas las ventanitas de escribir.
 - Beta 61 (Ber: "todos los pendientes en una beta"): buscador de la biblioteca, backup .zip con todo (con contraseñas y sesión de Simkl, a pedido de Ber) en Documentos/FlareBelt y en «FlareBelt backup» de la PC con copia diaria, restaurar con reinicio y oferta al resetear la tele; ficha con reparto, elegir póster/fondo y subtítulos preferidos; teléfono con barra Inicio/Pelis/Series/Buscar/Más. Subtítulos online quedan: necesitan una cuenta y clave de OpenSubtitles.
 
 ## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer

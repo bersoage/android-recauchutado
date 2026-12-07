@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: "Hacelo" (reescanear por carpeta).
+- **Beta 57** (CI verde): `Library.scanFolder/scanDir`: `runPass` con la cola arrancando en la carpeta y un `ScanStore` filtrado a esa carpeta (faltantes solo de ahí) que no guarda estado (no pisa el escaneo pausado de la fuente). Usa el mismo lugar de trabajos que la fuente (si ya se escanea, avisa). Botón en el encabezado de Explorar con avance y resumen; la lista se pone al día al terminar. Test `FolderScanTest`.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: Spider-Man sigue sin reconocerse; quiere mandar capturas de todo lo no reconocido y reescanear por carpeta.
 - **Beta 56** (CI verde): `OtherRow` muestra el nombre exacto del archivo y el «por qué» de `WhyRepo`.
 - Spider-Man: se le preguntó si usó «Volver a buscar» y qué dice el por qué. Hipótesis: TMDb no devuelve nada para «SpiderMan 3» (habría que buscar también separando palabras pegadas). Sin clave TMDb en local.properties no se puede probar acá.

@@ -101,6 +101,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 52: Three Body Problem › Revisar/Es una serie → 15 caps T1 → Aplicar; se van de Por confirmar.
 - [ ] Probar la beta 53: «Volver a buscar los no reconocidos» y ver que lo de «Serie - 01» y ediciones se reconoce; en Otros, la ficha dice por qué.
 - [ ] Probar la beta 55: Pelis/Series › «Subtítulos en español: todas/con/sin»; esperar que termine el análisis para que cuente los .srt.
+- [ ] Probar la beta 57: Explorar › carpeta › «Volver a escanear esta carpeta» con un archivo agregado/borrado.
+- [ ] Spider-Man: Ber manda capturas de Otros (beta 56) tras «Volver a buscar»; posible arreglo: buscar también separando palabras pegadas.
 - [ ] Decidir: excluir serie entera (A quitar / B excluir por TMDb).
 - [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?

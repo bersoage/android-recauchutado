@@ -124,6 +124,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 51 (2026-12-07):** foco en la ficha nueva tras elegir en TMDb; Volver desde el menú con ficha abierta sube un nivel.
 - **Beta 52 (2026-12-07):** carpeta asignada: capítulos sueltos sin temporada → temporada 1.
 - **Beta 53 (2026-12-07):** reestrenos/ediciones, «Serie - 01» como capítulo, y por qué no se reconoció algo en su ficha.
+- **Beta 54 (2026-12-07):** «SpiderMan» = «Spider-Man» al comparar con TMDb.
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

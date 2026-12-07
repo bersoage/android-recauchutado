@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: «SpiderMan.3.2007.720p…YIFY» no se reconoció.
+- **Beta 54** (CI verde): causa: «SpiderMan» vs «Spider-Man» contaban como palabras distintas (parecido 0,3). `NameParser.similarity`: igual si coinciden sin espacios, y compara también con guiones entre letras pegados. Tests en `EditionTest.hyphens`.
+- Ber pidió filtro «con / sin subtítulos en mi idioma» (idioma de Android). Propuesto, esperando "hacelo".
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: "Hacelo" (A, B, C y leer «Serie - 01»).
 - **Beta 53** (CI verde): `NameParser.parseDashEpisode` («Serie (x) - 07 [2022…]» → T1E7, año de los corchetes). `Match.stripEdition` + `pickRerelease` (sin palabras de edición, título ≥0.9 y año TMDb ≤ año del archivo) como segundo intento en `findMovie`. `WhyRepo` (prefs «porque»): cómo se buscó y qué contestó TMDb, en la ficha del Otro video; la búsqueda de parecidos agrega "tampoco encontré algo parecido". Tests `EditionTest` (3).
 - Lo que ya estaba en Otros se reprocesa con Index › «Volver a buscar los no reconocidos».

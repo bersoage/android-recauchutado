@@ -3,6 +3,11 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: "Hacelo" (filtro con/sin subtítulos en el idioma de Android).
+- **Beta 55** (CI verde): `SubFilter` + `subsIn` en `scan/Sort.kt` (internos no forzados + externos; serie «con» si todos los capítulos, «sin» si falta alguno; desconocido solo en «todas»). `ExtSubsRepo` (prefs «subs_externos») se llena en segundo plano después del análisis (`scanExternalSubs`, una lectura por carpeta) y al abrir la ficha. Botón rotativo en Pelis y Series, guardado en `ViewPrefs`. Tests `SubFilterTest` (2).
+- Limitación: un .srt agregado después de mirar la carpeta no se ve en el filtro hasta abrir la ficha de ese video.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: «SpiderMan.3.2007.720p…YIFY» no se reconoció.
 - **Beta 54** (CI verde): causa: «SpiderMan» vs «Spider-Man» contaban como palabras distintas (parecido 0,3). `NameParser.similarity`: igual si coinciden sin espacios, y compara también con guiones entre letras pegados. Tests en `EditionTest.hyphens`.
 - Ber pidió filtro «con / sin subtítulos en mi idioma» (idioma de Android). Propuesto, esperando "hacelo".

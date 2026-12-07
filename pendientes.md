@@ -117,6 +117,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Decidir: excluir serie entera → A (beta 60).
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
+- [ ] FlareBelt: probar beta 65: Buscar › escribir › cerrar el teclado con Atrás › abajo a Aceptar / OK reabre teclado / Atrás cierra.
 - [ ] FlareBelt: probar beta 62: Buscar con «Aceptar» de la ventanita (no se cuelga, el foco vuelve al renglón). Beta 61 probada por Ber: backup, reparto y teléfono bien; falta Imágenes › elegir póster y subtítulos «+N idiomas más».
 - [ ] FlareBelt: subtítulos online (OpenSubtitles): Ber tiene que crear cuenta y clave de API; la clave va como secreto, nunca en el repo.
 - [ ] FlareBelt: probar beta 60: ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.

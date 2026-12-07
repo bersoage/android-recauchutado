@@ -11,6 +11,7 @@ Ber: al volver de Ajustes el video quedaba en negro (video en red desde FlareBel
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 - Beta 63: buscador con forma de buscador (lupa, micrófono) y botonera Todo/0-9/A-Z con Ñ; la letra ignora artículos (El, La, The…).
 - Beta 64 (Ber: "mkv con HDR10+ sale como SDR"): el HDR se lee también del video HEVC (SPS) cuando el MKV no trae datos de color, y se detecta HDR10+ por su marca en el video; DV + HDR10+ se muestran juntos. Reanaliza todo una vez.
+- Beta 65 (Ber: "si cierro el teclado no puedo hacer nada"): en la ventanita de texto, con el teclado cerrado, abajo va a Aceptar, OK reabre el teclado y Atrás la cierra.
 - Beta 62: Ber probó la 61 (backup, reparto y teléfono bien). Buscar se colgaba con «Aceptar» de la ventanita: se cierra el teclado antes de cerrarla, en todas las ventanitas de escribir.
 - Beta 61 (Ber: "todos los pendientes en una beta"): buscador de la biblioteca, backup .zip con todo (con contraseñas y sesión de Simkl, a pedido de Ber) en Documentos/FlareBelt y en «FlareBelt backup» de la PC con copia diaria, restaurar con reinicio y oferta al resetear la tele; ficha con reparto, elegir póster/fondo y subtítulos preferidos; teléfono con barra Inicio/Pelis/Series/Buscar/Más. Subtítulos online quedan: necesitan una cuenta y clave de OpenSubtitles.
 

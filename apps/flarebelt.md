@@ -117,6 +117,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 44 (2026-12-07):** el botón de Just compara la versión instalada con la última de GitHub (Instalar / Actualizar a beta N / Al día).
 - **Beta 45 (2026-12-07):** Universo Marvel y Universo DC en Sagas (palabras clave de TMDb).
 - **Beta 46 (2026-12-07):** el foco que Android tira al menú sin que el usuario vaya vuelve al contenido; regla de revisar el foco en cada pantalla nueva.
+- **Beta 47 (2026-12-07):** Por confirmar: al responder Sí/No el foco pasa a la fila vecina antes de que la fila se vaya.
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

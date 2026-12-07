@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: el foco en Por confirmar se sigue yendo al menú al responder Sí o No (la 46 no alcanzó).
+- **Beta 47** (CI verde): en vez de rescatar después, el foco se mueve antes: al tocar Sí/No pasa al Sí de la fila vecina (abajo, si no arriba) antes de que la fila se borre; si era la última, a "Volver". Segundo intento con scroll si la vecina no estaba en pantalla. Las filas tienen `Nav.mark` para volver de "Ver".
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: «Por confirmar» pierde el foco y se va a Inicio del menú; pasa en las secciones nuevas. Pidió que revisar y arreglar el foco sea regla.
 - **Beta 46** (3791606, CI verde): causa: al borrarse lo enfocado, Android pone el foco en el primer enfocable de la ventana (Inicio del menú) antes de que corra el rescate, y el rescate no actuaba si el foco estaba en el menú. Ahora `MainActivity` sabe si el usuario fue al menú (← o Volver, `userToMenu`); si el foco cae en el menú solo (hasta 1 s después de perderlo el contenido), se devuelve al contenido.
 - Regla nueva en `CLAUDE.md` de FlareBelt y `docs/UI.md` "Foco": revisar el foco al abrir, al volver y cuando algo desaparece, antes de publicar.

@@ -131,6 +131,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 58 (2026-12-07):** reconoce los que quedaban en Otros videos (cámara, títulos en otros idiomas, sin año, apóstrofo, [grupo], AKA, Sample).
 - **Beta 59 (2026-12-07):** vuelve a buscar sola lo no reconocido (cada semana y con cada beta que reconoce mejor), botón en Otros videos, «Escanear» por carpeta, relee los .srt.
 - **Beta 60 (2026-12-07):** quitar una serie entera (opción A), Excluidos agrupado, consejo de Just con traducción de subtítulos.
+- **Beta 70 (2026-12-07):** subtítulo siempre guardado (MediaStore o carpeta propia) y cartel claro.
 - **Beta 69 (2026-12-07):** subtítulos online (la 68 es igual a la 67) (OpenSubtitles) con guardado al lado o en Documentos.
 - **Beta 67 (2026-12-07):** borrar reescanea la carpeta; actualizaciones en rojo.
 - **Beta 66 (2026-12-07):** filtros Calidad, HDR y Formato.

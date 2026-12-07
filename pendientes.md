@@ -81,6 +81,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar las betas 31 y 32: opciones de tiempo; Próximamente con la cuenta de Ber (¿aparecen sus series de Simkl? ¿la hora coincide con la app de Simkl?).
 - [x] Lo del disco que Simkl no tiene → «Plan to watch» al sincronizar (beta 33).
 - [ ] Probar la beta 33: aviso «Se agregaron N…» y que aparezcan en Plan to watch de Simkl. Vision Quest: Ber la vio afuera, tocar «Al día».
+- [x] Simkl como primera tarjeta de Index (beta 34).
+- [x] Sagas de TMDb en Pelis, nivel de saga y fila en Inicio (beta 35).
+- [ ] Probar la beta 35: Pelis → Sagas (¿aparecen John Wick y otras?, «N de M»), abrir una saga, fila en Inicio. La primera vez tarda: completa las pelis viejas en segundo plano.
+- [ ] Sagas: Universo Marvel / DC enteros por palabra clave de TMDb (más adelante).
 - [ ] Próximamente en la ficha de la serie: capítulos por salir en gris (REQUISITOS §9).
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".

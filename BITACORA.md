@@ -9,6 +9,10 @@ Ber quiere un nombre prolijo del APK de Just para recomendarlo desde el código 
 - Se le pasó a la sesión de FlareBelt: botón que baje e instale Just con ese link (a proponer a Ber).
 
 ## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: Simkl tiene que ser la primera tarjeta de Index, y pidió pelis agrupadas (Marvel, Batman, los 4 John Wick). "Hacé todo": Sagas de TMDb con botón en Pelis, nivel de saga, fila en Inicio; Marvel/DC enteros quedan para después.
+- **Beta 34** (7338a66) y **Beta 35** (d12ed00), CI verde. Error de la sesión: se subió la 35 sin esperar el CI de la 34 y las dos calcularon "34"; la 35 pisó la release `beta-34`. Arreglado: se re-corrió (salió `beta-35`), notas de la 34 corregidas y `concurrency` en `build.yml` (4e81ba2, `[skip ci]`).
+
+## 2026-12-06 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: Vision Quest está en el disco pero no en Simkl (la vio afuera; en FlareBelt 0 vistos). Eligió que lo del disco que Simkl no tiene se agregue solo.
 - **Beta 33** (e5a0f22, CI verde): al sincronizar, lo del disco que no está en ninguna lista de Simkl y no tiene nada visto acá va a «Plan to watch», todo junto, una sola vez por título. REQUISITOS §9 al día.
 

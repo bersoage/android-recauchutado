@@ -97,6 +97,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Probar la beta 48: Explorar › Los Simpsons › «Es una serie» → elegir → vista previa → Aplicar; volver a escanear y ver que lo nuevo entra solo; Quitar asignación desde la ficha.
 - [x] Probar la beta 49: tarjetas de temporada, abrir una, volver (foco en la tarjeta), marcar temporada.
 - [ ] Probar la beta 50: imágenes en la lista de capítulos; capítulo sin imagen muestra el póster de la temporada.
+- [ ] Probar la beta 51: Por confirmar › Ver › Buscar en TMDb › elegir → foco en la ficha; Volver vuelve a Por confirmar.
 - [ ] Decidir: excluir serie entera (A quitar / B excluir por TMDb).
 - [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?

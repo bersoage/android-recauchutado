@@ -121,6 +121,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 48 (2026-12-07):** asignar carpeta → serie desde Explorar, con vista previa; la regla vale para escaneos futuros.
 - **Beta 49 (2026-12-07):** serie → temporada (nivel 3) → capítulo; tarjetas de temporada.
 - **Beta 50 (2026-12-07):** imagen de TMDb en cada capítulo (si no, póster de la temporada).
+- **Beta 51 (2026-12-07):** foco en la ficha nueva tras elegir en TMDb; Volver desde el menú con ficha abierta sube un nivel.
 - **Para TMDb:** tres grupos Pelis / Series / Otros videos (REQUISITOS §2b). El índice agrupa por ID de TMDb (varias versiones por peli, lo visto es de la peli). Estreno: `release_date` mundial.
 - **Ficha de peli:** REQUISITOS §13 (decisiones del 5 dic sobre la ficha de NOVA). Va en la etapa de pantallas de TV.
 - **Orden de trabajo siguiente:** TMDb → pantallas de TV → reproducción con JAP → Simkl → análisis técnico →

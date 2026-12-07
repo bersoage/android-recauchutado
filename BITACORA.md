@@ -3,6 +3,10 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: al elegir en TMDb desde Por confirmar abre la ficha pero el foco queda en Inicio; y Volver con el foco en Inicio sale de la app.
+- **Beta 51** (CI verde): causa 1: la ficha nueva (MovieL/ShowL) se abre antes de que la biblioteca la tenga, se dibuja «ya no está» y el foco cae en su botón, que después desaparece. `LevelScreen` ahora vuelve a dar el foco cuando el nivel pasa a estar listo (`LaunchedEffect(top, ready)`). Causa 2: Volver con el foco en el menú lo manejaba Android (salir). `TvRoot` tiene `BackHandler` cuando hay niveles abiertos y el foco no está en el contenido → `Nav.back()`.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber probó 48 y 49: "quedó todo muy bien". Pidió imagen en cada capítulo y, si no hay, el póster de la temporada. "Hacelo".
 - **Beta 50** (CI verde): `EpisodeRow` con la imagen del capítulo (`still` de TMDb, w300, apagada si está visto); sin imagen, póster de la temporada (`seasonPoster`, de `/tv/{id}`) o de la serie. En la pantalla del capítulo, el póster de la cabecera es el de la temporada.
 - Excluir serie: Ber dijo "solo local"; se le preguntó si significa "sin tocar Simkl" u "opción A". Sin respuesta todavía.

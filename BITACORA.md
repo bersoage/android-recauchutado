@@ -3,6 +3,12 @@
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
 ## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
+Ber: Avengers.Endgame.Encore.2026.IMAX no se reconoció ni fue a Por confirmar; Three Body Problem «- 01 [2022…]» asignada como serie daba «0 capítulos · 15 sin número» y seguía en Por confirmar como peli.
+- Avengers: el nombre se lee bien (Avengers Endgame Encore, 2026); TMDb tiene Endgame 2019 → palabra extra + año distinto. Propuesto A (ignorar palabras de edición), B (reestreno: año posterior y título igual → aceptar), C (mostrar en la ficha por qué no se reconoció). Esperando "hacelo".
+- **Beta 52** (CI verde): `folderItem`: capítulos sueltos en la raíz de la carpeta asignada sin temporada en el nombre → temporada 1. Al aplicar, sus «¿Es esta?» se borran (`SuggestRepo.done`).
+- Propuesta pendiente: que el lector automático entienda «Serie - 01 [..]» como capítulo.
+
+## 2026-12-07 · FlareBelt · sesión local de FlareBelt (PC de Ber)
 Ber: al elegir en TMDb desde Por confirmar abre la ficha pero el foco queda en Inicio; y Volver con el foco en Inicio sale de la app.
 - **Beta 51** (CI verde): causa 1: la ficha nueva (MovieL/ShowL) se abre antes de que la biblioteca la tenga, se dibuja «ya no está» y el foco cae en su botón, que después desaparece. `LevelScreen` ahora vuelve a dar el foco cuando el nivel pasa a estar listo (`LaunchedEffect(top, ready)`). Causa 2: Volver con el foco en el menú lo manejaba Android (salir). `TvRoot` tiene `BackHandler` cuando hay niveles abiertos y el foco no está en el contenido → `Nav.back()`.
 

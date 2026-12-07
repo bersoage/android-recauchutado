@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer (2)
+Ber: al volver de Ajustes el video quedaba en negro (video en red desde FlareBelt), y en el teléfono vertical la barra quedaba aplastada. "Hacelo".
+- **Beta 17** (49a11a0): la ruedita pausa y conserva el reproductor (antes se liberaba en onStop y se rearmaba en onStart); al volver sigue si estaba reproduciendo. No se reprodujo el negro en emulador; sospecha: «Igualar frecuencia de cuadros» esperando el cambio de pantalla (preguntado a Ber).
+- Teléfono vertical: quedan Subtítulos y Pista de audio, el resto va a un ⋮ (PopupMenu). En TV y horizontal, todo igual.
+- No probado: vista vertical en emulador (la app fuerza horizontal con video apaisado).
+
 ## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer
 Ber probó la beta 15: "anda perfecto". Pidió el interruptor de traducción en el menú de subtítulos, velocidad y pista de audio como íconos en la barra, y Ajustes con un solo click. "Hacelo".
 - **Beta 16** (b0e431f): barra con Abrir, Subtítulos, Pista de audio, Velocidad, Aspecto, Sonido, PiP, Ajustes. Pista y velocidad son los botones `exo_audio_track` / `exo_playback_speed` de Media3 (abren sus listas). La ruedita abre los Ajustes de Just con un click.

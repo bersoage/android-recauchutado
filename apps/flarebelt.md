@@ -131,6 +131,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 58 (2026-12-07):** reconoce los que quedaban en Otros videos (cámara, títulos en otros idiomas, sin año, apóstrofo, [grupo], AKA, Sample).
 - **Beta 59 (2026-12-07):** vuelve a buscar sola lo no reconocido (cada semana y con cada beta que reconoce mejor), botón en Otros videos, «Escanear» por carpeta, relee los .srt.
 - **Beta 60 (2026-12-07):** quitar una serie entera (opción A), Excluidos agrupado, consejo de Just con traducción de subtítulos.
+- **Beta 93 (2026-12-08):** el foco llega a «Buscar subtítulos online» (filas ancladas a la izquierda).
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

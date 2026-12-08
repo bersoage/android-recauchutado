@@ -131,6 +131,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 58 (2026-12-07):** reconoce los que quedaban en Otros videos (cámara, títulos en otros idiomas, sin año, apóstrofo, [grupo], AKA, Sample).
 - **Beta 59 (2026-12-07):** vuelve a buscar sola lo no reconocido (cada semana y con cada beta que reconoce mejor), botón en Otros videos, «Escanear» por carpeta, relee los .srt.
 - **Beta 60 (2026-12-07):** quitar una serie entera (opción A), Excluidos agrupado, consejo de Just con traducción de subtítulos.
+- **Beta 88 (2026-12-08):** vista previa de los widgets con datos de ejemplo, ícono más grande.
 - **Beta 87 (2026-12-08):** «agregada» = fecha de descarga del archivo (no la del escaneo).
 - **Beta 86 (2026-12-08):** cuatro widgets del teléfono con Simkl (Ver a continuación, Próximos episodios, Pelis sin ver, Pelis por venir).
 - **Beta 85 (2026-12-08):** menú con pastilla azul siempre, destacado configurable (5 s), más al azar y por sección.

@@ -31,6 +31,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Beta 16: interruptor de traducción en el menú de subtítulos, pista de audio y velocidad en la barra, Ajustes con un click.
 - [x] Beta 17: Ajustes no rearma el reproductor (negro al volver) y ⋮ en teléfono vertical.
 - [x] Probar la beta 17 (Ber: "anda todo de 10"): volver de Ajustes con video de FlareBelt, y la barra en vertical. ¿Ber tiene prendido «Igualar frecuencia de cuadros»?
+- [x] Beta 19: altura y tamaño de subtítulos en el menú, con texto de ejemplo.
+- [ ] Google TV de Ber: Claude Code en la PC + ADB para probar Just/FlareBelt en la tele real y, si quiere, sacar publicidad / cambiar launcher. Falta marca y modelo.
 - [x] Beta 18: idioma detectado para pistas sin etiqueta (ML Kit Language ID) y README con FlareBelt.
 - [ ] Probar la beta 18 con un video real con subtítulos sin idioma. Pendiente menor: .srt externos sin idioma no se detectan.
 - [ ] Probar la beta 16 con el control: foco al abrir el menú de subtítulos (¿en la pista elegida?) y al cerrarlo (¿vuelve al botón?), íconos de pista y velocidad, ruedita.

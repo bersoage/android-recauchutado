@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-08 · JustAnotherPlayer · charla de JustAnotherPlayer (4)
+Ber preguntó si faltaba posición de subtítulos (sí: estaba fija en el código) y pidió texto de ejemplo para ajustarla. "Hacelo".
+- **Beta 19** (ba36031): en el menú de subtítulos, «− Altura +» (pasos de 4% desde abajo, 0..12, el 1 es donde estaba) y «− Tamaño +» (50..250%, multiplica el tamaño de los subtítulos del sistema). Se guardan para todos los videos (`subtitlePosition`, `subtitleSize`). Con el foco ahí se ve «Así se ven los subtítulos. / Segunda línea de ejemplo.» si no hay un subtítulo real. El video se pausa con el menú abierto y sigue al cerrarlo. El foco vuelve al botón de subtítulos (con `postDelayed`, porque la barra lo agarraba primero).
+- Probado en emulador con flechas: altura y tamaño en vivo, ejemplo con «Ninguno», el ejemplo se va al cerrar, foco vuelve al botón. Subtítulos ASS con posición propia no se mueven (a propósito).
+- Ber también preguntó por 5.1/7.1 → estéreo: Just ya lo hace siempre (`AudioAdjustProcessor`, voces adelante con el control «Voces», el .1 se descarta). Y se investigó qué puede hacer Claude con su Google TV (ADB, MCP, sacar publicidad, otro launcher): quedó en propuesta, falta saber qué tele tiene.
+
 ## 2026-12-07 · JustAnotherPlayer · charla de JustAnotherPlayer (3)
 Ber: "anda todo de 10" con la 17. Pidió (sí/sí): idioma de pistas sin etiqueta y README con lo lindo de usar Just con FlareBelt. PGS/VobSub: no.
 - **Beta 18** (e12981d): ML Kit Language ID (`language-id:17.0.6`, modelo adentro del APK, sin libs x86) adivina el idioma de pistas de texto sin idioma con sus primeras 6 líneas / 120 letras (en el parser, durante la extracción). La pista se llama «Inglés (SRT) (detectado)» y se traduce como las demás. Al detectar se vuelve a elegir la pista automática, salvo que se hayan tocado los subtítulos a mano (`SubtitleMenu.userChose`).

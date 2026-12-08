@@ -73,7 +73,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Quitar de la biblioteca, Eliminar archivo, "No es peli ni serie" en la ficha (beta 23).
 - [x] Simkl: login, sincronización, cola, scrobble y "Ver en Simkl" (beta 24, sin probar).
 - [x] Ber: registrar FlareBelt en Simkl con **AUTH V2**, tipo "TV, devices & command line", y pasar el client_id (es público) o cargarlo como secreto `SIMKL_CLIENT_ID`. (Hecho: va en la beta 25.)
-- [ ] Probar Simkl (beta 25) con la cuenta de Ber: login, primera sincronización, marcar/desmarcar en los dos lados, scrobble.
+- [x] Probar Simkl (beta 25) con la cuenta de Ber: login, primera sincronización, marcar/desmarcar en los dos lados, scrobble. (Ber 2026-12-07: anda)
 - [ ] Probar la beta 23: quitar, volver a mostrar, eliminar en la PC y en la tele.
 - [x] Marcar en bloque: temporada, "Al día", anteriores/siguientes, orden de capítulos (beta 26).
 - [ ] Probar la beta 26 en la tele.
@@ -83,15 +83,15 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 28: Index con Fuentes, Indexación, TMDb, Análisis y Excluidos; Ajustes más corto.
 - [x] Pelis/Series ya no quedan vacías al indexar, Otros videos dentro de Index, botón para instalar JustAnotherPlayer (beta 29).
 - [x] Simkl se sincroniza solo al entrar y cada 10 min (beta 30; antes `syncSoon()` no se llamaba nunca).
-- [ ] Probar la beta 30: cambiar algo en Simkl desde el celular y entrar a FlareBelt.
+- [x] Probar la beta 30: cambiar algo en Simkl desde el celular y entrar a FlareBelt. (Ber 2026-12-07: anda)
 - [ ] Probar la beta 29: abrir la app indexando (¿se ven las pelis?), Index → Otros videos → Ver → Volver, Ajustes → Instalar/Actualizar Just.
 - [ ] `adb` a la tele: la PC está en 192.168.1.x y la tele en 192.168.2.128 (otra red, no hay ping). Ponerlas en la misma red y activar Depuración por red.
 - [x] Simkl: playback entre dispositivos (`/sync/playback`, beta 42).
 - [x] Elegir cada cuánto indexar (Index) y cada cuánto traer de Simkl (Ajustes) (beta 31).
 - [x] Próximamente estilo "Next" de Simkl: series que se ven en Simkl + interruptor en la ficha (beta 32).
-- [ ] Probar las betas 31 y 32: opciones de tiempo; Próximamente con la cuenta de Ber (¿aparecen sus series de Simkl? ¿la hora coincide con la app de Simkl?).
+- [x] Probar las betas 31 y 32: opciones de tiempo; Próximamente con la cuenta de Ber (¿aparecen sus series de Simkl? ¿la hora coincide con la app de Simkl?). (Ber 2026-12-07: anda)
 - [x] Lo del disco que Simkl no tiene → «Plan to watch» al sincronizar (beta 33).
-- [ ] Probar la beta 33: aviso «Se agregaron N…» y que aparezcan en Plan to watch de Simkl. Vision Quest: Ber la vio afuera, tocar «Al día».
+- [x] Probar la beta 33: aviso «Se agregaron N…» y que aparezcan en Plan to watch de Simkl. Vision Quest: Ber la vio afuera, tocar «Al día». (Ber 2026-12-07: anda)
 - [x] Simkl como primera tarjeta de Index (beta 34).
 - [x] Sagas de TMDb en Pelis, nivel de saga y fila en Inicio (beta 35).
 - [ ] Probar la beta 35: Pelis → Sagas (¿aparecen John Wick y otras?, «N de M»), abrir una saga, fila en Inicio. La primera vez tarda: completa las pelis viejas en segundo plano.
@@ -121,9 +121,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
 - [x] FlareBelt: probar beta 70 (Ber 2026-12-07: anduvo todo): carpeta del video en solo lectura → bajar subtítulo → ¿dice Documentos o «memoria de FlareBelt»? → Just lo muestra.
 - [x] FlareBelt: probar beta 69 (cubierta por la 70, anduvo todo): Ajustes › Subtítulos online (usuario y contraseña); ficha › Buscar subtítulos online (★, bajar, ver dónde quedó); reproducir y elegir el externo en Just; carpeta de solo lectura → Documentos/FlareBelt/Subtitulos.
-- [ ] FlareBelt: probar beta 67: borrar un archivo desde la ficha y ver que desaparezca sin reindexar; Ajustes con beta nueva → botón rojo «Actualizar a la beta N»; Just con versión nueva → rojo.
-- [ ] FlareBelt: probar beta 66: Pelis y Series › Calidad / HDR / Formato (cada OK cambia, el foco queda en el botón); buscar «asa» no trae «Bellas artes».
-- [ ] FlareBelt: probar beta 65: Buscar › escribir › cerrar el teclado con Atrás › abajo a Aceptar / OK reabre teclado / Atrás cierra.
+- [x] FlareBelt: probar beta 67: borrar un archivo desde la ficha y ver que desaparezca sin reindexar; Ajustes con beta nueva → botón rojo «Actualizar a la beta N»; Just con versión nueva → rojo. (Ber 2026-12-07: anda)
+- [x] FlareBelt: probar beta 66: Pelis y Series › Calidad / HDR / Formato (cada OK cambia, el foco queda en el botón); buscar «asa» no trae «Bellas artes». (Ber 2026-12-07: anda)
+- [x] FlareBelt: probar beta 65: Buscar › escribir › cerrar el teclado con Atrás › abajo a Aceptar / OK reabre teclado / Atrás cierra. (Ber 2026-12-07: anda)
 - [x] FlareBelt: probar beta 62 (Ber: 61 ok; 62 se trababa al cerrar el teclado → beta 65): Buscar con «Aceptar» de la ventanita (no se cuelga, el foco vuelve al renglón). Beta 61 probada por Ber: backup, reparto y teléfono bien; falta Imágenes › elegir póster y subtítulos «+N idiomas más».
 - [x] FlareBelt: subtítulos online (OpenSubtitles) → beta 69 (Ber cargó la clave como secreto).
 - [x] FlareBelt: probar beta 60 (Ber: ok): ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.
@@ -131,7 +131,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?
 - [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).
 - [x] (Ber: "quedó muy bien") Probar la beta 44: Ajustes › Reproductor con Just al día (no tiene que bajar nada) y sin Just (Instalar).
-- [ ] Probar las betas 41, 42 y 43: ficha de serie con «Próximamente» prendido; pausar en otro dispositivo con Simkl y retomar en la tele; ficha de una peli con .srt al lado.
+- [x] Probar las betas 41, 42 y 43: ficha de serie con «Próximamente» prendido; pausar en otro dispositivo con Simkl y retomar en la tele; ficha de una peli con .srt al lado. (Ber 2026-12-07: anda)
 - [x] Borrar las releases `build-log-2`, `build-log-14` y `build-log-19` (las borró la sesión local con el OK de Ber, 2026-12-06).
 - [x] Pasar la maqueta de la serie de "Agendar serie" a "Próximamente".
 - [x] Agregar su `CLAUDE.md` (2026-12-04).

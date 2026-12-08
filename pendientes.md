@@ -119,6 +119,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Decidir: excluir serie entera → A (beta 60).
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
+- [ ] FlareBelt: probar betas 77 a 82: fondo y menú casi negros sin franjas; banner y filas sin cortes de caja; foco igual al borde de cada botón (sin óvalo de más); filtros chicos con íconos y «Género»; el banner rota con el foco en Reproducir, «+» cambia de versión; banners en Inicio, Series, Sagas y Empezadas; Géneros en Series (tardan unos minutos la primera vez).
 - [ ] FlareBelt: probar betas 75 y 76: Pelis arranca con el destacado (rota cada 8 s, quieto con el foco en Reproducir; Más info abre la ficha y Atrás vuelve a Más info); Recientes de costado con «Ver todas»; Géneros aparecen tras unos minutos (la primera vez los pide a TMDb), cada uno abre sus pelis; ¿fluido?
 - [ ] FlareBelt: probar betas 73 y 74 (estilo épico): foco neón en pósters, botones y menú (¿se corta el brillo en algún lado?); Ajustes › Subtítulos online y Agregar PC: los campos parecen campos; menú curvo y pastilla; fondo con estrellas; abajo de las listas se funde a negro; ¿anda fluido al desplazarse?
 - [ ] FlareBelt: probar betas 71 y 72: Inicio sin «Lo que viene»; ficha › Eliminar archivo abre con el foco en Cancelar (Atrás vuelve al botón).

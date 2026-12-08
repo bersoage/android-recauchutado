@@ -131,6 +131,12 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 58 (2026-12-07):** reconoce los que quedaban en Otros videos (cámara, títulos en otros idiomas, sin año, apóstrofo, [grupo], AKA, Sample).
 - **Beta 59 (2026-12-07):** vuelve a buscar sola lo no reconocido (cada semana y con cada beta que reconoce mejor), botón en Otros videos, «Escanear» por carpeta, relee los .srt.
 - **Beta 60 (2026-12-07):** quitar una serie entera (opción A), Excluidos agrupado, consejo de Just con traducción de subtítulos.
+- **Beta 82 (2026-12-08):** destacado en Inicio, Series, Sagas y Empezadas; Géneros en Series.
+- **Beta 81 (2026-12-08):** el destacado rota, info año · género · duración con insignias, «+» de versiones.
+- **Beta 80 (2026-12-08):** filtros chicos con íconos y botón Género.
+- **Beta 79 (2026-12-08):** foco estilo Dune (la luz es el borde del botón).
+- **Beta 78 (2026-12-08):** ficha y Géneros sin cortes, capítulos de vidrio.
+- **Beta 77 (2026-12-08):** fondo y menú casi negros, fundidos sin cortes.
 - **Beta 76 (2026-12-08):** fila Géneros en Pelis (géneros de TMDb guardados en segundo plano).
 - **Beta 75 (2026-12-08):** destacado rotativo y Recientes (10 + «Ver todas») arriba de Pelis.
 - **Beta 74 (2026-12-08):** menú lateral épico (borde curvo de luz, pastilla brillante, logo con play), fondo espacial, fundidos a negro y tarjetas de vidrio.

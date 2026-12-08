@@ -119,7 +119,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Decidir: excluir serie entera → A (beta 60).
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
-- [ ] FlareBelt: probar betas 73 a 75 (estilo épico): foco neón en pósters, botones y menú (¿se corta el brillo en algún lado?); Ajustes › Subtítulos online y Agregar PC: los campos parecen campos; menú curvo y pastilla; fondo con estrellas; abajo de las listas se funde a negro; ¿anda fluido al desplazarse?
+- [ ] FlareBelt: probar betas 73 y 74 (estilo épico): foco neón en pósters, botones y menú (¿se corta el brillo en algún lado?); Ajustes › Subtítulos online y Agregar PC: los campos parecen campos; menú curvo y pastilla; fondo con estrellas; abajo de las listas se funde a negro; ¿anda fluido al desplazarse?
 - [ ] FlareBelt: probar betas 71 y 72: Inicio sin «Lo que viene»; ficha › Eliminar archivo abre con el foco en Cancelar (Atrás vuelve al botón).
 - [x] FlareBelt: probar beta 70 (Ber 2026-12-07: anduvo todo): carpeta del video en solo lectura → bajar subtítulo → ¿dice Documentos o «memoria de FlareBelt»? → Just lo muestra.
 - [x] FlareBelt: probar beta 69 (cubierta por la 70, anduvo todo): Ajustes › Subtítulos online (usuario y contraseña); ficha › Buscar subtítulos online (★, bajar, ver dónde quedó); reproducir y elegir el externo en Just; carpeta de solo lectura → Documentos/FlareBelt/Subtitulos.

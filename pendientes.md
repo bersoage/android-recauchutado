@@ -119,8 +119,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Decidir: excluir serie entera → A (beta 60).
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
+- [ ] FlareBelt: probar beta 89: widget Próximos episodios en el mismo orden que Próximamente; las sin capítulo, al final con «Sin capítulo anunciado».
 - [ ] FlareBelt: probar beta 88: en la lista de widgets del teléfono, cada uno se ve con ejemplos (no solo el diafragma).
-- [ ] FlareBelt: probar beta 87: después de un escaneo, Recientes ordenado por cuándo bajaste cada peli (lo bajado hace más de un año sale de Recientes).
+- [x] FlareBelt: probar beta 87 (Ber: tras reindexar, Recientes bien). después de un escaneo, Recientes ordenado por cuándo bajaste cada peli (lo bajado hace más de un año sale de Recientes).
 - [ ] FlareBelt: probar betas 85 y 86: menú lateral con pastilla azul aunque tenga foco; Ajustes › cada cuánto cambia el destacado; Inicio/Empezadas muestran lo que estás viendo, Pelis las mejor puntuadas y Series las más nuevas (según filtro). En el teléfono, los 4 widgets: sin sesión de Simkl invitan a conectar; el título abre la ficha; el cuadrito marca vista y se va de la lista; Pelis por venir con días.
 - [ ] FlareBelt: probar betas 83 y 84: botones azules (Reproducir, versión, filtros elegidos, menú) se ponen blancos con el foco; Recientes con pósters chicos.
 - [ ] FlareBelt: probar betas 77 a 82: fondo y menú casi negros sin franjas; banner y filas sin cortes de caja; foco igual al borde de cada botón (sin óvalo de más); filtros chicos con íconos y «Género»; el banner rota con el foco en Reproducir, «+» cambia de versión; banners en Inicio, Series, Sagas y Empezadas; Géneros en Series (tardan unos minutos la primera vez).

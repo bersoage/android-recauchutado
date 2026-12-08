@@ -131,6 +131,9 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 58 (2026-12-07):** reconoce los que quedaban en Otros videos (cámara, títulos en otros idiomas, sin año, apóstrofo, [grupo], AKA, Sample).
 - **Beta 59 (2026-12-07):** vuelve a buscar sola lo no reconocido (cada semana y con cada beta que reconoce mejor), botón en Otros videos, «Escanear» por carpeta, relee los .srt.
 - **Beta 60 (2026-12-07):** quitar una serie entera (opción A), Excluidos agrupado, consejo de Just con traducción de subtítulos.
+- **Beta 75 (2026-12-08):** fondo espacial, fundidos a negro y tarjetas de vidrio.
+- **Beta 74 (2026-12-08):** menú lateral épico (borde curvo de luz, pastilla brillante, logo con play).
+- **Beta 73 (2026-12-08):** foco neón y renglones de escritura con forma de campo.
 - **Beta 72 (2026-12-08):** «Eliminar archivo» abre con el foco en Cancelar.
 - **Beta 71 (2026-12-08):** sin el cartel «Lo que viene» en Inicio.
 - **Beta 70 (2026-12-07):** subtítulo siempre guardado (MediaStore o carpeta propia) y cartel claro.

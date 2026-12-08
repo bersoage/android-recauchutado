@@ -122,7 +122,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
 - [ ] FlareBelt: probar beta 92: Eliminar archivo muestra la fuente y la ruta entera chica; el foco arranca en Cancelar y se mueve bien entre las opciones.
-- [ ] FlareBelt: proponerle a Ber unificar las fuentes «Torrents» y «01 - Torrents 4K» (una está adentro de la otra: los archivos aparecen «en 2 lugares»).
+- [x] FlareBelt: fuentes «Torrents» (solo lectura) y «01 - Torrents 4K» (escritura, sirve para ver solo lo 4K) se pisan → Ber: queda así (para reproducir ve uno solo; al borrar ve las dos fuentes y está bien).
 - [ ] FlareBelt: probar beta 91: Pelis y Series sin el botón «Género» en los filtros; si había uno elegido, se ven todas otra vez.
 - [ ] FlareBelt: probar beta 90: «Vista» arriba a la izquierda en pelis, series enteras, sagas y temporadas vistas; info técnica a la derecha; Recientes sin nada encima; widget Pelis sin ver con las recién bajadas arriba.
 - [ ] FlareBelt: probar beta 89: widget Próximos episodios en el mismo orden que Próximamente; las sin capítulo, al final con «Sin capítulo anunciado».

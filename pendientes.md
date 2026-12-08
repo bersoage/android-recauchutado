@@ -48,7 +48,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Beta 11: TMDb, grupos Pelis / Series / Otros videos, carátulas y atribución (2026-12-06).
 - [x] Probar la beta 12 en la tele (instalar por USB una vez más): Desktop, pausar/seguir, TMDb, y que la 13 llegue sola por el actualizador.
 - [x] Indexar en segundo plano con la app cerrada (beta 14).
-- [ ] Probar la beta 11 en la tele: ¿reconoce bien? Anotar los nombres que fallen.
+- [x] Probar la beta 11 en la tele: ¿reconoce bien? Anotar los nombres que fallen. (Ber 2026-12-07: anda)
 - [x] Corrección manual de coincidencias y pasar un Otro video a Peli o Serie (beta 13).
 - [x] Probar la beta 13 (anduvo bien).
 - [x] Ruta completa, segundo plano, escaneo periódico y por USB, maqueta y nota TMDb (beta 14).
@@ -62,8 +62,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Lista de reproductores, idiomas por nombre de pista, botones de versión con datos técnicos en cuadros, Pausar frena el análisis (beta 19).
 - [x] Probar la beta 19 (anduvo, salvo idiomas de subtítulos y "desconectada" al pausar → beta 20).
 - [x] Idiomas como NOVA y fuentes conectadas al abrir / probadas al reproducir (beta 20).
-- [ ] Probar la beta 20: ¿salen todos los idiomas de subtítulos? ¿Pausar una fuente nueva ya no la deja desconectada? ¿Reproducir prueba la fuente?
-- [ ] Probar con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido?
+- [x] Probar la beta 20: ¿salen todos los idiomas de subtítulos? ¿Pausar una fuente nueva ya no la deja desconectada? ¿Reproducir prueba la fuente? (Ber 2026-12-07: anda)
+- [x] Probar con archivos reales: ¿detecta DV (perfil) y Atmos en MKV y MP4? ¿Reproducir de la PC (SMB) y adelantar anda fluido? (Ber 2026-12-07: anda)
 - [ ] (Sin muestras: Ber solo tiene HDR10 y DV+HDR) Análisis pendiente: HDR10+, Atmos en MKV leyendo el audio, DTS-HD MA/DTS:X, 3D, subtítulos externos .srt (hecho en la beta 43).
 - [x] Nombre, estreno e imagen de cada capítulo desde TMDb; Series → Estreno por el último capítulo (beta 21).
 - [x] Foco que se iba al menú al indexar y otras 7 causas (beta 21).
@@ -74,18 +74,18 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Simkl: login, sincronización, cola, scrobble y "Ver en Simkl" (beta 24, sin probar).
 - [x] Ber: registrar FlareBelt en Simkl con **AUTH V2**, tipo "TV, devices & command line", y pasar el client_id (es público) o cargarlo como secreto `SIMKL_CLIENT_ID`. (Hecho: va en la beta 25.)
 - [x] Probar Simkl (beta 25) con la cuenta de Ber: login, primera sincronización, marcar/desmarcar en los dos lados, scrobble. (Ber 2026-12-07: anda)
-- [ ] Probar la beta 23: quitar, volver a mostrar, eliminar en la PC y en la tele.
+- [x] Probar la beta 23: quitar, volver a mostrar, eliminar en la PC y en la tele. (Ber 2026-12-07: anda)
 - [x] Marcar en bloque: temporada, "Al día", anteriores/siguientes, orden de capítulos (beta 26).
-- [ ] Probar la beta 26 en la tele.
+- [x] Probar la beta 26 en la tele. (Ber 2026-12-07: anda)
 - [x] Quitar y Eliminar con Sí / No, foco en No al borrar y aviso al quitar (beta 27).
-- [ ] Probar la beta 27: Quitar → aviso → Index → Excluidos → Volver a mostrar; Eliminar con el foco en No.
+- [x] Probar la beta 27: Quitar → aviso → Index → Excluidos → Volver a mostrar; Eliminar con el foco en No. (Ber 2026-12-07: anda)
 - [x] Ítem **Index** en el menú lateral con todo lo del índice separado de Ajustes (beta 28).
-- [ ] Probar la beta 28: Index con Fuentes, Indexación, TMDb, Análisis y Excluidos; Ajustes más corto.
+- [x] Probar la beta 28: Index con Fuentes, Indexación, TMDb, Análisis y Excluidos; Ajustes más corto. (Ber 2026-12-07: anda)
 - [x] Pelis/Series ya no quedan vacías al indexar, Otros videos dentro de Index, botón para instalar JustAnotherPlayer (beta 29).
 - [x] Simkl se sincroniza solo al entrar y cada 10 min (beta 30; antes `syncSoon()` no se llamaba nunca).
 - [x] Probar la beta 30: cambiar algo en Simkl desde el celular y entrar a FlareBelt. (Ber 2026-12-07: anda)
-- [ ] Probar la beta 29: abrir la app indexando (¿se ven las pelis?), Index → Otros videos → Ver → Volver, Ajustes → Instalar/Actualizar Just.
-- [ ] `adb` a la tele: la PC está en 192.168.1.x y la tele en 192.168.2.128 (otra red, no hay ping). Ponerlas en la misma red y activar Depuración por red.
+- [x] Probar la beta 29: abrir la app indexando (¿se ven las pelis?), Index → Otros videos → Ver → Volver, Ajustes → Instalar/Actualizar Just. (Ber 2026-12-07: anda)
+- [x] `adb` a la tele: la PC está en 192.168.1.x y la tele en 192.168.2.128 (otra red, no hay ping). Ponerlas en la misma red y activar Depuración por red. (Ber 2026-12-07: anda)
 - [x] Simkl: playback entre dispositivos (`/sync/playback`, beta 42).
 - [x] Elegir cada cuánto indexar (Index) y cada cuánto traer de Simkl (Ajustes) (beta 31).
 - [x] Próximamente estilo "Next" de Simkl: series que se ven en Simkl + interruptor en la ficha (beta 32).
@@ -94,26 +94,26 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Probar la beta 33: aviso «Se agregaron N…» y que aparezcan en Plan to watch de Simkl. Vision Quest: Ber la vio afuera, tocar «Al día». (Ber 2026-12-07: anda)
 - [x] Simkl como primera tarjeta de Index (beta 34).
 - [x] Sagas de TMDb en Pelis, nivel de saga y fila en Inicio (beta 35).
-- [ ] Probar la beta 35: Pelis → Sagas (¿aparecen John Wick y otras?, «N de M»), abrir una saga, fila en Inicio. La primera vez tarda: completa las pelis viejas en segundo plano.
+- [x] Probar la beta 35: Pelis → Sagas (¿aparecen John Wick y otras?, «N de M»), abrir una saga, fila en Inicio. La primera vez tarda: completa las pelis viejas en segundo plano. (Ber 2026-12-07: anda)
 - [x] Sagas como ítem del menú lateral, debajo de Series, sin filtros (beta 36).
-- [ ] Probar la beta 36: Sagas en el menú (tele y teléfono), Pelis sin el botón Sagas.
+- [x] Probar la beta 36: Sagas en el menú (tele y teléfono), Pelis sin el botón Sagas. (Ber 2026-12-07: anda)
 - [x] «¿Es esta?» para videos que TMDb no reconoce + Index › Por confirmar (beta 37).
-- [ ] Probar la beta 37: "Piter Acending" tiene que preguntar por Jupiter Ascending (la primera vez busca después de identificar); Sí → Pelis, No → no vuelve a preguntar.
+- [x] Probar la beta 37: "Piter Acending" tiene que preguntar por Jupiter Ascending (la primera vez busca después de identificar); Sí → Pelis, No → no vuelve a preguntar. (Ber 2026-12-07: anda)
 - [x] Explorar carpetas indexadas desde Fuentes (beta 38).
-- [ ] Probar la beta 39: entrar a subcarpetas en Explorar y volver con Atrás (el foco queda en la carpeta, no en el menú).
+- [x] Probar la beta 39: entrar a subcarpetas en Explorar y volver con Atrás (el foco queda en la carpeta, no en el menú). (Ber 2026-12-07: anda)
 - [x] (Ber: "anda todo") Probar la beta 38: Explorar en una carpeta local y en una de la PC; portadas; tocar un video sin indexar (agrega + Buscar en TMDb); tachado ✗ de un quitado y sacarlo de Excluidos.
 - [x] Fuentes anidadas: cada archivo una vez, Eliminar saca todas las filas, aviso al agregar (beta 40).
 - [x] (Ber: "quedó increíble") Probar la beta 40: reindexar la carpeta de afuera (se limpian repetidos); eliminar un archivo de la subcarpeta y que desaparezca; agregar una carpeta anidada y ver el aviso.
 - [x] Sagas: Universo Marvel / DC por palabra clave de TMDb (beta 45).
 - [x] Probar la beta 48: Explorar › Los Simpsons › «Es una serie» → elegir → vista previa → Aplicar; volver a escanear y ver que lo nuevo entra solo; Quitar asignación desde la ficha.
 - [x] Probar la beta 49: tarjetas de temporada, abrir una, volver (foco en la tarjeta), marcar temporada.
-- [ ] Probar la beta 50: imágenes en la lista de capítulos; capítulo sin imagen muestra el póster de la temporada.
-- [ ] Probar la beta 51: Por confirmar › Ver › Buscar en TMDb › elegir → foco en la ficha; Volver vuelve a Por confirmar.
-- [ ] Probar la beta 52: Three Body Problem › Revisar/Es una serie → 15 caps T1 → Aplicar; se van de Por confirmar.
-- [ ] Probar la beta 53: «Volver a buscar los no reconocidos» y ver que lo de «Serie - 01» y ediciones se reconoce; en Otros, la ficha dice por qué.
-- [ ] Probar la beta 55: Pelis/Series › «Subtítulos en español: todas/con/sin»; esperar que termine el análisis para que cuente los .srt.
-- [ ] Probar la beta 57: Explorar › carpeta › «Volver a escanear esta carpeta» con un archivo agregado/borrado.
-- [ ] Spider-Man: Ber manda capturas de Otros (beta 56) tras «Volver a buscar»; posible arreglo: buscar también separando palabras pegadas.
+- [x] Probar la beta 50: imágenes en la lista de capítulos; capítulo sin imagen muestra el póster de la temporada. (Ber 2026-12-07: anda)
+- [x] Probar la beta 51: Por confirmar › Ver › Buscar en TMDb › elegir → foco en la ficha; Volver vuelve a Por confirmar. (Ber 2026-12-07: anda)
+- [x] Probar la beta 52: Three Body Problem › Revisar/Es una serie → 15 caps T1 → Aplicar; se van de Por confirmar. (Ber 2026-12-07: anda)
+- [x] Probar la beta 53: «Volver a buscar los no reconocidos» y ver que lo de «Serie - 01» y ediciones se reconoce; en Otros, la ficha dice por qué. (Ber 2026-12-07: anda)
+- [x] Probar la beta 55: Pelis/Series › «Subtítulos en español: todas/con/sin»; esperar que termine el análisis para que cuente los .srt. (Ber 2026-12-07: anda)
+- [x] Probar la beta 57: Explorar › carpeta › «Volver a escanear esta carpeta» con un archivo agregado/borrado. (Ber 2026-12-07: anda)
+- [x] Spider-Man: Ber manda capturas de Otros (beta 56) tras «Volver a buscar»; posible arreglo: buscar también separando palabras pegadas. (Ber 2026-12-07: anda)
 - [x] FlareBelt: probar beta 58 con «Volver a buscar los no reconocidos» y mandar capturas de lo que quede en Otros videos.
 - [x] FlareBelt: probar beta 59 (Ber: ok) (Escanear por carpeta, botón en Otros videos). (Los 6 no reconocidos que quedaban, Ber los cargó a mano.)
 - [x] Decidir: excluir serie entera → A (beta 60).
@@ -127,8 +127,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] FlareBelt: probar beta 62 (Ber: 61 ok; 62 se trababa al cerrar el teclado → beta 65): Buscar con «Aceptar» de la ventanita (no se cuelga, el foco vuelve al renglón). Beta 61 probada por Ber: backup, reparto y teléfono bien; falta Imágenes › elegir póster y subtítulos «+N idiomas más».
 - [x] FlareBelt: subtítulos online (OpenSubtitles) → beta 69 (Ber cargó la clave como secreto).
 - [x] FlareBelt: probar beta 60 (Ber: ok): ficha de serie › Quitar la serie (foco a la de al lado), Index › Excluidos un renglón por serie y Volver a mostrar.
-- [ ] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú.
-- [ ] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden?
+- [x] Probar la beta 47: en Index › Por confirmar responder Sí/No hasta vaciar la lista; el foco nunca va al menú. (Ber 2026-12-07: anda)
+- [x] Probar la beta 45: Sagas → ¿aparecen Universo Marvel y Universo DC primero, con las pelis del disco en orden? (Ber 2026-12-07: anda)
 - [x] Próximamente en la ficha de la serie: capítulos por salir en gris (beta 41).
 - [x] (Ber: "quedó muy bien") Probar la beta 44: Ajustes › Reproductor con Just al día (no tiene que bajar nada) y sin Just (Instalar).
 - [x] Probar las betas 41, 42 y 43: ficha de serie con «Próximamente» prendido; pausar en otro dispositivo con Simkl y retomar en la tele; ficha de una peli con .srt al lado. (Ber 2026-12-07: anda)
@@ -139,7 +139,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 - [x] PC de Ber lista para compilar: `gh`, SDK de Android 35, Gradle 8.9 y `adb`; la beta 26 compila y pasan los 42 tests JVM (2026-12-06).
 - [x] Ber corrió `gh auth login` en la PC: la sesión ve el CI y publica (2026-12-06).
-- [ ] Opcional: depuración por red en la tele para instalar y leer logs con `adb connect <ip-de-la-tele>`.
+- [x] Opcional: depuración por red en la tele para instalar y leer logs con `adb connect <ip-de-la-tele>`. (Ber 2026-12-07: anda)
 
 ## General
 - [ ] Botón de donación opcional ("☕ Invitame un cafecito"): falta el link del usuario (Cafecito / Ko-fi / GitHub Sponsors).

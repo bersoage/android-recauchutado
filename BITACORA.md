@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-08 · JustAnotherPlayer · charla de JustAnotherPlayer (5)
+Ber: en red, a veces adelanta medio video y queda colgado; hay que salir y volver a entrar (pasaba también con el Just original y NOVA). "Hacelo" al salvavidas en Just; lo de FlareBelt después.
+- **Beta 20** (73f9d0b): salvavidas. Si está en «reproducir», sin pausa del sistema, y ni la posición ni lo cargado se mueven en 15 s, avisa «Se trabó: reconectando…» y rearma el reproductor en la misma posición. Máximo 3 intentos cada 2 minutos.
+- Probado en emulador con un servidor que se cuelga después de mandar las cabeceras: Media3 ya reintenta solo (corte de lectura de 8 s) y siguió en 3:00, así que el salvavidas no hizo falta ahí. El cuelgue de Ber debe ser otro (decodificador trabado o conexión que gotea), que es lo que cubre el salvavidas. No se forzó un caso donde salte.
+- Sospecha del lado de FlareBelt: el `StreamServer` abre una conexión SMB nueva (login incluido) por cada pedido HTTP; al adelantar, eso tarda. Propuesta aprobada para después: reusar la conexión por fuente.
+
 ## 2026-12-08 · JustAnotherPlayer · charla de JustAnotherPlayer (4)
 Ber preguntó si faltaba posición de subtítulos (sí: estaba fija en el código) y pidió texto de ejemplo para ajustarla. "Hacelo".
 - **Beta 19** (ba36031): en el menú de subtítulos, «− Altura +» (pasos de 4% desde abajo, 0..12, el 1 es donde estaba) y «− Tamaño +» (50..250%, multiplica el tamaño de los subtítulos del sistema). Se guardan para todos los videos (`subtitlePosition`, `subtitleSize`). Con el foco ahí se ve «Así se ven los subtítulos. / Segunda línea de ejemplo.» si no hay un subtítulo real. El video se pausa con el menú abierto y sigue al cerrarlo. El foco vuelve al botón de subtítulos (con `postDelayed`, porque la barra lo agarraba primero).

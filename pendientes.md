@@ -170,7 +170,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Opcional: depuración por red en la tele para instalar y leer logs con `adb connect <ip-de-la-tele>`. (Ber 2026-12-07: anda)
 
 ## General
-- [ ] Botón de donación opcional ("☕ Invitame un cafecito"): falta el link del usuario (Cafecito / Ko-fi / GitHub Sponsors).
+- [x] ~~Botón de donación opcional ("☕ Invitame un cafecito")~~: Cafecito y PayPal en las 4 apps (FlareBelt beta 106, G2B 19, Q'App 27, JAP 21; 2026-12-09).
+- [ ] Probar el cafecito en las 4: los botones abren el link; en la tele (FlareBelt y JAP) se ven los QR y se leen con el celu.
 
 ## Herramientas
 - [ ] graphify en el script de arranque del entorno "Android recauchutado" (Ber aprueba el cartel). Ver [herramientas/graphify.md](herramientas/graphify.md).

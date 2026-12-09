@@ -2,6 +2,15 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-09 · Las 4 apps · ☕ Invitame un cafecito (Claude, FlareBelt 5)
+Ber dio la tarea entera con «hacelo»: tarjeta en Ajustes, abajo de Acerca de, con «<App> es gratis y sin publicidad. Si te sirve, podés invitarme un café.» y dos opciones: **Cafecito** (https://cafecito.app/bersoage, Argentina, con Mercado Pago) y **PayPal** (https://paypal.me/bersoage, resto del mundo, con tarjeta). Sin recordatorios ni avisos (REGLAS, regla 6), sin Belo ni cripto.
+- **QR propio, sin bibliotecas:** modo byte, corrección M, versiones 1 a 10. En FlareBelt `util/Qr.kt`, con 4 tests JVM en `tools/jvmtest` que lo leen con zxing (pasan). En JAP lo porté a Java (`Qr.java`). También verifiqué los QR dibujados con zxing-cpp.
+- **FlareBelt beta 106** (6d09f37): `ui/Cafecito.kt`. En el teléfono hay botones; en la TV, un QR por link. Si no hay navegador, solo los QR. Botones con foco y anillo, y la tarjeta enfocable si no hay botones. `<queries>` para ver si hay navegador.
+- **GestuBernS beta 19** (e6d924c): sección en Ajustes con dos botones.
+- **Q'App beta 27** (ed32f86): sección en Ajustes con dos botones. La captura con Robolectric se colgó, así que se publicó solo con la compilación.
+- **JustAnotherPlayer beta 21** (6c80545): categoría en Ajustes. Los links aparecen si hay navegador y los QR aparecen en TV o si no hay navegador (`CafeQrPreference`). En inglés y en español.
+- Nada se probó en un aparato.
+
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 4)
 Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja donde aparecen los nombres de las secciones. Vio maquetas y eligió la C: el logo como Inicio, botones arriba, la lupa y una barra de cuatro. Las primeras maquetas tenían cortes de caja y las rechazó porque le había prometido degradados. Después pidió los botones al 75 % y el fondo más oscuro: primero 50 %, después 25 % más. «Hacelo».
 - **Beta 100** (3e34a92), solo teléfono:

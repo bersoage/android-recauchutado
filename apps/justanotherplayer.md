@@ -17,6 +17,7 @@
 - **Vertical en teléfono** (beta 17): solo Subtítulos y Pista de audio + ⋮ con el resto. **Ajustes** (beta 17) pausa y conserva el reproductor, no lo rearma.
 - **Idioma detectado** (beta 18): pistas de texto sin idioma → ML Kit Language ID con las primeras líneas; «Inglés (SRT) (detectado)», se traducen igual. README con sección «Mejor con FlareBelt».
 - **Altura y tamaño de subtítulos** (beta 19): en el menú de subtítulos, con texto de ejemplo y pausa mientras está abierto.
+- **☕ Invitame un cafecito** (beta 21): en Ajustes, links a Cafecito y PayPal; en TV o sin navegador, QR (`Qr.java`, `CafeQrPreference`).
 - **Salvavidas** (beta 20): si queda trabado 15 s (típico en red al adelantar), avisa y rearma el reproductor en la misma posición.
   Aspecto, Sonido, PiP, Ajustes (un click).
 - Búfer de red configurable, **Dolby Vision o HDR10** a elección, diseño propio en rojo.

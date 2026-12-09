@@ -13,6 +13,7 @@
 - **Tres widgets:** app, grupo y ventana de grupo.
 - **Protección por grupo** con huella, bloqueo del celular o contraseña propia.
 - Filtros combinables, búsqueda, notificación de apps activas, volver a congelar al reiniciar, temas y acentos.
+- **☕ Invitame un cafecito** en Ajustes (beta 27): botones de Cafecito y PayPal, sin avisos.
 
 ## Arquitectura (resumen)
 - `data/Store.kt`: guarda la configuración en `filesDir/config.json` (formato `qarentenapp-backup`).

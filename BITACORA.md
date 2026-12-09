@@ -2,6 +2,25 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 2)
+Ber pidió el modo TV acostado, fondos más grandes y un menú de solo íconos. Vio maquetas y eligió el estilo A (menú sin borde que se funde) y las insignias de la maqueta (estilo y contenido). Pasó su guía de marca (logo, Montserrat/Exo en cursiva, #00B3FF, ícono) y pidió que el destello no se corte en el círculo. «Hacelo».
+- **Beta 95** (490360b): con Modo de pantalla › TV en un celu, la app queda siempre acostada (`SENSOR_LANDSCAPE`). Automático y Teléfono quedan libres. Quedó por confirmar si Ber quería acostada *toda* la app.
+- **Beta 96** (4c3b836), marca:
+  - Montserrat cursiva (700/800) para títulos y logotipo, Exo para el resto (OFL, convertidas desde Fontsource).
+  - Azul #00B3FF y azul oscuro #0B1A2B.
+  - Logo del menú: el diafragma con el destello entero (`diafragma_flare`, sacado de `logo-diafragma.jpg`) en lugar del triángulo de play.
+  - Ícono adaptativo con FLAREBELT abajo, dentro de la zona segura, y banner de TV con «MOVIES · SERIES · EPISODES».
+  - Guía, ícono de referencia y licencias en `design/marca/`. UI.md y CLAUDE.md actualizados.
+- **Beta 97** (899b277):
+  - Fichas: el fondo ocupa todo el contenido, oscurecido a la izquierda, y se funde recién abajo. En Inicio, el destacado ocupa todo el ancho.
+  - Renglón de datos: año · duración · ★ · géneros.
+  - Insignias de borde fino: resolución, HDR10 y DV por separado, audio y «Subs: Español» (los del archivo o, si no hay, los de afuera).
+- **Beta 98** (ae5f345), menú de TV:
+  - Cerrado es una columna de íconos de 76 dp.
+  - Con el foco se despliega por encima del contenido, sin moverlo. Sin el borde curvo de luz: negro que se funde.
+  - El contenido no se reacomoda al abrir el menú.
+- Todas compilan y el CI salió bien. No hay emulador, así que nada se probó en tele ni en celu: falta revisar el foco y el aspecto.
+
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude)
 Ber pidió poder probar la UI de tele desde el celu y un botón para importar un backup desde otra carpeta. Dio su OK para hacerlo sin esperar.
 - **Beta 94** (8b8a825): Ajustes › **Modo de pantalla**: Automático (como antes), TV o Teléfono. Se guarda en `ajustes/modo_pantalla` (`UiModePref` en `ui/Size.kt`), `MainActivity` lo usa en lugar de `isTv()` y la pantalla se reinicia al cambiarlo.

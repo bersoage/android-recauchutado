@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude)
+Ber pidió poder probar la UI de tele desde el celu y un botón para importar un backup desde otra carpeta. Dio su OK para hacerlo sin esperar.
+- **Beta 94** (8b8a825): Ajustes › **Modo de pantalla**: Automático (como antes), TV o Teléfono. Se guarda en `ajustes/modo_pantalla` (`UiModePref` en `ui/Size.kt`), `MainActivity` lo usa en lugar de `isTv()` y la pantalla se reinicia al cambiarlo.
+- Ajustes › Backup › **Importar desde otra carpeta**: arriba, el selector de Android (solo si el aparato tiene uno). Abajo, un explorador propio por memoria de la tele, USB y carpetas de la PC, que muestra subcarpetas y .zip. Al elegir un archivo pasa por la misma confirmación de Restaurar (`RestoreDialog(picked = …)`).
+- Compila y el CI salió bien. Falta probarlo en tele y en celu, y revisar el foco con el control.
+
 ## 2026-12-09 · FlareBelt · Codex
 - Se abrió la [rama de prueba del rediseño de Android TV](https://github.com/bersoage/FlareBelt/tree/prueba/ui-cinematografica-tv), con Inicio y ficha de película. Queda pendiente la prueba con control remoto en TV. La rama no comparte el flujo automático de publicación de main.
 

@@ -125,6 +125,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] FlareBelt: probar beta 64 (Ber: anda todo): The Beast (VFQ) y Clayface tienen que decir HDR10+ y 10 bits después del reanálisis.
 - [x] FlareBelt: probar beta 63 (Ber: anda todo): Buscar › letras (C trae lo que empieza con C; «El Padrino» en la P), escribir suelta la letra.
 - [ ] FlareBelt: probar beta 93: en la ficha, bajar desde los idiomas de subtítulos llega a «Buscar subtítulos online» (y subiendo desde Archivo también); de «Dónde está» baja al primer actor.
+- [ ] FlareBelt: probar beta 94: en el celu, Ajustes › Modo de pantalla › TV muestra la UI de tele (y Automático vuelve). Importar desde otra carpeta: con el selector de Android en el celu y con el explorador en la tele (USB/PC); el foco arranca en la primera fila, «Subir» funciona y Back/Cancelar vuelve al botón.
 - [ ] FlareBelt: probar beta 92: Eliminar archivo muestra la fuente y la ruta entera chica; el foco arranca en Cancelar y se mueve bien entre las opciones.
 - [x] FlareBelt: fuentes «Torrents» (solo lectura) y «01 - Torrents 4K» (escritura, sirve para ver solo lo 4K) se pisan → Ber: queda así (para reproducir ve uno solo; al borrar ve las dos fuentes y está bien).
 - [ ] FlareBelt: probar beta 91: Pelis y Series sin el botón «Género» en los filtros; si había uno elegido, se ven todas otra vez.

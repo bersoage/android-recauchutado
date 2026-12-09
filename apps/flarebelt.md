@@ -145,6 +145,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 104 (2026-12-09):** animación de inicio nueva, con la caja negra borrada cuadro a cuadro y fundido a la app (no a negro).
 - **Beta 105 (2026-12-09):** en el teléfono la intro se funde con un fondo azul noche que llega a negro en degradado, sin franja.
 - **Beta 106 (2026-12-09):** ☕ Invitame un cafecito en Ajustes (Cafecito y PayPal). En la TV o sin navegador muestra QR, generados con un encoder propio (`util/Qr.kt`, testeado con zxing).
+- **Beta 107 (2026-12-09):** las fuentes desconectadas se vuelven a probar al abrir la app (un escaneo fallido con la PC dormida las dejaba desconectadas) y el destacado de Pelis no desaparece si no hay pelis disponibles.
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

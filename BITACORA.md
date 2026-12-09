@@ -30,6 +30,8 @@ Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja don
 - **Beta 104** (b728c43): video nuevo con la caja negra **borrada cuadro a cuadro**, no cortada: se ve la animación entera. Cortado en 1,78 s, antes de que se vaya a negro, y la capa se desvanece hacia la app. Original y script en `design/intro/` del repo de FlareBelt.
 - Ber pidió que en el teléfono el video no pareciera pegado sobre un fondo oscuro. Vio la maqueta. «Hacelo».
 - **Beta 105** (43857d4): teléfono parado: fondo azul noche `#000814` que llega a negro en degradado y aparece de a poco (0,9 s), con los bordes del video fundidos (18 %). En la tele no cambia.
+- Ber vio que Pelis había perdido el banner. Con su permiso entré por adb a la tele: las fuentes de la PC estaban marcadas desconectadas desde un escaneo fallido a las 5:08 (PC dormida) y la app no las volvía a probar al abrir; el destacado de Pelis solo usa pelis disponibles, así que quedaba vacío. Al escanear a mano se conectó. «Hacelo».
+- **Beta 107** (bd7ad80): al abrir la app se prueban las fuentes desconectadas (sin escanear) y se marcan conectadas si responden; si no hay ninguna peli disponible, el destacado de Pelis usa igual las que tienen fondo.
 
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».

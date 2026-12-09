@@ -2,6 +2,9 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-09 · FlareBelt · Codex
+- Se abrió la [rama de prueba del rediseño de Android TV](https://github.com/bersoage/FlareBelt/tree/prueba/ui-cinematografica-tv), con Inicio y ficha de película. Queda pendiente la prueba con control remoto en TV. La rama no comparte el flujo automático de publicación de main.
+
 ## 2026-12-08 · JustAnotherPlayer · charla de JustAnotherPlayer (5)
 Ber: en red, a veces adelanta medio video y queda colgado; hay que salir y volver a entrar (pasaba también con el Just original y NOVA). "Hacelo" al salvavidas en Just; lo de FlareBelt después.
 - **Beta 20** (73f9d0b): salvavidas. Si está en «reproducir», sin pausa del sistema, y ni la posición ni lo cargado se mueven en 15 s, avisa «Se trabó: reconectando…» y rearma el reproductor en la misma posición. Máximo 3 intentos cada 2 minutos.

@@ -11,6 +11,8 @@ Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja don
 - Compila. Nada se probó en un aparato.
 - Ber probó la 100 y le gustó, pero los botones al 75 % quedaron muy chicos en el celu. La maqueta engañaba: sus px no equivalen a los dp reales. Pidió volverlos al tamaño de la primera maqueta. **Ojo con las maquetas:** medir tamaños contra una captura real antes de achicar.
 - **Me mandé sin su «hacelo»:** subí el cambio a main (4e42cc1, letra 12,5 sp) y Ber me frenó. **Cancelé el CI, así que la beta 101 NO se publicó**; la última sigue siendo la 100. El cambio quedó en main sin publicar: sale con el próximo push, o se revierte si Ber lo pide.
+- Ber pasó una imagen del banner (diafragma + FLAREBELT + «MOVIES · SERIES · EPISODES») para el encabezado del teléfono. Vio la maqueta, dijo «sip» (le pregunté si era «hacelo») y después «hacelo».
+- **Beta 101** (1f893a2): encabezado del teléfono estilo banner (diafragma con destello, FLAREBELT 22 sp y la bajada en Exo) y los botones a su tamaño original (12,5 sp).
 
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».

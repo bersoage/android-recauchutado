@@ -132,6 +132,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] FlareBelt: probar beta 101 en el celu: encabezado banner (destello entero, no tapa lo primero), logo lleva a Inicio, lupa abre Buscar, botones de tamaño normal, barra de cuatro, Atrás vuelve a Inicio, fondo más oscuro.
 - [ ] FlareBelt: probar beta 102: ícono nuevo en el celu y en la tele, banner de TV, widgets; ver si el diafragma se ve blando (la fuente es de 234 px; pedirle a Ber el original en alta).
 - [ ] FlareBelt: probar beta 103 en el celu: al bajar no se ve nada detrás del logo ni de los botones; «Actualizar» y lo primero de cada sección con aire.
+- [ ] FlareBelt: probar betas 104–105: intro nueva sin caja negra, fundido a la app, sonido; en el celu parado, que no se note la franja del video; en la tele, igual que antes.
 - [ ] FlareBelt: notas de actualización limpias (sin Co-Authored-By/Claude-Session/firma) y acumuladas desde la beta instalada. Propuesto, falta «hacelo».
 - [ ] FlareBelt: probar beta 92: Eliminar archivo muestra la fuente y la ruta entera chica; el foco arranca en Cancelar y se mueve bien entre las opciones.
 - [x] FlareBelt: fuentes «Torrents» (solo lectura) y «01 - Torrents 4K» (escritura, sirve para ver solo lo 4K) se pisan → Ber: queda así (para reproducir ve uno solo; al borrar ve las dos fuentes y está bien).

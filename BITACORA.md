@@ -2,6 +2,16 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
+Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».
+- **Beta 99** (d770b79):
+  - **Animación de inicio:** `res/raw/intro_flarebelt.mp4`, con sonido, solo al abrir la app desde cero. Usa MediaPlayer sobre TextureView para poder fundirla. Cualquier botón (`dispatchKeyEvent`) o toque la saltea, y en Ajustes se apaga o se silencia. El video original tenía una caja negra detrás de FLAREBELT desde 1,3 s, así que lo corté en 1,28 s.
+  - **Fondo:** la nebulosa de Ber (`fondo_nebulosa.webp`) en lugar de las estrellas dibujadas.
+  - **Menú:** vuelve la línea curva de la beta 74, más sutil (degradé que se apaga en las puntas y brillo tenue). Se desliza con el menú, que ahora mide 84 dp cerrado y 240 abierto.
+  - **Ícono y Acerca de:** solo el diafragma con el destello entero.
+- Compila y el CI salió bien. Nada se probó en un aparato.
+- Ber también mostró que el cartel de actualización muestra el commit entero (Co-Authored-By, Claude-Session, firma) y solo la última beta. Propuse notas limpias y acumuladas; falta su «hacelo». Lo de «Unable to resolve host github.com» era de su conexión.
+
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 2)
 Ber pidió el modo TV acostado, fondos más grandes y un menú de solo íconos. Vio maquetas y eligió el estilo A (menú sin borde que se funde) y las insignias de la maqueta (estilo y contenido). Pasó su guía de marca (logo, Montserrat/Exo en cursiva, #00B3FF, ícono) y pidió que el destello no se corte en el círculo. «Hacelo».
 - **Beta 95** (490360b): con Modo de pantalla › TV en un celu, la app queda siempre acostada (`SENSOR_LANDSCAPE`). Automático y Teléfono quedan libres. Quedó por confirmar si Ber quería acostada *toda* la app.

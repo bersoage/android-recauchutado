@@ -137,6 +137,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 96 (2026-12-09):** marca de Ber: Montserrat cursiva + Exo, azul #00B3FF, diafragma con destello en el menú, ícono con texto y banner nuevos.
 - **Beta 97 (2026-12-09):** fondos a pantalla completa, renglón año · duración · ★ · géneros e insignias de borde fino (HDR10 + DV, Subs: Español).
 - **Beta 98 (2026-12-09):** menú de TV de solo íconos que se despliega con el foco, por encima del contenido, sin borde (estilo A).
+- **Beta 99 (2026-12-09):** animación de inicio (con sonido, solo al abrir desde cero), fondo de nebulosa, línea curva sutil del menú que se desliza con él, ícono y Acerca de solo con el diafragma.
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

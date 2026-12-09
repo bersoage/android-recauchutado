@@ -141,6 +141,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 100 (2026-12-09):** teléfono con el diseño C: encabezado fijo con degradado (logo = Inicio, lupa, botones Pelis/Series/Empezadas/Próximamente al 75 %), barra de abajo Inicio/Sagas/Index/Ajustes y nebulosa oscurecida al 75 %.
 - **Beta 101 (2026-12-09):** encabezado del teléfono estilo banner (diafragma + FLAREBELT + «MOVIES · SERIES · EPISODES») y botones de arriba a su tamaño original (al 75 % de la beta 100 quedaban muy chicos; un primer intento sin «hacelo» se canceló).
 - **Beta 102 (2026-12-09):** diafragma nuevo (paletas metálicas azuladas, destello largo) en ícono, menú de TV, encabezado del teléfono, Acerca de, widgets y banner de TV.
+- **Beta 103 (2026-12-09):** encabezado del teléfono opaco hasta los botones (no se empasta al bajar) y 20 dp de aire bajo los botones. Maquetas, maqueta HTML y generador del diafragma guardados en el repo.
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

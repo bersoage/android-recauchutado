@@ -9,7 +9,8 @@ Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja don
   - **Barra de abajo:** Inicio · Sagas · Index · Ajustes. Se va «Más».
   - **Fondo:** nebulosa con un velo `#020612` al 75 % (`spaceBackground(veil)`). La TV no cambia.
 - Compila. Nada se probó en un aparato.
-- **Beta 101** (4e42cc1): Ber la probó y le gustó, pero los botones al 75 % quedaron muy chicos en el celu. La maqueta engañaba: sus px no equivalen a los dp reales. Vuelven al tamaño de la primera maqueta (letra 12,5 sp). **Ojo con las maquetas:** medir tamaños contra una captura real antes de achicar.
+- Ber probó la 100 y le gustó, pero los botones al 75 % quedaron muy chicos en el celu. La maqueta engañaba: sus px no equivalen a los dp reales. Pidió volverlos al tamaño de la primera maqueta. **Ojo con las maquetas:** medir tamaños contra una captura real antes de achicar.
+- **Me mandé sin su «hacelo»:** subí el cambio a main (4e42cc1, letra 12,5 sp) y Ber me frenó. **Cancelé el CI, así que la beta 101 NO se publicó**; la última sigue siendo la 100. El cambio quedó en main sin publicar: sale con el próximo push, o se revierte si Ber lo pide.
 
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».

@@ -2,6 +2,14 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 4)
+Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja donde aparecen los nombres de las secciones. Vio maquetas y eligió la C: el logo como Inicio, botones arriba, la lupa y una barra de cuatro. Las primeras maquetas tenían cortes de caja y las rechazó porque le había prometido degradados. Después pidió los botones al 75 % y el fondo más oscuro: primero 50 %, después 25 % más. «Hacelo».
+- **Beta 100** (3e34a92), solo teléfono:
+  - **Encabezado fijo:** logo FLAREBELT (lleva a Inicio), lupa a la derecha (Buscar) y botones Pelis · Series · Empezadas · Próximamente al 75 % (letra 9,5 sp). Se funde con un degradado azul noche, sin franja.
+  - **Barra de abajo:** Inicio · Sagas · Index · Ajustes. Se va «Más».
+  - **Fondo:** nebulosa con un velo `#020612` al 75 % (`spaceBackground(veil)`). La TV no cambia.
+- Compila. Nada se probó en un aparato.
+
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».
 - **Beta 99** (d770b79):

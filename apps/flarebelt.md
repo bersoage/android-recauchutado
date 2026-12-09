@@ -139,6 +139,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 98 (2026-12-09):** menú de TV de solo íconos que se despliega con el foco, por encima del contenido, sin borde (estilo A).
 - **Beta 99 (2026-12-09):** animación de inicio (con sonido, solo al abrir desde cero), fondo de nebulosa, línea curva sutil del menú que se desliza con él, ícono y Acerca de solo con el diafragma.
 - **Beta 100 (2026-12-09):** teléfono con el diseño C: encabezado fijo con degradado (logo = Inicio, lupa, botones Pelis/Series/Empezadas/Próximamente al 75 %), barra de abajo Inicio/Sagas/Index/Ajustes y nebulosa oscurecida al 75 %.
+- **Beta 101 (2026-12-09):** los botones de arriba del teléfono vuelven a su tamaño original (al 75 % quedaban muy chicos).
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

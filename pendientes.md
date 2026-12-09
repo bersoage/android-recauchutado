@@ -133,6 +133,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] FlareBelt: probar beta 102: ícono nuevo en el celu y en la tele, banner de TV, widgets; ver si el diafragma se ve blando (la fuente es de 234 px; pedirle a Ber el original en alta).
 - [ ] FlareBelt: probar beta 103 en el celu: al bajar no se ve nada detrás del logo ni de los botones; «Actualizar» y lo primero de cada sección con aire.
 - [ ] FlareBelt: probar beta 107 en la tele: con la PC prendida, al abrir la app las fuentes figuran conectadas sin escanear a mano; Pelis tiene banner aunque la PC esté apagada (Reproducir avisa «fuente desconectada»).
+- [ ] FlareBelt: probar beta 108: Rankings personales muestra lo puntuado en Simkl que está en el disco; las estrellas se combinan; «Mis favoritos» en Pelis y Series sigue a Ajustes › Mis favoritos; el foco no se va al menú al filtrar. Pendiente si lo pide: puntuar desde FlareBelt.
 - [ ] FlareBelt: probar betas 104–105: intro nueva sin caja negra, fundido a la app, sonido; en el celu parado, que no se note la franja del video; en la tele, igual que antes.
 - [ ] FlareBelt: notas de actualización limpias (sin Co-Authored-By/Claude-Session/firma) y acumuladas desde la beta instalada. Propuesto, falta «hacelo».
 - [ ] FlareBelt: probar beta 92: Eliminar archivo muestra la fuente y la ruta entera chica; el foco arranca en Cancelar y se mueve bien entre las opciones.

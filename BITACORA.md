@@ -83,6 +83,7 @@ Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja don
 - **Beta 119** (4dd659c): en la tele, el fondo del destacado (Inicio, Pelis, Series) va entero 16:9 a todo el ancho y baja por detrás de la primera fila (que se dibuja encima, sin moverse); al pie se funde en la galaxia violeta. Antes se recortaba a 330 dp y cortaba las cabezas. Maqueta: design/mockups/fondo-hero. Teléfono sin cambios.
 - **Beta 120** (46a4b8e): Sagas, Empezadas, Próximamente y Rankings, en la tele, con fondo grande al azar de lo que hay en cada pantalla, sin datos ni botones, con el título encima; rota con fundido y no toma el foco. README: sección destacada de subtítulos traducidos y pastilla en la portada.
 - **Beta 121** (742431d): el fondo grande de las 7 pantallas se dibuja detrás de la lista (HeroBackdrop), enganchado al destacado o al título y siguiendo el scroll con las medidas de los ítems que pasaron; antes se cortaba de golpe cuando la lista descartaba ese ítem. Filas de Próximamente translúcidas con borde de vidrio.
+- **Beta 122** (c9f0476): Buscar también con fondo grande al azar (cualquier peli o serie de la biblioteca); el foco sigue entrando al cuadro de búsqueda.
 
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».

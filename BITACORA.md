@@ -6,7 +6,7 @@ Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Format
 Ber: con la 131 «más estable pero entra más lento a videos grandes». «Hacelo».
 - Causa: desde la 130 cada pedido leía 8 MB por adelantado; al abrir un MKV Just hace varios pedidos chicos y cada uno traía 8 MB de la PC.
 - **Beta 132** (14cf5a5): el adelanto empieza en 256 KB (pedazos de 64 KB) y crece con lo enviado hasta 8 MB. Test nuevo: un pedido chico cortado lee menos de 2 MB.
-- Pendiente propuesto (sin orden): cartel en Just si la carga por red pasa de unos 5 s.
+- Cartel en Just si la carga tarda: descartado (Ber: «Just lo dejamos entonces»).
 - Compila y pasan los tests JVM. No se probó en el teléfono.
 
 ## 2026-12-10 · FlareBelt · beta 131: FlareBelt despierto mientras reproduce (Claude, FlareBelt 5)

@@ -2,6 +2,15 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · JustAnotherPlayer · 13 idiomas (Claude, FlareBelt 5)
+Ber pidió que todas las apps sean multi-idioma («necesito el mejor resultado por el tema de las donaciones»). Eligió todo dentro del APK, español **neutro** y README en inglés y español. Orden: JAP, Q'App, G2B, FlareBelt.
+- **JustAnotherPlayer beta 23** (15e61ff): inglés (por defecto), español neutro, portugués de Brasil, chino simplificado, japonés, coreano, alemán, francés, italiano, ruso, turco, indonesio (`values-in`) e hindi. No falta ninguna clave en ningún idioma.
+- `values-es` pasó a neutro: «Reproduce», «mantén presionado», «tienes», «toca».
+- **Ajustes › General › Idioma**: «Igual que el sistema» o cualquiera de los 13, con nombres nativos. Al cambiarlo se reabre Ajustes (`Utils.withAppLanguage`, `attachBaseContext` en las 3 actividades). En Acerca de, «¿Error de traducción?» abre los issues de GitHub.
+- `locales_config.xml` ya existía (venía del original); se sumaron en, ko e hi, así Android 13+ también lo ofrece en la configuración del sistema.
+- Riesgo conocido: el reproductor puede mostrar el idioma viejo hasta que se reabra. Nada se probó en un aparato.
+- Segunda tanda, más adelante: vietnamita, polaco, ucraniano, chino tradicional y árabe.
+
 ## 2026-12-10 · Las 4 apps · portadas de GitHub al día (Claude, FlareBelt 5)
 Ber pidió el cartel de apoyo con logos en los 4 README, que se describan las funciones nuevas («en Just veo muchas») y capturas reales («Q'App y G2B tienen UI viejas», «G2B no tiene capturas y debería», «FlareBelt está tan lindo que es una desgracia no tener capturas reales»). Vio las vistas previas y dijo «publicalo».
 - **Las 4:** sección «Ayuda a que <App> siga creciendo» con botones SVG propios de PayPal y Cafecito con logo (`docs/apoyo/`).

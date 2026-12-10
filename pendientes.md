@@ -6,7 +6,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Implementar y verificar la [especificación integral de GestuBernS](apps/gestuberns-interfaz.md) (beta 18, 2026-12-04; capturas solo locales).
 - [ ] Probar la beta 18 en el celular: colores nuevos, barra compacta, franja de Q'app lavanda, diálogos (editor de launchpad, Áreas y bordes) que no se pudieron capturar.
 - [x] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md) (beta 17, 2026-12-04).
-- [ ] Multi-idioma: extraer textos a `strings.xml`, inglés por defecto, después ruso, alemán y chino. Elegir licencia si se traduce en comunidad.
+- [ ] Multi-idioma: los mismos 13 idiomas de JAP, inglés por defecto y español neutro (orden: JAP ✔, Q'App, G2B, FlareBelt).
 - [ ] HyperOS mató el servicio: responder las 3 preguntas del diagnóstico (log, autowhitelist con root, alarma vigía).
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).
 - [ ] ¿Ítems sueltos del launchpad y carpetas también en orden alfabético? (el usuario no respondió).
@@ -24,6 +24,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).
 
 ## JustAnotherPlayer
+- [x] 13 idiomas y selector en Ajustes (beta 23, 2026-12-10).
+- [ ] Probar la beta 23: Ajustes › Idioma, algunos idiomas, que el reproductor cambie al reabrirlo, «¿Error de traducción?».
+- [ ] Segunda tanda de idiomas: vi, pl, uk, zh-TW, ar (RTL).
 - [ ] Cuando la tele tenga Just beta 14 o más nueva: sacar del workflow la copia `JustAnotherPlayer-betaN.apk` (queda solo el nombre fijo).
 - [x] FlareBelt: botón que baje e instale Just con el link fijo (FlareBelt beta 29).
 - [x] Traducción automática de subtítulos con ML Kit, idioma destino y "mostrar original" (beta 15).

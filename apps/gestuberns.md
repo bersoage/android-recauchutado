@@ -18,7 +18,8 @@
   Sin root ni Shizuku: tiras invisibles en los bordes para gestos de 1 dedo.
 - **Backup** con íconos adentro (JSON), importación de backups de GMD, temas, Material You, actualizador propio.
 - **☕ Invitame un cafecito** en Ajustes (beta 19): botones de Cafecito y PayPal, sin avisos.
-  - **Texto nuevo de apoyo** («Ayuda a que … siga creciendo», PayPal primero, con logos): hecho en la app (GestuBernS beta 20, 2026-12-10). Falta el README.
+  - **Texto nuevo de apoyo** («Ayuda a que … siga creciendo», PayPal primero, con logos): hecho en la app (GestuBernS beta 20, 2026-12-10) y en el README.
+- **🌍 13 idiomas** (beta 21): inglés por defecto, español neutro, pt-BR, zh-CN, ja, ko, de, fr, it, ru, tr, id e hi. Ajustes › Idioma con ícono 文/A; `Lang.kt` + `t()`/`tp()`; enums con `@StringRes`. «¿Error de traducción?» abre los issues.
 
 ## Arquitectura (resumen)
 - `engine/`: Kotlin puro y con tests (`app/src/test`): lectura de `input_event`, protocolo multitáctil A/B y reconocedor.

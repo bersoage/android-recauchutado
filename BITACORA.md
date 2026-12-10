@@ -2,6 +2,16 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · GestuBernS · 13 idiomas e ícono de idioma (Claude, FlareBelt 5)
+Sigue el pedido de Ber de que todas las apps sean multi-idioma, con el ícono universal de idioma.
+- **GestuBernS beta 21** (6645b1e): todos los textos a `strings.xml` (484 frases + 8 plurales) en los mismos 13 idiomas; inglés por defecto, español neutro (el original era rioplatense: «tienes», «activar», «teléfono»). No falta ninguna clave en ningún idioma.
+- Acciones, movimientos, áreas, lugares, posiciones del launchpad, fondos y modo del motor son enums con `@StringRes`: se traducen al mostrarse, y la configuración guardada no cambia.
+- Quedan como dato, sin traducir: el nombre por defecto «Launchpad 1» y «Carpeta» de las carpetas ya creadas, y los comandos shell.
+- **Ajustes › Idioma** arriba de todo, con el ícono 文/A en el renglón y en el diálogo. Usa el mismo `Lang.kt` que Q'App: idioma por app en Android 13+ y, en los anteriores, guarda la elección y reabre la pantalla. «¿Error de traducción?» en Acerca de abre los issues.
+- README y README.es.md: sección «🌍 13 idiomas» y hoja de ruta al día. Se borró el aviso «por ahora en español».
+- **FlareBelt:** Ber: «123 ocupada usa la 124». Lo mío va **desde la beta 124**.
+- Compiló; nada se probó en un aparato.
+
 ## 2026-12-10 · Q'App · 13 idiomas e ícono universal de idioma (Claude, FlareBelt 5)
 Ber: «al idioma de todas las app pongámosle un ícono universal por si alguien se equivoca de idioma pueda saber que ahí se cambia» (mandó una imagen: globo gris con 文 y globo azul con A, con flechas). Después: «lo del ícono podés hacerlo ya directamente en las que aún no empezaste».
 - **Q'App beta 29** (84fd6cb): todos los textos a `strings.xml` (554 frases + 10 plurales) en los mismos 13 idiomas de JAP; inglés por defecto, español neutro. Widgets, notificaciones, accesos directos, mosaicos y nombres de íconos de grupo también.

@@ -6,7 +6,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Implementar y verificar la [especificación integral de GestuBernS](apps/gestuberns-interfaz.md) (beta 18, 2026-12-04; capturas solo locales).
 - [ ] Probar la beta 18 en el celular: colores nuevos, barra compacta, franja de Q'app lavanda, diálogos (editor de launchpad, Áreas y bordes) que no se pudieron capturar.
 - [x] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md) (beta 17, 2026-12-04).
-- [ ] Multi-idioma: los mismos 13 idiomas de JAP, inglés por defecto y español neutro (orden: JAP ✔, Q'App ✔ beta 29, G2B, FlareBelt). Con el ícono universal de idioma (globos 文/A) al lado de «Idioma» en las 4.
+- [x] Multi-idioma: los mismos 13 idiomas, ícono de idioma en Ajustes y README (beta 21, 2026-12-10). Orden general: JAP ✔, Q'App ✔, G2B ✔, FlareBelt.
+- [ ] Probar la beta 21: Ajustes › Idioma (ícono), algunos idiomas, acciones/gestos/launchpad en el idioma nuevo, «¿Error de traducción?».
 - [ ] HyperOS mató el servicio: responder las 3 preguntas del diagnóstico (log, autowhitelist con root, alarma vigía).
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).
 - [ ] ¿Ítems sueltos del launchpad y carpetas también en orden alfabético? (el usuario no respondió).
@@ -52,7 +53,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] La charla de JustAnotherPlayer tiene que completar su ficha y sus pendientes.
 
 ## FlareBelt
-- [ ] Las betas 119 a 122 son del otro chat: portada en inglés + README.es.md, e idiomas con el ícono de idioma **desde la beta 123**. Términos profesionales («Movies», no «Pelis»).
+- [ ] Las betas 119 a 123 son del otro chat: portada en inglés + README.es.md, e idiomas con el ícono de idioma **desde la beta 124** (Ber: «123 ocupada usa la 124»). Términos profesionales («Movies», no «Pelis»).
 - [x] Definir qué hace: biblioteca para Android TV, reproduce con JustAnotherPlayer (2026-12-04).
 - [x] Secretos de firma cargados y beta 1 publicada (2026-12-04).
 - [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.

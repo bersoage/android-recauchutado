@@ -2,6 +2,11 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · JustAnotherPlayer · README sin contradicción en la traducción (Claude, FlareBelt)
+Ber notó que la portada de Just no tiene capturas reales (son 4 dibujos marcados «illustration») y pidió: «arreglá ambos idiomas antes de las capturas».
+- **README.md y README.es.md** (3022431): arriba decía que traduce los subtítulos «sin descargar nada», y la sección de subtítulos dice que baja el idioma. Ahora: se traduce en el aparato, la primera vez baja ese idioma y después anda sin conexión. El CI ignora los `.md`: no salió beta.
+- Sigue: reemplazar los dibujos por capturas reales (hay 2 en `FlareBelt/design/capturas`; las demás hay que sacarlas de la tele con permiso de Ber o que las saque él).
+
 ## 2026-12-10 · GestuBernS · 13 idiomas e ícono de idioma (Claude, FlareBelt 5)
 Sigue el pedido de Ber de que todas las apps sean multi-idioma, con el ícono universal de idioma.
 - **GestuBernS beta 21** (6645b1e): todos los textos a `strings.xml` (484 frases + 8 plurales) en los mismos 13 idiomas; inglés por defecto, español neutro (el original era rioplatense: «tienes», «activar», «teléfono»). No falta ninguna clave en ningún idioma.

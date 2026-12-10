@@ -16,7 +16,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## Q'App
 - [x] 13 idiomas, selector en Ajustes con ícono de idioma y README (beta 29, 2026-12-10).
-- [ ] Probar la beta 29: Ajustes › Idioma (ícono), algunos idiomas, widgets y notificación en el idioma nuevo, «¿Error de traducción?».
+- [x] Probar la beta 29: Ajustes › Idioma (ícono), algunos idiomas, widgets y notificación en el idioma nuevo, «¿Error de traducción?» (Ber 2026-12-10: «de 10»).
 - [x] Aplicar la [especificación pastel vigente](apps/qarentenapp-interfaz.md) a toda la interfaz y adjuntar las capturas de verificación (beta 25, 2026-12-04).
 - [ ] Probar la beta 26 en el celular: temas claro/oscuro, secciones en fila, panel flotante, widgets y accesos directos.
 - [x] Encabezado **QuarentenApp** entero y secciones en fila en vez del menú ⋮ (beta 26, 2026-12-04).
@@ -29,7 +29,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] (Ber, «para el final») Ajustes disponible siempre, no solo mientras se reproduce un video; y el ícono universal de idioma en Ajustes › Idioma.
 - [x] README en inglés + README.es.md (2026-12-10).
 - [x] 13 idiomas y selector en Ajustes (beta 23, 2026-12-10).
-- [ ] Probar la beta 23: Ajustes › Idioma, algunos idiomas, que el reproductor cambie al reabrirlo, «¿Error de traducción?».
+- [x] Probar la beta 23: Ajustes › Idioma, algunos idiomas, que el reproductor cambie al reabrirlo, «¿Error de traducción?» (Ber 2026-12-10: «de 10»).
 - [ ] Segunda tanda de idiomas: vi, pl, uk, zh-TW, ar (RTL).
 - [ ] Cuando la tele tenga Just beta 14 o más nueva: sacar del workflow la copia `JustAnotherPlayer-betaN.apk` (queda solo el nombre fijo).
 - [x] FlareBelt: botón que baje e instale Just con el link fijo (FlareBelt beta 29).

@@ -43,6 +43,7 @@ Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja don
 - **Beta 115** (f5e6c4c): «Tu puntaje» con 10 estrellas en la ficha de pelis y series; se guarda primero en el aparato y sube a Simkl (POST /sync/ratings y /sync/ratings/remove, verificado en api.simkl.org), con cola sin conexión. Rankings personales con fila de géneros que filtra. Test JVM RatingBodiesTest.
 - **Beta 116** (82dfda4): el chip «Mis favoritos» de los filtros cicla: favoritos, sin puntaje, todo.
 - **Beta 117** (564887d): tarjeta de apoyo «Ayuda a que FlareBelt siga creciendo» con texto de Ber en español neutro, PayPal primero y logos de PayPal y Cafecito; Simkl dice «Desde un navegador, entrá a simkl.com/pin». Ber pidió registrar el mismo texto para las 4 apps y sus GitHub (en pendientes.md).
+- **Beta 118** (4e66429): indexar la raíz del teléfono o de un USB («· todo») fallaba entero al chocar con Android/data (ilegible desde Android 11) y la fuente quedaba «Desconectada · 0 videos». Ahora se saltean Android/data y Android/obb al recorrer y en el explorador; Android/media se lee. La raíz ilegible sigue contando como «no responde».
 
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».

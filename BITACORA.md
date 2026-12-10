@@ -2,6 +2,14 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · GestuBernS, Q'App y JAP · cartel de apoyo nuevo (Claude, FlareBelt 5)
+Ber pidió el mismo cartel de colaboración de FlareBelt beta 117 en las otras 3 apps. Le mostré el texto y dijo «hacelo para los 3». Solo las apps: los README quedan pendientes.
+- **Texto:** «Ayuda a que <App> siga creciendo» y «<App> es gratuito y libre de publicidad. Tu apoyo nos ayuda a mantener el proyecto, incorporar mejoras y desarrollar nuevas funcionalidades.» Botones **PayPal primero** y Cafecito, con los logos dibujados de FlareBelt, y abajo «PayPal: desde cualquier país, con tarjeta o cuenta PayPal · Cafecito: desde Argentina, con Mercado Pago».
+- **GestuBernS beta 20** (5801f44) y **Q'App beta 28** (1c89bd8): pieza común `ui/Apoyo.kt` (`Apoyo.title/text/where`, `ApoyoButtons`, `ApoyoLogo`), la misma en las dos.
+- **JustAnotherPlayer beta 22** (209914e): textos nuevos en español e inglés, logos como vectores (`logo_paypal.xml`, `logo_cafecito.xml`) en las preferencias y junto al nombre debajo de cada QR, con PayPal primero también en los QR y «O escanea con el celular:».
+- Q'App no compilaba por una caché vieja de Kotlin (`app/build/kotlin`). La borré y compiló.
+- Las tres compilan. Nada se probó en un aparato.
+
 ## 2026-12-09 · Las 4 apps · ☕ Invitame un cafecito (Claude, FlareBelt 5)
 Ber dio la tarea entera con «hacelo»: tarjeta en Ajustes, abajo de Acerca de, con «<App> es gratis y sin publicidad. Si te sirve, podés invitarme un café.» y dos opciones: **Cafecito** (https://cafecito.app/bersoage, Argentina, con Mercado Pago) y **PayPal** (https://paypal.me/bersoage, resto del mundo, con tarjeta). Sin recordatorios ni avisos (REGLAS, regla 6), sin Belo ni cripto.
 - **QR propio, sin bibliotecas:** modo byte, corrección M, versiones 1 a 10. En FlareBelt `util/Qr.kt`, con 4 tests JVM en `tools/jvmtest` que lo leen con zxing (pasan). En JAP lo porté a Java (`Qr.java`). También verifiqué los QR dibujados con zxing-cpp.

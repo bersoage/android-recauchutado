@@ -185,9 +185,13 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
   - Abajo: «PayPal: desde cualquier país, con tarjeta o cuenta PayPal · Cafecito: desde Argentina, con Mercado Pago». En la tele, QR con el logo y el nombre debajo; «O escanea con el celular:».
   - [x] FlareBelt (app, beta 117)
   - [ ] FlareBelt (README de GitHub: sección con el mismo texto y los links paypal.me/bersoage y cafecito.app/bersoage)
-  - [ ] GestuBernS (app y README)
-  - [ ] Q'App (app y README)
-  - [ ] JustAnotherPlayer (app y README)
+  - [x] GestuBernS (app, beta 20, 2026-12-10)
+  - [ ] GestuBernS (README)
+  - [x] Q'App (app, beta 28, 2026-12-10)
+  - [ ] Q'App (README)
+  - [x] JustAnotherPlayer (app, beta 22, 2026-12-10)
+  - [ ] JustAnotherPlayer (README)
+  - [ ] Probar el cartel nuevo en G2B 20, Q'App 28 y JAP 22 (en la tele, los QR de JAP con PayPal primero y logos).
 
 ## Herramientas
 - [ ] graphify en el script de arranque del entorno "Android recauchutado" (Ber aprueba el cartel). Ver [herramientas/graphify.md](herramientas/graphify.md).

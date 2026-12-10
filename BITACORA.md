@@ -2,6 +2,14 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt · beta 128: traducción completa a 13 idiomas (Claude, FlareBelt 5)
+Ber: «Ya te dije que arranques» (el «Dale» incluía la 128; lo había tomado solo para la 127).
+- **Beta 128** (e795115): 874 textos + 22 plurales traducidos a pt-BR, zh-CN, ja, ko, de, fr, it, ru, tr, id e hi (un subagente por idioma). Cada uno con su `ui_lang`, así TMDb trae la info en ese idioma.
+- Widgets traducidos a los 13 (`widgets.xml` estaba solo en rioplatense; ahora la base es inglés).
+- Español: 25 textos habían perdido el espacio del borde («Versiónbeta 127», «agregado10/12»); arreglado. El «y» fijo en 4 lugares sale de `and_join`.
+- `FlareBelt/tools/i18n_check.py`: valida nombres, placeholders, espacios, apóstrofos y cantidades de plurales contra `values/`.
+- Compila, lint sin errores, pasan los tests JVM. No se vio en un aparato.
+
 ## 2026-12-10 · FlareBelt · beta 127: versiones como tarjetas (Claude, FlareBelt 5)
 Ber: «Me gusta tu maqueta» y «Dale».
 - **Beta 127** (3dc3d02): las versiones de la ficha son tarjetas (no píldoras) con ícono de película y etiqueta MKV/MP4, calidad grande y tamaño abajo; la elegida con borde de luz y tilde, las desconectadas atenuadas con enchufe tachado. Título «Versiones». Maqueta en `FlareBelt/design/mockups/versiones/`.

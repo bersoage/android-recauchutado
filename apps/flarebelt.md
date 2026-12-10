@@ -151,6 +151,10 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 110 (2026-12-09):** títulos latinos de TMDb al identificar; corregir un capítulo arregla todos los de esa serie.
 - **Beta 111 (2026-12-09):** bienvenida en Inicio con 3 pasos y aviso al enchufar un USB, disco o SD nuevo.
 - **Beta 112 (2026-12-09):** la bienvenida y el aviso de USB con íconos, borde en degradado y brillo, como la maqueta.
+- **Beta 113 (2026-12-09):** textos de la bienvenida y código de Simkl visibles en el teléfono.
+- **Beta 114 (2026-12-09):** «¿De dónde?» con íconos, tamaño y espacio libre; botones de «Quitar o borrar» acomodados.
+- **Beta 115 (2026-12-09):** puntuar con estrellas desde la ficha (sube a Simkl) y fila de géneros en Rankings.
+- **Beta 116 (2026-12-09):** filtro «Mis favoritos» con segundo click «Sin puntaje».
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

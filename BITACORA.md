@@ -2,6 +2,11 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt · beta 129: el póster sigue el idioma (Claude, FlareBelt 5)
+Ber: «Hacelo».
+- **Beta 129** (72758a4): al cambiar de idioma, `Library.relang()` también actualiza el póster de cada título con el de TMDb en el idioma nuevo. Los elegidos a mano no se tocan (ArtRepo manda encima). El fondo queda igual.
+- Compila y pasan los tests JVM. No se vio en un aparato.
+
 ## 2026-12-10 · FlareBelt · beta 128: traducción completa a 13 idiomas (Claude, FlareBelt 5)
 Ber: «Ya te dije que arranques» (el «Dale» incluía la 128; lo había tomado solo para la 127).
 - **Beta 128** (e795115): 874 textos + 22 plurales traducidos a pt-BR, zh-CN, ja, ko, de, fr, it, ru, tr, id e hi (un subagente por idioma). Cada uno con su `ui_lang`, así TMDb trae la info en ese idioma.

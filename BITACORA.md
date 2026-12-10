@@ -2,6 +2,13 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt · beta 132: abrir videos grandes por red vuelve a ser rápido (Claude, FlareBelt 5)
+Ber: con la 131 «más estable pero entra más lento a videos grandes». «Hacelo».
+- Causa: desde la 130 cada pedido leía 8 MB por adelantado; al abrir un MKV Just hace varios pedidos chicos y cada uno traía 8 MB de la PC.
+- **Beta 132** (14cf5a5): el adelanto empieza en 256 KB (pedazos de 64 KB) y crece con lo enviado hasta 8 MB. Test nuevo: un pedido chico cortado lee menos de 2 MB.
+- Pendiente propuesto (sin orden): cartel en Just si la carga por red pasa de unos 5 s.
+- Compila y pasan los tests JVM. No se probó en el teléfono.
+
 ## 2026-12-10 · FlareBelt · beta 131: FlareBelt despierto mientras reproduce (Claude, FlareBelt 5)
 Ber: con la 130 «anda mucho mejor pero no siempre»; «en la tele no pasa». «Hacelo».
 - Causa: en el teléfono, con Just adelante, Android congela a FlareBelt (que le pasa el video por 127.0.0.1); al adelantar nadie contesta. La tele no congela apps así.

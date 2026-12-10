@@ -176,6 +176,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Opcional: depuración por red en la tele para instalar y leer logs con `adb connect <ip-de-la-tele>`. (Ber 2026-12-07: anda)
 
 ## General
+- [ ] FlareBelt: capturas reales de la tele (Inicio, Pelis, ficha de peli, serie con capítulos, Rankings) y del celu (Inicio, ficha) para reemplazar las maquetas del README. Las saca Ber con `adb exec-out screencap -p > nombre.png`.
+- [ ] Borrar desde GitHub la rama `claude/portadas` de los 4 repos (el proxy de la sesión no deja).
 - [x] ~~Botón de donación opcional ("☕ Invitame un cafecito")~~: Cafecito y PayPal en las 4 apps (FlareBelt beta 106, G2B 19, Q'App 27, JAP 21; 2026-12-09).
 - [ ] Probar el cafecito en las 4: los botones abren el link; en la tele (FlareBelt y JAP) se ven los QR y se leen con el celu.
 - [ ] **Tarjeta de apoyo con el texto nuevo, en las 4 apps y en los 4 GitHub** (Ber, 2026-12-09). Ya está en FlareBelt beta 117; maqueta en `FlareBelt/design/mockups/apoyo`. Textual, en español neutro, sin hablar de café:
@@ -184,13 +186,13 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
   - Botones: **PayPal primero**, después Cafecito, cada uno con su logo.
   - Abajo: «PayPal: desde cualquier país, con tarjeta o cuenta PayPal · Cafecito: desde Argentina, con Mercado Pago». En la tele, QR con el logo y el nombre debajo; «O escanea con el celular:».
   - [x] FlareBelt (app, beta 117)
-  - [ ] FlareBelt (README de GitHub: sección con el mismo texto y los links paypal.me/bersoage y cafecito.app/bersoage)
+  - [x] FlareBelt (README, 2026-12-10)
   - [x] GestuBernS (app, beta 20, 2026-12-10)
-  - [ ] GestuBernS (README)
+  - [x] GestuBernS (README, 2026-12-10)
   - [x] Q'App (app, beta 28, 2026-12-10)
-  - [ ] Q'App (README)
+  - [x] Q'App (README, 2026-12-10)
   - [x] JustAnotherPlayer (app, beta 22, 2026-12-10)
-  - [ ] JustAnotherPlayer (README)
+  - [x] JustAnotherPlayer (README, 2026-12-10)
   - [ ] Probar el cartel nuevo en G2B 20, Q'App 28 y JAP 22 (en la tele, los QR de JAP con PayPal primero y logos).
 
 ## Herramientas

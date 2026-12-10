@@ -2,6 +2,16 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · Las 4 apps · portadas de GitHub al día (Claude, FlareBelt 5)
+Ber pidió el cartel de apoyo con logos en los 4 README, que se describan las funciones nuevas («en Just veo muchas») y capturas reales («Q'App y G2B tienen UI viejas», «G2B no tiene capturas y debería», «FlareBelt está tan lindo que es una desgracia no tener capturas reales»). Vio las vistas previas y dijo «publicalo».
+- **Las 4:** sección «Ayuda a que <App> siga creciendo» con botones SVG propios de PayPal y Cafecito con logo (`docs/apoyo/`).
+- **GestuBernS:** «📸 Así se ve» con 5 capturas (`docs/capturas/`: gestos, editor, launchpad con la franja de Q'app, estado, ajustes). En el texto, vidrio ahumado y pantalla dividida.
+- **Q'App:** capturas nuevas del pastel claro y oscuro (grupos, ventana flotante, filtros y búsqueda, candado), tira de íconos con copito (`docs/iconos.png`) y marca actual (`docs/marca.png`). Se borraron las imágenes viejas de widgets y los logos celestes. En el texto, las secciones en fila y el actualizador.
+- **JustAnotherPlayer**, solo texto: idioma detectado, altura y tamaño de subtítulos, barra para el control, ⋮ en vertical, Salvavidas, eco con tiempo y rebote, y en Instalación el link fijo.
+- **FlareBelt:** portada nueva con todo lo que hace. Por ahora usa las maquetas; **faltan capturas reales de la tele y el celu, que las saca Ber** (adb screencap).
+- Las capturas de G2B y Q'App salieron del arnés de Robolectric con datos de mentira (solo local; el `build.gradle.kts` quedó como estaba). El CI ignora los README, así que no salió ninguna beta.
+- Quedó una rama `claude/portadas` en cada repo: el proxy no deja borrar ramas. Se puede borrar desde GitHub.
+
 ## 2026-12-10 · GestuBernS, Q'App y JAP · cartel de apoyo nuevo (Claude, FlareBelt 5)
 Ber pidió el mismo cartel de colaboración de FlareBelt beta 117 en las otras 3 apps. Le mostré el texto y dijo «hacelo para los 3». Solo las apps: los README quedan pendientes.
 - **Texto:** «Ayuda a que <App> siga creciendo» y «<App> es gratuito y libre de publicidad. Tu apoyo nos ayuda a mantener el proyecto, incorporar mejoras y desarrollar nuevas funcionalidades.» Botones **PayPal primero** y Cafecito, con los logos dibujados de FlareBelt, y abajo «PayPal: desde cualquier país, con tarjeta o cuenta PayPal · Cafecito: desde Argentina, con Mercado Pago».

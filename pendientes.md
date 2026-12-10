@@ -24,6 +24,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).
 
 ## JustAnotherPlayer
+- [x] README en inglés + README.es.md (2026-12-10).
 - [x] 13 idiomas y selector en Ajustes (beta 23, 2026-12-10).
 - [ ] Probar la beta 23: Ajustes › Idioma, algunos idiomas, que el reproductor cambie al reabrirlo, «¿Error de traducción?».
 - [ ] Segunda tanda de idiomas: vi, pl, uk, zh-TW, ar (RTL).
@@ -48,6 +49,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] La charla de JustAnotherPlayer tiene que completar su ficha y sus pendientes.
 
 ## FlareBelt
+- [ ] Después de la beta 120 (otro chat): portada en inglés + README.es.md, e idiomas desde la beta 121. Términos profesionales («Movies», no «Pelis»).
 - [x] Definir qué hace: biblioteca para Android TV, reproduce con JustAnotherPlayer (2026-12-04).
 - [x] Secretos de firma cargados y beta 1 publicada (2026-12-04).
 - [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.

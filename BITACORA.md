@@ -2,6 +2,14 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · JAP, G2B y Q'App · portadas en inglés (Claude, FlareBelt 5)
+Ber: «si necesitas tiempo enfocate en las portadas». Y sobre FlareBelt: «mandé a hacer la beta 119 y 120, fijate hacer tu cambio recién en la 121 cuando esté lista».
+- **README.md en inglés** (la portada que ve todo el mundo) y **README.es.md** en español neutro, con un enlace arriba para cambiar de idioma. Commits: JAP 143d2a8, G2B 7068685, Q'App c6fd408 + 5b241ad.
+- JAP: sección «🌍 En 13 idiomas» con cómo avisar errores de traducción. G2B y Q'App avisan que la app por ahora está en español y que los otros idiomas vienen.
+- JAP: el CI ahora ignora cualquier `.md` (antes solo `README.md`); se subió con `[skip ci]`, así que no salió ninguna beta.
+- **FlareBelt** queda para después de la beta 120 del otro chat: la portada y los idiomas van recién en la 121.
+- Q'App en idiomas: empezado en local, sin subir (`Lang.kt`, `t()`/`tp()` y la tabla de unas 400 frases en inglés y español neutro).
+
 ## 2026-12-10 · JustAnotherPlayer · 13 idiomas (Claude, FlareBelt 5)
 Ber pidió que todas las apps sean multi-idioma («necesito el mejor resultado por el tema de las donaciones»). Eligió todo dentro del APK, español **neutro** y README en inglés y español. Orden: JAP, Q'App, G2B, FlareBelt.
 - **JustAnotherPlayer beta 23** (15e61ff): inglés (por defecto), español neutro, portugués de Brasil, chino simplificado, japonés, coreano, alemán, francés, italiano, ruso, turco, indonesio (`values-in`) e hindi. No falta ninguna clave en ningún idioma.

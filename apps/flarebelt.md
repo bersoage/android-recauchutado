@@ -165,6 +165,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 124 (2026-12-10):** multi-idioma, 1ª parte: `Lang.kt` + `FlareApp`, Ajustes › Idioma con el ícono 文/A, textos en `strings.xml` (inglés por defecto + español neutro), README en inglés de portada y README.es.md. Faltan 11 idiomas (beta 125). TMDb sigue en `es-AR` (pregunta abierta).
 - **Beta 128 (2026-12-10):** multi-idioma, 2ª parte: los 13 idiomas completos (textos, plurales y widgets), `ui_lang` por idioma para TMDb, validador `tools/i18n_check.py`.
 - **Beta 129 (2026-12-10):** al cambiar de idioma también cambia el póster (salvo los elegidos a mano).
+- **Beta 130 (2026-12-10):** reproducir por SMB: conexión reusada por fuente, lectura adelantada y reconexión sin cortar (adelantar se colgaba en el teléfono).
 - **Beta 125 (2026-12-10):** TMDb en el idioma de la app (`TmdbLang`) y `Library.relang()` al cambiar de idioma.
 - **Beta 126 (2026-12-10):** vista y posición por carriles separados (`WatchRow.resumable`): se retoma aunque esté vista; Empezadas solo lo no visto.
 - **Beta 127 (2026-12-10):** versiones como tarjetas con ícono MKV/MP4 (maqueta `design/mockups/versiones`), botón sin formato, TMDb con el idioma que muestra la pantalla (`ui_lang`).

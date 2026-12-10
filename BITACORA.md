@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt · beta 130: adelantar por SMB ya no se cuelga (Claude, FlareBelt 5)
+Ber: en el teléfono, al adelantar una peli de la PC el buffer quedaba en cero para siempre; desde «Gestor de archivos +» anda joya. «Hacelo ya ya ya».
+- Causa (leyendo el código): cada salto abría una conexión SMB nueva con login, sin reintento; si fallaba, el pedido moría.
+- **Beta 130** (4bacee4): `StreamServer` reusa una conexión por fuente, lee 8 MB por adelantado en otro hilo y, si la red se corta, reconecta y sigue desde el mismo byte (6 intentos). La conexión para reproducir espera 6 s (antes 20) antes de darla por caída.
+- Tests JVM nuevos con cortes simulados y saltos; pasan. No se probó con la PC real ni en el teléfono.
+
 ## 2026-12-10 · FlareBelt · beta 129: el póster sigue el idioma (Claude, FlareBelt 5)
 Ber: «Hacelo».
 - **Beta 129** (72758a4): al cambiar de idioma, `Library.relang()` también actualiza el póster de cada título con el de TMDb en el idioma nuevo. Los elegidos a mano no se tocan (ArtRepo manda encima). El fondo queda igual.

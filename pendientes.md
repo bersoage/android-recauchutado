@@ -55,7 +55,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## FlareBelt
 - [x] Portada en inglés + README.es.md, `Lang`, Ajustes › Idioma con ícono, textos en inglés y español neutro (beta 124, 2026-12-10).
-- [ ] Multi-idioma, 2ª parte: los otros 11 idiomas (la próxima beta libre: la 125 y la 126 ya se usaron).
+- [ ] Multi-idioma, 2ª parte: los otros 11 idiomas en la beta 128 (Ber, 2026-12-10: hoy están «de adorno»; desde la 127 tampoco cambian TMDb).
 - [ ] Probar la beta 124: Ajustes › Idioma (cambiar a English y volver), textos, foco con el control, géneros, cuenta regresiva de Próximamente, filtros y widgets.
 - [x] TMDb sigue el idioma de la app (beta 125, Ber: «Hacelo»).
 - [ ] Ber decide: ¿el filtro «Audio en español» y la insignia «Subs: Español» pasan a «tu idioma»?

@@ -2,6 +2,15 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt · beta 127: versiones como tarjetas (Claude, FlareBelt 5)
+Ber: «Me gusta tu maqueta» y «Dale».
+- **Beta 127** (3dc3d02): las versiones de la ficha son tarjetas (no píldoras) con ícono de película y etiqueta MKV/MP4, calidad grande y tamaño abajo; la elegida con borde de luz y tilde, las desconectadas atenuadas con enchufe tachado. Título «Versiones». Maqueta en `FlareBelt/design/mockups/versiones/`.
+- «Reproducir» / «Reanudar desde…» sin el formato (también el botón de la serie).
+- TMDb pide el idioma que muestra la pantalla (`ui_lang` en strings.xml), no el elegido: con Deutsch elegido la pantalla caía al español pero los resúmenes salían en alemán (error de la 125).
+- «desconectada» y «y» pasan a strings.xml.
+- Compila y pasan los tests JVM. No se vio en un aparato.
+- **Próxima, beta 128:** los otros 11 idiomas de FlareBelt (hoy solo hay inglés y español).
+
 ## 2026-12-10 · FlareBelt · TMDb en el idioma de la app y carriles separados (Claude, FlareBelt 5)
 Ber: «Hacelo» (las dos cosas).
 - **Beta 125** (fe69363): títulos, resúmenes, capítulos, temporadas, sagas, reparto y Próximamente se piden en el idioma de la app (`tmdb/TmdbLang.kt`; en español igual que antes: es-AR → es-MX → es-ES; al final inglés). Al cambiar de idioma, `Library.relang()` vuelve a pedir en segundo plano título, resumen y saga de cada peli o serie y todos los capítulos; lo visto, el progreso, las imágenes y las correcciones no se tocan. Si falla algo, se reintenta al abrir la app. La búsqueda para identificar archivos sigue en es-AR (los nombres de archivo vienen en castellano).

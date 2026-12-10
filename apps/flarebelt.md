@@ -162,6 +162,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 121 (2026-12-10):** el fondo sube con la lista sin cortarse; Próximamente translúcido.
 - **Beta 122 (2026-12-10):** Buscar con fondo grande al azar.
 - **Beta 123 (2026-12-10):** géneros con orden, filtros (compartidos con Pelis y Series) y fondo al azar.
+- **Beta 124 (2026-12-10):** multi-idioma, 1ª parte: `Lang.kt` + `FlareApp`, Ajustes › Idioma con el ícono 文/A, textos en `strings.xml` (inglés por defecto + español neutro), README en inglés de portada y README.es.md. Faltan 11 idiomas (beta 125). TMDb sigue en `es-AR` (pregunta abierta).
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

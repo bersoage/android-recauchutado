@@ -2,6 +2,15 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt + JustAnotherPlayer · idiomas (1ª parte) e ícono de idioma (Claude, FlareBelt 5)
+Ber: «arranca ambas» (lo último de JAP y FlareBelt).
+- **JustAnotherPlayer beta 24** (81522a5): el botón de Ajustes del reproductor está siempre habilitado (antes solo con video), y Ajustes › Idioma lleva el ícono 文/A en el renglón y en el diálogo.
+- **FlareBelt beta 124** (3c012c6): `Lang.kt` + `FlareApp` (idioma por app en Android 13+; abajo guarda y reabre), 871 frases + 22 plurales a `strings.xml`, inglés por defecto y **español neutro** (Movies/TV Shows/Episodes · Películas/Series/Episodios). Enums, géneros, cuenta regresiva de Próximamente, widgets y fechas siguen el idioma; las comparaciones de idioma de audio/subs usan `langKey`.
+- **Ajustes › Idioma** con el ícono 文/A, después de «Actualizar» (el foco al abrir no cambia). «¿Error de traducción?» en Acerca de, solo texto (no agrega foco).
+- README en inglés como portada y README.es.md en español neutro, con «🌍 En 13 idiomas».
+- Quedan en español a propósito: el informe de fallos, el leeme del backup, regex del analizador de nombres, y TMDb sigue pidiendo `es-AR` (pregunta abierta para Ber).
+- Compiló y pasan los 100 tests JVM; nada se probó en un aparato. **Beta 125:** los otros 11 idiomas.
+
 ## 2026-12-10 · JustAnotherPlayer · README sin contradicción en la traducción (Claude, FlareBelt)
 Ber notó que la portada de Just no tiene capturas reales (son 4 dibujos marcados «illustration») y pidió: «arreglá ambos idiomas antes de las capturas».
 - **README.md y README.es.md** (3022431): arriba decía que traduce los subtítulos «sin descargar nada», y la sección de subtítulos dice que baja el idioma. Ahora: se traduce en el aparato, la primera vez baja ese idioma y después anda sin conexión. El CI ignora los `.md`: no salió beta.

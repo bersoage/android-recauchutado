@@ -20,6 +20,7 @@
 - **☕ Invitame un cafecito** (beta 21): en Ajustes, links a Cafecito y PayPal; en TV o sin navegador, QR (`Qr.java`, `CafeQrPreference`).
   - **Texto nuevo de apoyo** («Ayuda a que … siga creciendo», PayPal primero, con logos): hecho en la app (JustAnotherPlayer beta 22, 2026-12-10). Falta el README.
 - **13 idiomas** (beta 23): en, es neutro, pt-BR, zh-CN, ja, ko, de, fr, it, ru, tr, id, hi. Selector en Ajustes › General › Idioma (`Utils.APP_LANGUAGES`, `withAppLanguage`), «¿Error de traducción?» en Acerca de.
+- **Ajustes siempre disponible e ícono de idioma** (beta 24, 2026-12-10): el botón de Ajustes del reproductor anda aunque no haya video; ícono 文/A en Ajustes › Idioma.
 - **Salvavidas** (beta 20): si queda trabado 15 s (típico en red al adelantar), avisa y rearma el reproductor en la misma posición.
   Aspecto, Sonido, PiP, Ajustes (un click).
 - Búfer de red configurable, **Dolby Vision o HDR10** a elección, diseño propio en rojo.

@@ -6,7 +6,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Implementar y verificar la [especificación integral de GestuBernS](apps/gestuberns-interfaz.md) (beta 18, 2026-12-04; capturas solo locales).
 - [ ] Probar la beta 18 en el celular: colores nuevos, barra compacta, franja de Q'app lavanda, diálogos (editor de launchpad, Áreas y bordes) que no se pudieron capturar.
 - [x] Implementar y verificar el rediseño según la [guía de interfaz de vidrio ahumado](apps/gestuberns-interfaz.md) (beta 17, 2026-12-04).
-- [x] Multi-idioma: los mismos 13 idiomas, ícono de idioma en Ajustes y README (beta 21, 2026-12-10). Orden general: JAP ✔, Q'App ✔, G2B ✔, FlareBelt.
+- [x] Multi-idioma: los mismos 13 idiomas, ícono de idioma en Ajustes y README (beta 21, 2026-12-10). Orden general: JAP ✔, Q'App ✔, G2B ✔, FlareBelt (inglés y español en la 124; faltan 11).
 - [ ] Probar la beta 21: Ajustes › Idioma (ícono), algunos idiomas, acciones/gestos/launchpad en el idioma nuevo, «¿Error de traducción?».
 - [ ] HyperOS mató el servicio: responder las 3 preguntas del diagnóstico (log, autowhitelist con root, alarma vigía).
 - [ ] Probar en el celular: lectura directa de grupos de Q'App con root (beta 15) y pantalla dividida (beta 16).
@@ -27,7 +27,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Tarjeta "Mejor con GestuBernS", línea en Acerca de y sección en el README (hecho por la charla de Q'App, 2026-12-03).
 
 ## JustAnotherPlayer
-- [ ] (Ber, «para el final») Ajustes disponible siempre, no solo mientras se reproduce un video; y el ícono universal de idioma en Ajustes › Idioma.
+- [x] (Ber, «para el final») Ajustes disponible siempre y el ícono de idioma (beta 24, 2026-12-10).
+- [ ] Probar la beta 24: el botón de Ajustes anda sin video; el ícono 文/A en Ajustes › Idioma.
 - [x] README en inglés + README.es.md (2026-12-10).
 - [x] 13 idiomas y selector en Ajustes (beta 23, 2026-12-10).
 - [x] Probar la beta 23: Ajustes › Idioma, algunos idiomas, que el reproductor cambie al reabrirlo, «¿Error de traducción?» (Ber 2026-12-10: «de 10»).
@@ -53,7 +54,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] La charla de JustAnotherPlayer tiene que completar su ficha y sus pendientes.
 
 ## FlareBelt
-- [ ] Las betas 119 a 123 son del otro chat: portada en inglés + README.es.md, e idiomas con el ícono de idioma **desde la beta 124** (Ber: «123 ocupada usa la 124»). Términos profesionales («Movies», no «Pelis»).
+- [x] Portada en inglés + README.es.md, `Lang`, Ajustes › Idioma con ícono, textos en inglés y español neutro (beta 124, 2026-12-10).
+- [ ] Multi-idioma, 2ª parte: los otros 11 idiomas (beta 125).
+- [ ] Probar la beta 124: Ajustes › Idioma (cambiar a English y volver), textos, foco con el control, géneros, cuenta regresiva de Próximamente, filtros y widgets.
+- [ ] Ber decide: ¿TMDb sigue pidiendo títulos y sinopsis en español (`es-AR`) o sigue el idioma de la app? ¿El filtro «Audio en español» y la insignia «Subs: Español» pasan a «tu idioma»?
 - [x] Definir qué hace: biblioteca para Android TV, reproduce con JustAnotherPlayer (2026-12-04).
 - [x] Secretos de firma cargados y beta 1 publicada (2026-12-04).
 - [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.

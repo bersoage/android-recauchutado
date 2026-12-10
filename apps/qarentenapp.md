@@ -14,7 +14,8 @@
 - **Protección por grupo** con huella, bloqueo del celular o contraseña propia.
 - Filtros combinables, búsqueda, notificación de apps activas, volver a congelar al reiniciar, temas y acentos.
 - **☕ Invitame un cafecito** en Ajustes (beta 27): botones de Cafecito y PayPal, sin avisos.
-  - **Texto nuevo de apoyo** («Ayuda a que … siga creciendo», PayPal primero, con logos): hecho en la app (Q'App beta 28, 2026-12-10). Falta el README.
+  - **Texto nuevo de apoyo** («Ayuda a que … siga creciendo», PayPal primero, con logos): en la app (beta 28) y en el README.
+- **🌍 13 idiomas** (beta 29): inglés por defecto, español neutro y 11 más. Ajustes › Idioma con el ícono universal de idioma (`ic_language.xml`). Textos en `res/values*/strings.xml`, generados desde tablas; en código, `t(R.string.x)` / `tp(R.plurals.x, n)` de `Lang.kt`.
 
 ## Arquitectura (resumen)
 - `data/Store.kt`: guarda la configuración en `filesDir/config.json` (formato `qarentenapp-backup`).

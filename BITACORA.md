@@ -2,6 +2,17 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · Q'App · 13 idiomas e ícono universal de idioma (Claude, FlareBelt 5)
+Ber: «al idioma de todas las app pongámosle un ícono universal por si alguien se equivoca de idioma pueda saber que ahí se cambia» (mandó una imagen: globo gris con 文 y globo azul con A, con flechas). Después: «lo del ícono podés hacerlo ya directamente en las que aún no empezaste».
+- **Q'App beta 29** (84fd6cb): todos los textos a `strings.xml` (554 frases + 10 plurales) en los mismos 13 idiomas de JAP; inglés por defecto, español neutro. Widgets, notificaciones, accesos directos, mosaicos y nombres de íconos de grupo también.
+- `Lang.kt`: en Android 13+ usa el idioma por app del sistema (`locales_config.xml`); en los anteriores guarda la elección y reabre la pantalla. `t()`/`tp()` para textos y plurales.
+- **Ajustes › Idioma** arriba de todo, con el **ícono de idioma** (`res/drawable/ic_language.xml`, vector propio dibujado igual a la imagen de Ber) en el renglón y en el diálogo. «¿Error de traducción?» abre los issues de GitHub.
+- El canal de notificación sigue con id `activas` (no se traduce el id, solo el nombre).
+- README y README.es.md con la sección «🌍 13 idiomas» (146441b).
+- El ícono va también en JAP (al final, junto con lo de Ajustes), G2B y FlareBelt desde que se empiecen.
+- **FlareBelt:** Ber avisó que las betas 121 y 122 también están ocupadas por el otro chat: lo mío va **desde la 123**.
+- Compiló; nada se probó en un aparato.
+
 ## 2026-12-10 · JAP, G2B y Q'App · portadas en inglés (Claude, FlareBelt 5)
 Ber: «si necesitas tiempo enfocate en las portadas». Y sobre FlareBelt: «mandé a hacer la beta 119 y 120, fijate hacer tu cambio recién en la 121 cuando esté lista».
 - **README.md en inglés** (la portada que ve todo el mundo) y **README.es.md** en español neutro, con un enlace arriba para cambiar de idioma. Commits: JAP 143d2a8, G2B 7068685, Q'App c6fd408 + 5b241ad.

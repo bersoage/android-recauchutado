@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · JustAnotherPlayer · capturas reales en la portada (Claude, FlareBelt 5)
+Ber: «Sí, subilas» (sus capturas del teléfono con Just beta 23).
+- README y README.es.md (62cdaf0, sin beta): los 4 dibujos se reemplazan por capturas reales en `docs/capturas/`, en inglés para README y en español para README.es: panel de sonido, efectos, sincronía flotante, subtítulos en inglés traducidos al español (nueva, en ambos) y barra (ahora en su sección).
+- Barra de estado y nombre del archivo borroneados. «Efectos» en español es la captura de la tele (no había del teléfono).
+- Se borra la línea «las imágenes son ilustraciones». Se borraron los 4 dibujos.
+
 ## 2026-12-10 · FlareBelt + JustAnotherPlayer · idiomas (1ª parte) e ícono de idioma (Claude, FlareBelt 5)
 Ber: «arranca ambas» (lo último de JAP y FlareBelt).
 - **JustAnotherPlayer beta 24** (81522a5): el botón de Ajustes del reproductor está siempre habilitado (antes solo con video), y Ajustes › Idioma lleva el ícono 文/A en el renglón y en el diálogo.

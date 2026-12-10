@@ -2,6 +2,13 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt · TMDb en el idioma de la app y carriles separados (Claude, FlareBelt 5)
+Ber: «Hacelo» (las dos cosas).
+- **Beta 125** (fe69363): títulos, resúmenes, capítulos, temporadas, sagas, reparto y Próximamente se piden en el idioma de la app (`tmdb/TmdbLang.kt`; en español igual que antes: es-AR → es-MX → es-ES; al final inglés). Al cambiar de idioma, `Library.relang()` vuelve a pedir en segundo plano título, resumen y saga de cada peli o serie y todos los capítulos; lo visto, el progreso, las imágenes y las correcciones no se tocan. Si falla algo, se reintenta al abrir la app. La búsqueda para identificar archivos sigue en es-AR (los nombres de archivo vienen en castellano).
+- **Beta 126** (abebc2d): vista y posición por carriles separados. Se retoma desde la posición aunque esté vista (un recap a medias), con «Retomar desde» y «Desde el principio». Empezadas y «Seguir viendo» siguen siendo solo lo no visto. Marcar vista o no vista ya no borra la posición. A Simkl se manda lo mismo que antes.
+- Ojo: la beta 125 que tenía anotada la sesión de idiomas (los otros 11) pasa a ser la próxima libre.
+- Compilan y pasan los tests JVM (8 de `TmdbLangTest`, 3 de `ResumeTest`). Nada probado en un aparato.
+
 ## 2026-12-10 · JustAnotherPlayer · capturas reales en la portada (Claude, FlareBelt 5)
 Ber: «Sí, subilas» (sus capturas del teléfono con Just beta 23).
 - README y README.es.md (62cdaf0, sin beta): los 4 dibujos se reemplazan por capturas reales en `docs/capturas/`, en inglés para README y en español para README.es: panel de sonido, efectos, sincronía flotante, subtítulos en inglés traducidos al español (nueva, en ambos) y barra (ahora en su sección).

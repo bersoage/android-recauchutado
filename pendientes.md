@@ -55,9 +55,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## FlareBelt
 - [x] Portada en inglés + README.es.md, `Lang`, Ajustes › Idioma con ícono, textos en inglés y español neutro (beta 124, 2026-12-10).
-- [ ] Multi-idioma, 2ª parte: los otros 11 idiomas (beta 125).
+- [ ] Multi-idioma, 2ª parte: los otros 11 idiomas (la próxima beta libre: la 125 y la 126 ya se usaron).
 - [ ] Probar la beta 124: Ajustes › Idioma (cambiar a English y volver), textos, foco con el control, géneros, cuenta regresiva de Próximamente, filtros y widgets.
-- [ ] Ber decide: ¿TMDb sigue pidiendo títulos y sinopsis en español (`es-AR`) o sigue el idioma de la app? ¿El filtro «Audio en español» y la insignia «Subs: Español» pasan a «tu idioma»?
+- [x] TMDb sigue el idioma de la app (beta 125, Ber: «Hacelo»).
+- [ ] Ber decide: ¿el filtro «Audio en español» y la insignia «Subs: Español» pasan a «tu idioma»?
 - [x] Definir qué hace: biblioteca para Android TV, reproduce con JustAnotherPlayer (2026-12-04).
 - [x] Secretos de firma cargados y beta 1 publicada (2026-12-04).
 - [x] Beta 3: fuentes (USB, TV, SMB) y escaneo con huella (2026-12-04). Falta probarla en la tele.

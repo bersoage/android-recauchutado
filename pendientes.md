@@ -177,6 +177,16 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 ## General
 - [x] ~~Botón de donación opcional ("☕ Invitame un cafecito")~~: Cafecito y PayPal en las 4 apps (FlareBelt beta 106, G2B 19, Q'App 27, JAP 21; 2026-12-09).
 - [ ] Probar el cafecito en las 4: los botones abren el link; en la tele (FlareBelt y JAP) se ven los QR y se leen con el celu.
+- [ ] **Tarjeta de apoyo con el texto nuevo, en las 4 apps y en los 4 GitHub** (Ber, 2026-12-09). Ya está en FlareBelt beta 117; maqueta en `FlareBelt/design/mockups/apoyo`. Textual, en español neutro, sin hablar de café:
+  - Título: «Ayuda a que <App> siga creciendo»
+  - Texto: «<App> es gratuito y libre de publicidad. Tu apoyo nos ayuda a mantener el proyecto, incorporar mejoras y desarrollar nuevas funcionalidades.»
+  - Botones: **PayPal primero**, después Cafecito, cada uno con su logo.
+  - Abajo: «PayPal: desde cualquier país, con tarjeta o cuenta PayPal · Cafecito: desde Argentina, con Mercado Pago». En la tele, QR con el logo y el nombre debajo; «O escanea con el celular:».
+  - [x] FlareBelt (app, beta 117)
+  - [ ] FlareBelt (README de GitHub: sección con el mismo texto y los links paypal.me/bersoage y cafecito.app/bersoage)
+  - [ ] GestuBernS (app y README)
+  - [ ] Q'App (app y README)
+  - [ ] JustAnotherPlayer (app y README)
 
 ## Herramientas
 - [ ] graphify en el script de arranque del entorno "Android recauchutado" (Ber aprueba el cartel). Ver [herramientas/graphify.md](herramientas/graphify.md).

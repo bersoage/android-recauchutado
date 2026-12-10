@@ -18,6 +18,7 @@
   Sin root ni Shizuku: tiras invisibles en los bordes para gestos de 1 dedo.
 - **Backup** con íconos adentro (JSON), importación de backups de GMD, temas, Material You, actualizador propio.
 - **☕ Invitame un cafecito** en Ajustes (beta 19): botones de Cafecito y PayPal, sin avisos.
+  - **Pendiente (Ber, 2026-12-09):** cambiar al texto nuevo de apoyo, igual que FlareBelt beta 117, en la app y en el README. Texto exacto en `pendientes.md`.
 
 ## Arquitectura (resumen)
 - `engine/`: Kotlin puro y con tests (`app/src/test`): lectura de `input_event`, protocolo multitáctil A/B y reconocedor.

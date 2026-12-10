@@ -42,6 +42,7 @@ Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja don
 - **Beta 114** (993292b): «¿De dónde?» como la opción B que eligió Ber (design/mockups/de-donde): un renglón por lugar con ícono (teléfono o tele, USB, SD), tamaño, espacio libre y barrita de uso. Los botones de «Quitar o borrar» bajan de renglón en el teléfono.
 - **Beta 115** (f5e6c4c): «Tu puntaje» con 10 estrellas en la ficha de pelis y series; se guarda primero en el aparato y sube a Simkl (POST /sync/ratings y /sync/ratings/remove, verificado en api.simkl.org), con cola sin conexión. Rankings personales con fila de géneros que filtra. Test JVM RatingBodiesTest.
 - **Beta 116** (82dfda4): el chip «Mis favoritos» de los filtros cicla: favoritos, sin puntaje, todo.
+- **Beta 117** (564887d): tarjeta de apoyo «Ayuda a que FlareBelt siga creciendo» con texto de Ber en español neutro, PayPal primero y logos de PayPal y Cafecito; Simkl dice «Desde un navegador, entrá a simkl.com/pin». Ber pidió registrar el mismo texto para las 4 apps y sus GitHub (en pendientes.md).
 
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».

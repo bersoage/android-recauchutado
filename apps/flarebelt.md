@@ -155,6 +155,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 114 (2026-12-09):** «¿De dónde?» con íconos, tamaño y espacio libre; botones de «Quitar o borrar» acomodados.
 - **Beta 115 (2026-12-09):** puntuar con estrellas desde la ficha (sube a Simkl) y fila de géneros en Rankings.
 - **Beta 116 (2026-12-09):** filtro «Mis favoritos» con segundo click «Sin puntaje».
+- **Beta 117 (2026-12-09):** tarjeta de apoyo con texto para todos los países, PayPal primero y logos; código de Simkl «desde un navegador».
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

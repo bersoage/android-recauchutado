@@ -95,6 +95,7 @@ Ber pidió rehacer la pantalla del teléfono: no le gustaba el corte de caja don
 - **Beta 120** (46a4b8e): Sagas, Empezadas, Próximamente y Rankings, en la tele, con fondo grande al azar de lo que hay en cada pantalla, sin datos ni botones, con el título encima; rota con fundido y no toma el foco. README: sección destacada de subtítulos traducidos y pastilla en la portada.
 - **Beta 121** (742431d): el fondo grande de las 7 pantallas se dibuja detrás de la lista (HeroBackdrop), enganchado al destacado o al título y siguiendo el scroll con las medidas de los ítems que pasaron; antes se cortaba de golpe cuando la lista descartaba ese ítem. Filas de Próximamente translúcidas con borde de vidrio.
 - **Beta 122** (c9f0476): Buscar también con fondo grande al azar (cualquier peli o serie de la biblioteca); el foco sigue entrando al cuadro de búsqueda.
+- **Beta 123** (99707a6): pantalla de cada género con la fila de orden y filtros de Pelis/Series (compartida: shownWithFilters, FilterCount) y fondo grande al azar en la tele. Foco: primera carátula, o el primer botón del orden si el filtro deja vacío. Maqueta: design/mockups/genero-filtros.
 
 ## 2026-12-09 · FlareBelt · charla de FlareBelt (Claude, 3)
 Ber pidió la animación de inicio (su video), el fondo de nebulosa y que volviera la línea curva sutil del menú ("como un flare"). El ícono con texto de la beta 96 no le gustó: lo quiere solo con el diafragma. Me retó por arrancar sin su «hacelo»: el ícono quedó en una rama de espera hasta que lo dio. «Hacelo».

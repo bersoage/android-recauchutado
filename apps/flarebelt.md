@@ -157,6 +157,8 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 116 (2026-12-09):** filtro «Mis favoritos» con segundo click «Sin puntaje».
 - **Beta 117 (2026-12-09):** tarjeta de apoyo con texto para todos los países, PayPal primero y logos; código de Simkl «desde un navegador».
 - **Beta 118 (2026-12-09):** indexar la raíz del teléfono o del USB ya no falla por Android/data.
+- **Beta 119 (2026-12-10):** fondo del destacado entero, bajando detrás de la primera fila y fundido en la galaxia.
+- **Beta 120 (2026-12-10):** fondo grande al azar en Sagas, Empezadas, Próximamente y Rankings.
 - **Beta 92 (2026-12-08):** Eliminar archivo con la ruta entera en letra chica.
 - **Beta 91 (2026-12-08):** sin el filtro Género (queda la fila de Géneros).
 - **Beta 90 (2026-12-08):** «Vista» en vez de la tilde, info técnica a la derecha, Recientes sin nada encima, orden del widget Pelis sin ver.

@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-10 · FlareBelt · beta 131: FlareBelt despierto mientras reproduce (Claude, FlareBelt 5)
+Ber: con la 130 «anda mucho mejor pero no siempre»; «en la tele no pasa». «Hacelo».
+- Causa: en el teléfono, con Just adelante, Android congela a FlareBelt (que le pasa el video por 127.0.0.1); al adelantar nadie contesta. La tele no congela apps así.
+- **Beta 131** (85a78da): `bg/StreamService`, aviso en primer plano (dataSync) desde que se abre el reproductor hasta que se vuelve; WifiLock de alto rendimiento y WakeLock parcial (tope 6 h). Vale para toda reproducción, también local y USB (pasan por el mismo servidor). Textos en los 13 idiomas.
+- Compila y pasan los tests JVM. No se probó en el teléfono.
+
 ## 2026-12-10 · FlareBelt · beta 130: adelantar por SMB ya no se cuelga (Claude, FlareBelt 5)
 Ber: en el teléfono, al adelantar una peli de la PC el buffer quedaba en cero para siempre; desde «Gestor de archivos +» anda joya. «Hacelo ya ya ya».
 - Causa (leyendo el código): cada salto abría una conexión SMB nueva con login, sin reintento; si fallaba, el pedido moría.

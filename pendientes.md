@@ -226,4 +226,6 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Probar la beta 1: ¿se oye?, ¿cuánto atraso?, ¿el anillo se mueve?, pantalla apagada, desenchufar auriculares, ¿el tope alcanza?
 - [ ] ¿Repo público? (si sigue privado, el actualizador no ve las betas).
 - [ ] Contestar las otras decisiones de `docs/PENDIENTES.md` (1, 2 y 9 quedaron provisorias con la recomendada).
-- [ ] Beta 2: elegir entrada y salida, micrófono Bluetooth (SCO y LE Audio), avisos de atraso y acople.
+- [x] Beta 2: menos atraso + placas USB-C (2026-12-11).
+- [ ] Probar la beta 2: atraso en ms por Bluetooth (BTR13) y por cable USB-C; ¿se corta el sonido?
+- [ ] Beta 3: micrófono Bluetooth (el del BTR13), a distancia o todo en el mismo auricular, con aviso de atraso. Después: elegir salida, aviso de acople.

@@ -14,6 +14,7 @@
 - **2026-12-11:** repo creado con las ideas.
 - **2026-12-11 · beta 1:** escuchar en vivo (mic del teléfono → auriculares), volumen con tope, rampa, limitador, servicio en primer plano, avisos visuales, actualizador y Acerca de. Inglés y español.
   Código: `audio/Engine.kt` (hilo de audio), `audio/Dsp.kt` (limitador, rampa; con tests), `audio/Routes.kt`, `ListenService.kt`, `Live.kt` (estado compartido), `ui/`.
+- **2026-12-11 · beta 2:** menos atraso (cola propia corta, se tira lo atrasado, `VOICE_RECOGNITION`), placas USB-C reconocidas, atraso en ms en pantalla. Ber usa un FiiO BTR13.
 - Decisiones de `docs/PENDIENTES.md`: 1, 2 y 9 provisorias con la recomendada; el resto sin contestar.
 
 ## Puntos delicados (resumen; detalle en ARQUITECTURA)

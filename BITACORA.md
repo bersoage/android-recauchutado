@@ -2,6 +2,13 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · Orejón · beta 2: menos atraso (Claude, Orejón 1)
+Ber probó la 1: «hay mucha latencia». Usa un FiiO BTR13 (Bluetooth, también placa USB-C). Pidió el micrófono Bluetooth; se priorizó el atraso. «Hacelo».
+- **Beta 2** (da6ea3d): reconoce placas USB-C (`TYPE_USB_DEVICE`/`USB_ACCESSORY`; antes el BTR13 por cable daba «Sin auriculares»). Cola de salida propia de 2 bloques que crece de a uno con cada corte; si la cola o el micrófono se atrasan, se tira lo viejo (no se confía en `bufferSizeInFrames`: el emulador lo ignora). Micrófono `VOICE_RECOGNITION`, siempre el del teléfono. Atraso aproximado en pantalla (timestamps de `AudioRecord` y `AudioTrack`).
+- Consejo a Ber: el BTR13 por cable USB-C saca el atraso del Bluetooth; por Bluetooth, bajar de LDAC a AAC/SBC o usar aptX Adaptive/LL si aparece.
+- Micrófono Bluetooth pasa a la beta 3 (aprobado: las dos formas, a distancia y todo en el mismo auricular, con aviso de atraso).
+- Compila, tests JVM pasan, emulador sin crash (132 ms en el emulador, bloques de 22 ms). No se midió en el teléfono.
+
 ## 2026-12-11 · Orejón · beta 1: escuchar en vivo (Claude, Orejón 1)
 Ber: «hacé la beta 1» (antes de contestar las 10 preguntas de `docs/PENDIENTES.md`).
 - **Beta 1** (51acd7e): Kotlin + Compose, `app.orejon`, minSdk 28. Botón gigante ESCUCHAR/PARAR con anillo medidor; mic del teléfono (`MIC`) → auriculares (cable > USB-C > Bluetooth) con `AudioRecord`/`AudioTrack` de baja latencia; volumen con tope (raya roja, se cambia en Ajustes), rampa de 300 ms y limitador fijo a -3 dBFS siempre prendido; servicio en primer plano tipo micrófono con «Parar»; sin auriculares no arranca; si se desconectan, pausa y avisa (franja, notificación y vibración); aviso de volumen alto una vez. Ajustes: tope, actualizador (copiado de FlareBelt) y Acerca de. Inglés y español.

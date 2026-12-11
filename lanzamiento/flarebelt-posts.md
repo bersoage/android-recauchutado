@@ -81,7 +81,7 @@ Pruebo cada beta yo en mi tele.
 ---
 
 ## r/droidappshowcase (inglés) — versión sin links raros
-El 2026-12-11 un bot (`domain-guard`) sacó el post de Ber por llevar un link a simkl.com. Solo se deja el link de GitHub, sin `https://`. Nada de links a Simkl, TMDb ni PayPal. Subir el video horizontal en inglés y 3 o 4 capturas, y mirar si el sub pide flair.
+El 2026-12-11 un bot (`domain-guard`) sacó el post de Ber por llevar un link a simkl.com. Solo se deja el link de GitHub, **completo (`https://github.com/bersoage/FlareBelt`) y como link de verdad, no dentro de un bloque de código**: el AutoModerator (Regla 6) saca el post si falta un link aprobado (GitHub, F-Droid, GitLab, XDA, etc.) en el título o en el cuerpo. Un consejo anterior de esta charla decía «sin https» y era un error. Elegir el flair correcto. Nada de links a Simkl, TMDb ni PayPal. Subir el video horizontal en inglés y 3 o 4 capturas, y mirar si el sub pide flair.
 
 **Title:** FlareBelt: a free, ad-free library for your local movies & TV shows on Android TV (Simkl sync, 13 languages)
 
@@ -103,6 +103,6 @@ It plays with an external player. I recommend JustAnotherPlayer, same author, wh
 
 Status: beta. I use it every day and test each beta on my own Android TV. Updates arrive by themselves.
 
-Download and source: github.com/bersoage/FlareBelt
+Download and source: https://github.com/bersoage/FlareBelt
 
 Feedback and bug reports welcome, I read everything.

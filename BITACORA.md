@@ -2,6 +2,9 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · FlareBelt · segundo rebote en r/droidappshowcase (Claude, charla del hub)
+El repost fue sacado por el AutoModerator (Regla 6): faltaba un link aprobado. El link a GitHub salió como texto en letra monoespaciada, no como link. El consejo de «sin https://» fue un error de la charla; corregido en el borrador. `playscraper-bot` sí encontró el repo («GitHub Match Found»). Pendiente de Ber: editar el post con el link completo y el flair correcto, o repostear.
+
 ## 2026-12-11 · FlareBelt · primer post y rebote en r/droidappshowcase (Claude, charla del hub)
 Ber publicó en r/droidappshowcase pegando el README entero; el bot `domain-guard` lo sacó por un link a simkl.com.
 - Causa: lista de dominios aprobados del sub. Solución: editar y sacar los links (dejar «Simkl» como texto) o repostear con el borrador corto, que lleva solo `github.com/bersoage/FlareBelt`. Borrador guardado en [lanzamiento/flarebelt-posts.md](lanzamiento/flarebelt-posts.md).

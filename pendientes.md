@@ -218,7 +218,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Ber: beta 132 aprobada en la tele (2026-12-11).
 - [x] Borradores de posts en `lanzamiento/flarebelt-posts.md` (2026-12-11).
 - [ ] Ber: revisar, ajustar y publicar los posts (uno por día). Pendiente: XDA y foro de Simkl.
-- [ ] Video corto de promoción en HTML (datos ficticios).
+- [x] Video de promoción en HTML: `promo/flarebelt-promo.html` (2026-12-11).
+- [ ] Ber: mirar el video y pedir cambios; ¿grabarlo a MP4? ¿con voz o música? ¿formato vertical para redes?
 - [ ] Más adelante: IzzyOnDroid / F-Droid.
 
 ## Herramientas

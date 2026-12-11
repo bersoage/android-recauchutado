@@ -2,6 +2,13 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · FlareBelt · video de promoción en HTML (Claude, charla del hub)
+Ber: «dale» al video corto.
+- [promo/flarebelt-promo.html](promo/flarebelt-promo.html): 53 s, 1920×1080, un solo archivo (fuentes e imágenes adentro). Español por defecto en navegadores en español, inglés si no; se fuerza con `?lang=es` / `?lang=en`. `?t=12` salta a un segundo, `?rec=1` esconde la barra, Espacio pausa, ←/→ saltan 2 s. `window.seek(t)` para grabar cuadro a cuadro.
+- Escenas: intro · filtros · ficha técnica (4K, HDR10+, Dolby Vision, Atmos) · series · «si la PC se apaga no se borra nada» · huella de archivo (renombrar y mover sin duplicar) · Simkl en los dos sentidos · rankings · cierre (GPL-3.0, 13 idiomas, link, firma).
+- Capturas usadas: `fb-03`, `fb-02c`, `fb-05b`, `fb-06`. **Se dejó afuera `fb-01`** porque muestra carpetas llamadas «Torrents». Sin Play Store, permisos ni accesibilidad (regla 9).
+- No se grabó a MP4 (solo si Ber lo pide).
+
 ## 2026-12-11 · FlareBelt · borradores de posts de lanzamiento (Claude, charla del hub)
 Ber aprobó la beta 132 en la tele («132 aprobada»).
 - Borradores en [lanzamiento/flarebelt-posts.md](lanzamiento/flarebelt-posts.md): r/AndroidTV, r/jellyfin / r/PleX (inglés) y r/Android_ES / r/argentina (español), más título para Show HN. Falta que Ber los revise y los publique él (Reddit: sin clave ni automatización).

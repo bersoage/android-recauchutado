@@ -16,6 +16,7 @@
   Código: `audio/Engine.kt` (hilo de audio), `audio/Dsp.kt` (limitador, rampa; con tests), `audio/Routes.kt`, `ListenService.kt`, `Live.kt` (estado compartido), `ui/`.
 - **2026-12-11 · beta 2:** menos atraso (cola propia corta, se tira lo atrasado, `VOICE_RECOGNITION`), placas USB-C reconocidas, atraso en ms en pantalla. Ber usa un FiiO BTR13.
 - **2026-12-11 · beta 3:** elegir micrófono (teléfono, USB-C, cable, Bluetooth en modo llamada; `audio/Bt.kt`).
+- **2026-12-11 · beta 4:** Bluetooth sin filtros de llamada; medidor de calidad del micrófono (`BandMeter`). Ber: el micrófono del BTR13 casi no atrasa pero suena horrible (modo llamada).
 - Decisiones de `docs/PENDIENTES.md`: 1, 2 y 9 provisorias con la recomendada; el resto sin contestar.
 
 ## Puntos delicados (resumen; detalle en ARQUITECTURA)

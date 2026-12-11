@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · Orejón · beta 4: Bluetooth sin filtros de llamada (Claude, Orejón 1)
+Ber probó la 3: con el micrófono del FiiO BTR13 «casi no hay latencia», pero «se escucha horrible». «Hacelo».
+- **Beta 4** (23831ca): micrófono Bluetooth con `VOICE_RECOGNITION` (antes `VOICE_COMMUNICATION`, con cancelación de eco/ruido de llamada) y `setPreferredDevice` a la entrada SCO/LE (`Routes.btMicInput`). `BandMeter` (pasa altos Butterworth de orden 8 a 6 y 11 kHz) mide del sonido si llegan ≈8 kHz, ≈16 kHz o banda completa; se muestra con micrófonos que no son el del teléfono. 4 tests nuevos.
+- Sin confirmar en el teléfono: que `VOICE_RECOGNITION` siga tomando el Bluetooth en modo llamada (si suena como el del teléfono, volver a `VOICE_COMMUNICATION`).
+- Pendiente de Ber: ¿repo público? (la app muestra 404 al buscar actualizaciones) y si aparece «USB» con el BTR13 por cable.
+
 ## 2026-12-11 · Orejón · beta 3: elegir el micrófono (Claude, Orejón 1)
 Ber probó la 2: «anda», pero «mucho ruido, faltan modificadores de audio». Igual pidió primero «quiero poder usar el micrófono del fiio» (beta 3 ya aprobada). También pidió balance (propuesto para después, sin «hacelo»).
 - **Beta 3** (ed6c027): selector «Escuchar desde» (teléfono, USB-C, cable, Bluetooth), guardado en Prefs. Bluetooth en modo llamada: Android 12+ `setCommunicationDevice` (prefiere LE Audio), antes `startBluetoothSco` esperando `SCO_AUDIO_STATE_CONNECTED`; `Bt.off` siempre al terminar. Fuente `VOICE_COMMUNICATION` para Bluetooth; si micrófono y salida son el mismo Bluetooth, salida `USAGE_VOICE_COMMUNICATION` y aviso de atraso. Todo el arranque pasa al hilo de audio. Si el elegido no está, usa el del teléfono y avisa; si se desconecta, pausa. 3 s de gracia al arrancar (el modo llamada mueve dispositivos). Permisos: MODIFY_AUDIO_SETTINGS, BLUETOOTH (≤30), BLUETOOTH_CONNECT (se pide al elegir Bluetooth).

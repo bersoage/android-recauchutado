@@ -217,3 +217,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Pasar los `; private set` a dos renglones en FlareBelt y GestuBernS para que graphify lea bien Kotlin (esperar "hacelo").
 - [ ] Hook de graphify en modo suave en FlareBelt y GestuBernS, con `graphify-out/` en `.gitignore`.
 - [ ] PC de Ber: Remote Control no ofrece "Desktop" ni "FlareBelt" (BER-PC) a las sesiones en la nube. Probar: actualizar la app de Claude en la PC; en Ajustes → Claude Code → Remote Control permitir que las sesiones en la nube usen la carpeta; si sigue, probar una carpeta en D: (no hay certeza de que la unidad sea la causa). Alternativa segura: trabajar en una sesión que corra en la PC (app de escritorio o `claude remote-control` en esa carpeta).
+
+## Orejón
+- [x] Crear el repo `bersoage/Orejon` con las ideas en `docs/` (2026-12-11).
+- [ ] Contestar las 10 decisiones de `docs/PENDIENTES.md` del repo (minSdk, subtítulos, diseño, etc.).
+- [ ] ¿Qué Android tiene el Xiaomi de Ber? (define cómo se hacen los subtítulos).
+- [ ] Beta 1: botón ESCUCHAR, mic del teléfono → auriculares, volumen con tope y limitador, actualizador.
+- [ ] Copiar el workflow de FlareBelt y cargar los 4 secretos de firma (keystore nuevo, fuera del repo).

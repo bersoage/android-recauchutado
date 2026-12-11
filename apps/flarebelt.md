@@ -168,6 +168,7 @@ Lo que dijo Ber, textual: [flarebelt-charla.md](flarebelt-charla.md). Al arranca
 - **Beta 130 (2026-12-10):** reproducir por SMB: conexión reusada por fuente, lectura adelantada y reconexión sin cortar (adelantar se colgaba en el teléfono).
 - **Beta 131 (2026-12-10):** aviso en primer plano mientras se reproduce, para que el teléfono no congele a FlareBelt.
 - **Beta 132 (2026-12-10):** adelanto de lectura que crece de a poco: abrir videos grandes por red vuelve a ser rápido.
+- **Beta 133 (2026-12-11):** filas en la pantalla de inicio de Android TV y «Seguir viendo» de Google TV.
 - **Beta 125 (2026-12-10):** TMDb en el idioma de la app (`TmdbLang`) y `Library.relang()` al cambiar de idioma.
 - **Beta 126 (2026-12-10):** vista y posición por carriles separados (`WatchRow.resumable`): se retoma aunque esté vista; Empezadas solo lo no visto.
 - **Beta 127 (2026-12-10):** versiones como tarjetas con ícono MKV/MP4 (maqueta `design/mockups/versiones`), botón sin formato, TMDb con el idioma que muestra la pantalla (`ui_lang`).

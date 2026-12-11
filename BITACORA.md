@@ -42,6 +42,14 @@ Ber: «hacé la beta 1» (antes de contestar las 10 preguntas de `docs/PENDIENTE
 - Ficha nueva: [apps/orejon.md](apps/orejon.md).
 - Decisiones de Ber: el nombre «Orejón» («me gusta»); la programa «su Claude del laburo» con estas ideas.
 
+## 2026-12-11 · FlareBelt · beta 133: filas en el inicio de la tele (Claude, FlareBelt 5)
+Ber: «Qué hace falta para tener una fila en el launcher como tiene nova y YouTube y smartube». «Dale».
+- **Beta 133** (6149026): `widget/HomeChannels` con `androidx.tvprovider` 1.1.0. Canal «FlareBelt» (empezado + próximo capítulo de Simkl, aparece solo), «Películas sin ver» y «Próximos episodios» (la tele pregunta una vez cada uno, de a uno por apertura). Lo empezado va también a «Seguir viendo» de Google TV (si el usuario lo saca, no se repone).
+- Cada tarjeta abre su ficha: TvRoot ahora atiende `WidgetNav.pending` con el foco en la ficha.
+- Se actualiza con los widgets (al salir, al sincronizar) y al volver del reproductor.
+- Compila y pasan los tests JVM. No se vio en la tele.
+- Mismo día: en la tele de Ber se probó Aura (launcher, cookedzera/aura-tv v8.0) y se desinstaló; se sacaron 21 apps de fábrica (pm uninstall -k --user 0: streamings, apps de Japón/Australia, extras de TCL y Google) y animaciones a 0.5. Pluto TV se reinstaló desde el Play Store.
+
 ## 2026-12-10 · FlareBelt · beta 132: abrir videos grandes por red vuelve a ser rápido (Claude, FlareBelt 5)
 Ber: con la 131 «más estable pero entra más lento a videos grandes». «Hacelo».
 - Causa: desde la 130 cada pedido leía 8 MB por adelantado; al abrir un MKV Just hace varios pedidos chicos y cada uno traía 8 MB de la PC.

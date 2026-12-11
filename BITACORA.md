@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · FlareBelt · videos en la portada del repo (Claude, charla del hub)
+Ber: «los videos promocionales a la portada y descripción».
+- Los dos horizontales (`design/promo/flarebelt-promo-en.mp4` y `-es.mp4`, ~14 MB c/u) van en `design/promo/` de FlareBelt y salen arriba de todo en `README.md` (inglés) y `README.es.md` (español), con un `<video>` y un link de respaldo. Los verticales no se suben (son para redes). Rama `claude/festive-babbage-x1sae4`; sale en `main` cuando Ber haga el merge.
+- Se descartó usar una release para los videos: el actualizador de FlareBelt lee `/releases/latest` y una release de video lo confundiría.
+- La **descripción** del repo la tiene que cargar Ber (el proxy de la sesión no deja): texto en la charla.
+
 ## 2026-12-11 · FlareBelt · promo con música, horizontal y vertical (Claude, charla del hub)
 Ber pidió «música, horizontal y vertical».
 - 4 MP4 de 53 s a 30 cuadros, H.264 + AAC: español e inglés × horizontal 1920×1080 y vertical 1080×1920 (~13 MB cada uno). **No están en el repo** (pesan): se regeneran con [promo/fuente/README.md](promo/fuente/README.md).

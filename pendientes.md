@@ -214,6 +214,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## Lanzamiento de FlareBelt
 - [x] Licencia GPL-3.0 en el repo y los README (2026-12-11).
+- [x] Videos promo en la portada de los dos README (rama de la charla, 2026-12-11).
+- [ ] Ber: mergear la rama de FlareBelt a `main` y ver que el video se reproduzca en la portada (si no, GitHub se lo traga: usar el link de respaldo o arrastrar el MP4 al README desde la web).
 - [ ] Ber: cargar descripción y topics en GitHub (About › ⚙) y tildar «Releases».
 - [x] Ber: beta 132 aprobada en la tele (2026-12-11).
 - [x] Borradores de posts en `lanzamiento/flarebelt-posts.md` (2026-12-11).

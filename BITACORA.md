@@ -47,7 +47,7 @@ Ber: «Qué hace falta para tener una fila en el launcher como tiene nova y YouT
 - **Beta 133** (6149026): `widget/HomeChannels` con `androidx.tvprovider` 1.1.0. Canal «FlareBelt» (empezado + próximo capítulo de Simkl, aparece solo), «Películas sin ver» y «Próximos episodios» (la tele pregunta una vez cada uno, de a uno por apertura). Lo empezado va también a «Seguir viendo» de Google TV (si el usuario lo saca, no se repone).
 - Cada tarjeta abre su ficha: TvRoot ahora atiende `WidgetNav.pending` con el foco en la ficha.
 - Se actualiza con los widgets (al salir, al sincronizar) y al volver del reproductor.
-- Compila y pasan los tests JVM. No se vio en la tele.
+- Compila y pasan los tests JVM. Ber la probó en la tele: «Quedó de 10». (También se probó y sacó tvOS Launcher de techgenius1.)
 - Mismo día: en la tele de Ber se probó Aura (launcher, cookedzera/aura-tv v8.0) y se desinstaló; se sacaron 21 apps de fábrica (pm uninstall -k --user 0: streamings, apps de Japón/Australia, extras de TCL y Google) y animaciones a 0.5. Pluto TV se reinstaló desde el Play Store.
 
 ## 2026-12-10 · FlareBelt · beta 132: abrir videos grandes por red vuelve a ser rápido (Claude, FlareBelt 5)

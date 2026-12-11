@@ -219,7 +219,8 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Borradores de posts en `lanzamiento/flarebelt-posts.md` (2026-12-11).
 - [ ] Ber: revisar, ajustar y publicar los posts (uno por día). Pendiente: XDA y foro de Simkl.
 - [x] Video de promoción en HTML: `promo/flarebelt-promo.html` (2026-12-11).
-- [ ] Ber: mirar el video y pedir cambios; ¿grabarlo a MP4? ¿con voz o música? ¿formato vertical para redes?
+- [x] Promo grabada a MP4 con música, horizontal y vertical, en español e inglés (2026-12-11).
+- [ ] Ber: ver y oír los 4 videos y pedir cambios (música, textos, escenas). ¿Con voz?
 - [ ] Más adelante: IzzyOnDroid / F-Droid.
 
 ## Herramientas

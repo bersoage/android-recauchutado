@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>FlareBelt · promo</title>
+<style>
+@font-face{font-family:Mont;src:url(%%MONT%%);font-style:italic;font-weight:800}
+@font-face{font-family:Exo;src:url(%%EXO4%%);font-weight:400}
+@font-face{font-family:Exo;src:url(%%EXO6%%);font-weight:600}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;font-family:Exo,sans-serif;color:#EEF3FF;
+ background:radial-gradient(1000px 700px at 82% 18%,#1b3d8a66,transparent 60%),radial-gradient(900px 700px at 22% 90%,#3a1f7a55,transparent 65%),radial-gradient(700px 500px at 4% 8%,#2E8BFF22,transparent 60%),#05070f}
+#stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 10% 20%,#fff9,transparent),radial-gradient(1px 1px at 30% 70%,#fff7,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fffa,transparent),radial-gradient(1px 1px at 72% 62%,#fff8,transparent),radial-gradient(1.5px 1.5px at 88% 35%,#fff9,transparent),radial-gradient(1px 1px at 40% 90%,#fff7,transparent),radial-gradient(1px 1px at 92% 85%,#fff8,transparent),radial-gradient(1px 1px at 18% 52%,#fff6,transparent),radial-gradient(1.5px 1.5px at 64% 94%,#fff8,transparent),radial-gradient(1px 1px at 5% 80%,#fff7,transparent)}
+.scene{position:absolute;inset:0;display:none}
+.fx{opacity:0}
+.abs{position:absolute}
+.kick{font:600 30px Exo;letter-spacing:5px;color:#00B3FF;text-transform:uppercase;text-shadow:0 0 24px #00B3FF77}
+.h1{font:italic 800 84px/1.06 Mont;letter-spacing:-1px;margin-top:18px}
+.h1 em{font-style:italic;color:#00B3FF;text-shadow:0 0 34px #00B3FF77}
+.sub{font:400 36px/1.45 Exo;color:#9fb0d0;margin-top:30px}
+.left{position:absolute;left:110px;top:250px;width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.chip{position:relative;padding:12px 26px;border-radius:999px;font:600 26px Exo;background:#0b1428cc}
+.chip:before{content:"";position:absolute;inset:0;border-radius:999px;padding:2px;background:linear-gradient(90deg,#58E1FF,#2E8BFF,#7a4dff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.frame{position:absolute;left:800px;top:200px;width:1020px;height:574px;border-radius:24px;overflow:hidden;box-shadow:0 0 70px 4px #2E8BFF55,0 30px 90px #000c;background:#000}
+.frame img{display:block;width:100%;height:100%;object-fit:cover}
+.frame:after{content:"";position:absolute;inset:0;border-radius:24px;padding:3px;background:linear-gradient(135deg,#58E1FF,#2E8BFF 45%,#7a4dff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.glass{background:linear-gradient(160deg,#0f1b3acc,#0a1226cc);border:2px solid #2E8BFF55;border-radius:26px;box-shadow:0 0 50px #2E8BFF33,0 24px 70px #000b}
+.brandbar{position:absolute;left:60px;top:44px;display:flex;align-items:center;gap:16px;font:italic 800 34px Mont;opacity:.9}
+.brandbar img{width:56px}.brandbar b span{color:#00B3FF}
+/* S1 / S9 */
+.center{position:absolute;left:0;right:0;text-align:center}
+.bigword{font:italic 800 150px Mont;letter-spacing:2px}.bigword span{color:#00B3FF;text-shadow:0 0 50px #00B3FF99}
+/* offline panel */
+.panel{position:absolute;left:800px;top:170px;width:1020px;padding:36px 40px}
+.src{display:flex;align-items:center;gap:22px;padding:20px 24px;border-radius:18px;background:#ffffff0d;margin-bottom:14px;font:600 30px Exo}
+.src small{display:block;font:400 22px Exo;color:#8ea0c4;margin-top:4px}
+.src .dot{width:20px;height:20px;border-radius:50%;background:#35e08a;box-shadow:0 0 16px #35e08a}
+.src .st{margin-left:auto;font:600 24px Exo;display:grid}
+.src .st>span{grid-area:1/1;text-align:right;white-space:nowrap}
+.pc .dot{background:color-mix(in srgb,#6b7490 calc(var(--a,0)*100%),#35e08a);box-shadow:0 0 calc(16px*(1 - var(--a,0))) #35e08a}
+.pc .st .n{color:#35e08a;opacity:calc(1 - var(--a,0))}
+.pc .st .o{color:#ffb454;opacity:var(--a,0)}
+.grid{display:flex;gap:22px;margin-top:26px;position:relative}
+.grid img{width:222px;height:292px;object-fit:cover;border-radius:16px;box-shadow:0 10px 30px #000a;filter:saturate(calc(1 - .55*var(--a,0))) brightness(calc(1 - .3*var(--a,0)))}
+.tag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(calc(.9 + .1*var(--a,0)));opacity:var(--a,0);padding:14px 28px;border-radius:999px;background:#0b1428;border:2px solid #ffb454;color:#ffd9a0;font:600 28px Exo;white-space:nowrap}
+.note{font:400 26px Exo;color:#8ea0c4;margin-top:22px}
+/* fingerprint */
+.fp{position:absolute;left:800px;top:230px;width:1020px;height:520px}
+.folder{position:absolute;top:60px;width:430px;height:400px;padding:30px;border-radius:26px}
+.folder h4{font:600 28px Exo;color:#9fb0d0;margin-bottom:20px}
+.f1{left:0}.f2{right:0}
+.card{position:absolute;top:150px;width:350px;padding:22px;border-radius:20px;background:#0e1d44;border:2px solid #2E8BFF77;box-shadow:0 14px 40px #000a;left:calc(60px + var(--m,0)*var(--mv,500px))}
+.card img{width:100%;height:210px;object-fit:cover;border-radius:12px}
+.card .nm{font:600 22px Exo;margin-top:16px;color:#dfe9ff;white-space:nowrap;position:relative;height:30px}
+.card .nm span{position:absolute;left:0;top:0}
+.card .nm .a{opacity:calc(1 - var(--r,0))}.card .nm .b{opacity:var(--r,0)}
+.okb{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font:600 34px Exo;color:#35e08a;opacity:var(--k,0)}
+.ptag{position:absolute;top:104px;padding:6px 18px;border-radius:999px;font:600 22px Exo;background:#2E8BFF33;border:1px solid #2E8BFF;color:#bfe4ff}
+.ptag.t1{opacity:calc(var(--r,0)*(1 - var(--m,0)))}.ptag.t2{opacity:var(--m,0)}
+/* sync */
+.diag{position:absolute;left:800px;top:190px;width:1020px;height:420px}
+.node{position:absolute;top:60px;width:300px;height:300px;border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:600 32px Exo}
+.node img{width:110px}.node .big{font:italic 800 58px Mont;color:#00B3FF}
+.nA{left:0}.nB{right:0}
+.lane{position:absolute;left:330px;right:330px;height:4px;border-radius:2px;background:linear-gradient(90deg,#2E8BFF55,#7a4dff55)}
+.l1{top:160px}.l2{top:250px}
+.pk{position:absolute;top:-8px;width:20px;height:20px;border-radius:50%;background:#58E1FF;box-shadow:0 0 20px #58E1FF}
+.ev{position:absolute;left:800px;width:1020px;font:600 32px Exo;padding:16px 28px;border-radius:16px;background:#0e1d44cc;border:1px solid #2E8BFF55}
+.ev b{color:#35e08a;margin-right:14px}
+/* outro */
+.hello{font-family:Exo,"Noto Sans","DejaVu Sans",Arial,sans-serif;position:absolute;left:100px;right:100px;top:760px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;font:600 38px Exo;color:#9fb0d0}
+.hello span{opacity:0}
+.url{font:600 54px Exo;color:#58E1FF;text-shadow:0 0 30px #00B3FF88;letter-spacing:1px}
+.foot{font:400 28px Exo;color:#7f90b3}
+body.v #stage{width:1080px;height:1920px}
+body.v .left{left:70px;top:170px;width:940px}
+body.v .h1{font-size:82px}
+body.v .sub{font-size:40px;margin-top:24px}
+body.v .kick{font-size:28px}
+body.v .frame{left:70px;top:740px;width:940px;height:880px}
+body.v .panel{left:70px;top:780px;width:940px;padding:30px 30px}
+body.v .grid{gap:16px}
+body.v .grid img{width:197px;height:260px}
+body.v .fp{left:70px;top:780px;width:940px}
+body.v .folder{width:400px}
+body.v .diag{left:70px;top:740px;width:940px}
+body.v .node{width:270px;height:270px;top:20px}
+body.v .lane{left:300px;right:300px}
+body.v .l1{top:110px}body.v .l2{top:190px}
+body.v .ev{left:70px;width:940px;font-size:30px}
+body.v .hello{top:1040px;left:50px;right:50px;font-size:36px}
+body.v .brandbar{left:70px;top:70px}
+#bar{position:absolute;left:0;bottom:0;height:6px;width:0;background:linear-gradient(90deg,#58E1FF,#2E8BFF,#7a4dff)}
+body.rec #bar{display:none}
+</style></head><body>
+<div id="stage"><div id="stars"></div>
+
+<!-- S1 intro -->
+<section class="scene" id="s1">
+ <div class="center" style="top:150px" data-vtop="430px"><img class="fx" data-fx="zoom" data-d="0.2" data-dur="1.1" src="%%LOGO%%" style="width:300px;filter:drop-shadow(0 0 50px #2E8BFFbb)"></div>
+ <div class="center fx bigword" data-fx="up" data-d="1.0" data-dur="0.9" style="top:470px" data-vtop="770px" data-vfs="140px">FLARE<span>BELT</span></div>
+ <div class="center fx" data-fx="up" data-d="2.0" data-dur="0.8" style="top:690px;font:600 52px Exo" data-vtop="1010px" data-vfs="46px"><span class="t" data-es="Tu biblioteca de pelis y series." data-en="Your movie &amp; TV library."></span></div>
+ <div class="center fx" data-fx="up" data-d="3.0" data-dur="0.8" style="top:775px;font:italic 800 62px Mont;color:#00B3FF;text-shadow:0 0 34px #00B3FF77" data-vtop="1100px" data-vfs="56px"><span class="t" data-es="Sin las fallas." data-en="Without the flaws."></span></div>
+</section>
+
+<!-- S2 filtros -->
+<section class="scene" id="s2">
+ <div class="brandbar"><img src="%%LOGO%%"><b>FLARE<span>BELT</span></b></div>
+ <div class="left">
+  <div class="kick fx" data-fx="up" data-d="0.1"><span class="t" data-es="Todo tu disco" data-en="All your files"></span></div>
+  <div class="h1 fx" data-fx="up" data-d="0.3"><span class="t" data-es="Tus pelis y series, <em>ordenadas</em>." data-en="Your movies and shows, <em>organized</em>."></span></div>
+  <div class="sub fx" data-fx="up" data-d="0.8"><span class="t" data-es="Del pendrive, del disco o de la PC. Con pósters, fondos y filtros." data-en="From a USB drive, a hard drive or your PC. With posters, backdrops and filters."></span></div>
+  <div class="chips">
+   <span class="chip fx" data-fx="zoom" data-d="1.6">USB</span><span class="chip fx" data-fx="zoom" data-d="1.9">SD</span><span class="chip fx" data-fx="zoom" data-d="2.2">PC · SMB</span><span class="chip fx" data-fx="zoom" data-d="2.5">TMDb</span>
+  </div>
+ </div>
+ <div class="frame fx" data-fx="left" data-d="0.3" data-dur="1"><img class="kb" data-z0="1.0" data-z1="1.12" data-y0="0" data-y1="-24" data-o="50% 0%" src="%%FILTROS%%" data-vop="50% 0%"></div>
+</section>
+
+<!-- S3 ficha -->
+<section class="scene" id="s3">
+ <div class="brandbar"><img src="%%LOGO%%"><b>FLARE<span>BELT</span></b></div>
+ <div class="left">
+  <div class="kick fx" data-fx="up" data-d="0.1"><span class="t" data-es="La ficha técnica" data-en="The tech sheet"></span></div>
+  <div class="h1 fx" data-fx="up" data-d="0.3"><span class="t" data-es="Sabe qué estás <em>mirando</em>." data-en="It knows what you're <em>watching</em>."></span></div>
+  <div class="sub fx" data-fx="up" data-d="0.8"><span class="t" data-es="Resolución, HDR, audio y subtítulos de cada archivo, a la vista." data-en="Resolution, HDR, audio and subtitles of every file, at a glance."></span></div>
+  <div class="chips">
+   <span class="chip fx" data-fx="zoom" data-d="1.6">4K</span><span class="chip fx" data-fx="zoom" data-d="2.0">HDR10+</span><span class="chip fx" data-fx="zoom" data-d="2.4">Dolby Vision</span><span class="chip fx" data-fx="zoom" data-d="2.8">Atmos</span>
+  </div>
+ </div>
+ <div class="frame fx" data-fx="left" data-d="0.3" data-dur="1"><img class="kb" data-z0="1.0" data-z1="1.14" data-y0="0" data-y1="-10" data-o="30% 20%" src="%%FICHA%%" data-vop="22% 0%"></div>
+</section>
+
+<!-- S4 capítulos -->
+<section class="scene" id="s4">
+ <div class="brandbar"><img src="%%LOGO%%"><b>FLARE<span>BELT</span></b></div>
+ <div class="left">
+  <div class="kick fx" data-fx="up" data-d="0.1"><span class="t" data-es="Series" data-en="TV shows"></span></div>
+  <div class="h1 fx" data-fx="up" data-d="0.3"><span class="t" data-es="Capítulo por <em>capítulo</em>." data-en="Episode by <em>episode</em>."></span></div>
+  <div class="sub fx" data-fx="up" data-d="0.8"><span class="t" data-es="Marcás una temporada entera de un toque y retomás justo donde dejaste." data-en="Mark a whole season in one click and resume right where you left off."></span></div>
+ </div>
+ <div class="frame fx" data-fx="left" data-d="0.3" data-dur="1"><img class="kb" data-z0="1.0" data-z1="1.3" data-y0="0" data-y1="0" data-o="30% 90%" src="%%CAPS%%" data-vop="12% 100%"></div>
+</section>
+
+<!-- S5 offline -->
+<section class="scene" id="s5">
+ <div class="brandbar"><img src="%%LOGO%%"><b>FLARE<span>BELT</span></b></div>
+ <div class="left">
+  <div class="kick fx" data-fx="up" data-d="0.1"><span class="t" data-es="Sin sustos" data-en="No scares"></span></div>
+  <div class="h1 fx" data-fx="up" data-d="0.3"><span class="t" data-es="Si la PC se apaga, <em>no se borra nada</em>." data-en="PC turned off? <em>Nothing gets deleted</em>."></span></div>
+  <div class="sub fx" data-fx="up" data-d="0.8"><span class="t" data-es="«Sin conexión» no es «eliminado». Vuelve sola cuando responde." data-en="“Offline” is not “deleted”. It comes back on its own when it responds."></span></div>
+ </div>
+ <div class="panel glass fx" data-fx="left" data-d="0.3" data-dur="0.9" id="p5" data-off="2.2,5.0">
+  <div class="src"><span class="dot"></span><div><span class="t" data-es="Disco USB" data-en="USB drive"></span><small>1,8 TB</small></div><span class="st" style="color:#35e08a"><span class="t" data-es="Conectada" data-en="Connected"></span></span></div>
+  <div class="src pc"><span class="dot"></span><div><span class="t" data-es="Mi PC (SMB)" data-en="My PC (SMB)"></span><small>192.168.0.10</small></div><span class="st"><span class="n"><span class="t" data-es="Conectada" data-en="Connected"></span></span><span class="o"><span class="t" data-es="Sin conexión" data-en="Offline"></span></span></span></div>
+  <div class="grid"><img src="%%P0%%"><img src="%%P1%%"><img src="%%P2%%"><img src="%%P3%%"><div class="tag"><span class="t" data-es="Sigue en tu biblioteca" data-en="Still in your library"></span></div></div>
+ </div>
+</section>
+
+<!-- S6 huella -->
+<section class="scene" id="s6">
+ <div class="brandbar"><img src="%%LOGO%%"><b>FLARE<span>BELT</span></b></div>
+ <div class="left">
+  <div class="kick fx" data-fx="up" data-d="0.1"><span class="t" data-es="Huella de archivo" data-en="File fingerprint"></span></div>
+  <div class="h1 fx" data-fx="up" data-d="0.3"><span class="t" data-es="Renombrá y mové. <em>Sin duplicados</em>." data-en="Rename and move. <em>No duplicates</em>."></span></div>
+  <div class="sub fx" data-fx="up" data-d="0.8"><span class="t" data-es="Reconoce el video por lo que es, no por cómo se llama." data-en="It knows a video by what it is, not by what it's called."></span></div>
+ </div>
+ <div class="fp fx" data-fx="left" data-d="0.3" data-dur="0.9" id="p6" data-ren="1.0" data-mov="1.9" data-ok="2.7">
+  <div class="folder glass f1"><h4><span class="t" data-es="Descargas" data-en="Downloads"></span></h4></div>
+  <div class="folder glass f2"><h4>Favoritas</h4></div>
+  <div class="ptag t1" style="left:240px"><span class="t" data-es="renombrado" data-en="renamed"></span></div>
+  <div class="ptag t2" style="left:770px" id="pt2"><span class="t" data-es="movido" data-en="moved"></span></div>
+  <div class="card"><img src="%%P1%%"><div class="nm"><span class="a">Peli.2026.1080p.mkv</span><span class="b">Mi Peli (2026).mkv</span></div></div>
+  <div class="okb"><span class="t" data-es="✓ La misma peli. 1 sola ficha." data-en="✓ Same movie. Just 1 entry."></span></div>
+ </div>
+</section>
+
+<!-- S7 Simkl -->
+<section class="scene" id="s7">
+ <div class="brandbar"><img src="%%LOGO%%"><b>FLARE<span>BELT</span></b></div>
+ <div class="left">
+  <div class="kick fx" data-fx="up" data-d="0.1">Simkl</div>
+  <div class="h1 fx" data-fx="up" data-d="0.3"><span class="t" data-es="Sincronización <em>de verdad</em>." data-en="<em>Real</em> two-way sync."></span></div>
+  <div class="sub fx" data-fx="up" data-d="0.8"><span class="t" data-es="En los dos sentidos, con código desde el navegador. Sin escribir claves en la tele." data-en="Both ways, signing in with a code from a browser. No typing passwords on the TV."></span></div>
+ </div>
+ <div class="diag fx" data-fx="left" data-d="0.3" data-dur="0.9" id="d7">
+  <div class="node nA glass"><img src="%%LOGO%%"><span class="t" data-es="Tu tele" data-en="Your TV"></span></div>
+  <div class="lane l1"><div class="pk" data-dir="1"></div></div>
+  <div class="lane l2"><div class="pk" data-dir="-1"></div></div>
+  <div class="node nB glass"><span class="big">Simkl</span><span class="t" data-es="Tu cuenta" data-en="Your account"></span></div>
+ </div>
+ <div class="ev fx" data-fx="up" data-d="1.8" style="top:650px" data-vtop="1110px"><b>✓</b><span class="t" data-es="Marcás «La Nave Perdida · T1 E3» como vista" data-en="You mark “The Lost Ship · S1 E3” as watched"></span></div>
+ <div class="ev fx" data-fx="up" data-d="3.0" style="top:735px" data-vtop="1205px"><b>↻</b><span class="t" data-es="Se sube a Simkl y aparece en tu celu" data-en="It goes up to Simkl and shows on your phone"></span></div>
+ <div class="ev fx" data-fx="up" data-d="4.2" style="top:820px" data-vtop="1300px"><b>…</b><span class="t" data-es="¿Sin internet? Queda en cola y sube después" data-en="No internet? It's queued and uploaded later"></span></div>
+</section>
+
+<!-- S8 rankings -->
+<section class="scene" id="s8">
+ <div class="brandbar"><img src="%%LOGO%%"><b>FLARE<span>BELT</span></b></div>
+ <div class="left">
+  <div class="kick fx" data-fx="up" data-d="0.1"><span class="t" data-es="Tus puntajes" data-en="Your ratings"></span></div>
+  <div class="h1 fx" data-fx="up" data-d="0.3"><span class="t" data-es="Tu ranking <em>personal</em>." data-en="Your <em>personal</em> rankings."></span></div>
+  <div class="sub fx" data-fx="up" data-d="0.8"><span class="t" data-es="De 10 a 1 estrellas, por género. Lo que puntuás viaja a Simkl." data-en="From 10 to 1 stars, by genre. What you rate goes up to Simkl."></span></div>
+ </div>
+ <div class="frame fx" data-fx="left" data-d="0.3" data-dur="1"><img class="kb" data-z0="1.0" data-z1="1.1" data-y0="0" data-y1="-14" data-o="50% 20%" src="%%RANK%%" data-vop="0% 0%"></div>
+</section>
+
+<!-- S9 cierre -->
+<section class="scene" id="s9">
+ <div class="center" style="top:70px" data-vtop="330px"><img class="fx" data-fx="zoom" data-d="0.1" src="%%LOGO%%" style="width:200px;filter:drop-shadow(0 0 40px #2E8BFFbb)"></div>
+ <div class="center fx bigword" data-fx="up" data-d="0.4" style="top:290px;font-size:120px" data-vtop="580px" data-vfs="112px">FLARE<span>BELT</span></div>
+ <div class="center fx" data-fx="up" data-d="1.0" style="top:450px;font:600 48px Exo" data-vtop="740px" data-vfs="42px"><span class="t" data-es="Gratis. Sin publicidad. Código abierto." data-en="Free. No ads. Open source."></span></div>
+ <div class="center fx" data-fx="zoom" data-d="1.6" style="top:540px" data-vtop="830px"><span class="chip" style="font-size:30px">GPL-3.0</span><span class="chip" style="font-size:30px;margin-left:16px">Android TV</span><span class="chip" style="font-size:30px;margin-left:16px"><span class="t" data-es="13 idiomas" data-en="13 languages"></span></span></div>
+ <div class="center fx url" data-fx="up" data-d="2.2" style="top:640px" data-vtop="930px" data-vfs="44px">github.com/bersoage/FlareBelt</div>
+ <div class="hello" id="hello"></div>
+ <div class="center fx foot" data-fx="up" data-d="3.2" style="top:960px" data-vtop="1740px" data-vfs="26px"><span class="t" data-es="Creada por Bernardo Soage · Corrientes, Argentina · 2026" data-en="Made by Bernardo Soage · Corrientes, Argentina · 2026"></span></div>
+</section>
+
+<div id="bar"></div>
+</div>
+<script>
+var Q=new URLSearchParams(location.search);
+var V=Q.get('v')==='1';if(V)document.body.classList.add('v');
+var W=V?1080:1920,H=V?1920:1080;
+var LANG=Q.get('lang')||((navigator.language||'es').slice(0,2)==='es'?'es':'en');
+document.documentElement.lang=LANG;
+if(Q.get('rec'))document.body.classList.add('rec');
+document.querySelectorAll('.t').forEach(function(e){e.innerHTML=e.getAttribute('data-'+LANG)});
+var HI=['Hello','Hola','Olá','你好','こんにちは','안녕하세요','Hallo','Bonjour','Ciao','Привет','Merhaba','Halo','नमस्ते'];
+var hb=document.getElementById('hello');HI.forEach(function(h){var s=document.createElement('span');s.textContent=h;hb.appendChild(s)});
+if(V){document.querySelectorAll('[data-vop]').forEach(function(e){e.style.objectPosition=e.getAttribute('data-vop')});document.querySelectorAll('[data-vtop]').forEach(function(e){e.style.top=e.getAttribute('data-vtop')});document.querySelectorAll('[data-vfs]').forEach(function(e){e.style.fontSize=e.getAttribute('data-vfs')});var p6=document.getElementById('p6');p6.style.setProperty('--mv','450px');document.getElementById('pt2').style.left='720px'}
+var SC=[['s1',0,5],['s2',5,11],['s3',11,18],['s4',18,24],['s5',24,29.5],['s6',29.5,34.5],['s7',34.5,41.5],['s8',41.5,45.5],['s9',45.5,53]];
+var TOTAL=53;
+var stage=document.getElementById('stage');
+function fit(){var k=Math.min(innerWidth/W,innerHeight/H);stage.style.transform='translate(-50%,-50%) scale('+k+')';stage.style.transformOrigin='50% 50%'}
+fit();addEventListener('resize',fit);
+function cl(x){return x<0?0:x>1?1:x}
+function eo(p){return 1-Math.pow(1-p,3)}
+function render(t){
+ t=Math.max(0,Math.min(TOTAL-0.001,t));
+ SC.forEach(function(s,i){
+  var el=document.getElementById(s[0]),lt=t-s[1],dur=s[2]-s[1];
+  if(t<s[1]||t>=s[2]){el.style.display='none';return}
+  el.style.display='block';
+  var o=cl(lt/0.5);if(i<SC.length-1)o=Math.min(o,cl((dur-lt)/0.5));
+  el.style.opacity=o;
+  el.querySelectorAll('.fx').forEach(function(f){
+   var d=+(f.getAttribute('data-d')||0),du=+(f.getAttribute('data-dur')||0.7),e=eo(cl((lt-d)/du)),fx=f.getAttribute('data-fx'),tr='';
+   if(fx==='up')tr='translateY('+((1-e)*44)+'px)';
+   else if(fx==='left')tr=V?'translateY('+((1-e)*110)+'px)':'translateX('+((1-e)*110)+'px)';
+   else if(fx==='zoom')tr='scale('+(.86+.14*e)+')';
+   f.style.opacity=e;f.style.transform=tr;
+  });
+  el.querySelectorAll('.kb').forEach(function(k){
+   var p=cl(lt/dur),z=+k.dataset.z0+(+k.dataset.z1-+k.dataset.z0)*p,y=+k.dataset.y0+(+k.dataset.y1-+k.dataset.y0)*p;
+   k.style.transformOrigin=k.dataset.o;k.style.transform='scale('+z+') translateY('+y+'px)';
+  });
+  if(s[0]==='s5'){var pn=document.getElementById('p5'),r=pn.dataset.off.split(',');pn.style.setProperty('--a',(eo(cl((lt-+r[0])/0.4))-eo(cl((lt-+r[1])/0.4))).toFixed(4))}
+  if(s[0]==='s6'){var f6=document.getElementById('p6');f6.style.setProperty('--r',eo(cl((lt-+f6.dataset.ren)/0.35)).toFixed(4));f6.style.setProperty('--m',eo(cl((lt-+f6.dataset.mov)/0.9)).toFixed(4));f6.style.setProperty('--k',eo(cl((lt-+f6.dataset.ok)/0.5)).toFixed(4))}
+  if(s[0]==='s7'){document.querySelectorAll('#d7 .pk').forEach(function(pk,j){
+    var dir=+pk.dataset.dir,ph=((lt*0.55+j*0.37)%1),x=(dir>0?ph:1-ph)*100;
+    pk.style.left='calc('+x+'% - 10px)';pk.style.opacity=lt>1.0?1:0})}
+  if(s[0]==='s9'){document.querySelectorAll('#hello span').forEach(function(h,j){h.style.opacity=eo(cl((lt-2.6-j*0.12)/0.5))})}
+ });
+ document.getElementById('bar').style.width=(t/TOTAL*100)+'%';
+}
+window.render=render;window.TOTAL=TOTAL;
+var t0=+Q.get('t')||0,playing=Q.get('play')!=='0',last=performance.now(),T=t0;
+function loop(n){var dt=(n-last)/1000;last=n;if(playing){T+=dt;if(T>=TOTAL)T=0}render(T);requestAnimationFrame(loop)}
+window.seek=function(t){T=t};
+requestAnimationFrame(loop);
+addEventListener('keydown',function(e){if(e.code==='Space'){playing=!playing;e.preventDefault()}if(e.code==='ArrowRight')T=Math.min(TOTAL-.01,T+2);if(e.code==='ArrowLeft')T=Math.max(0,T-2);if(e.code==='KeyR')T=0});
+</script></body></html>

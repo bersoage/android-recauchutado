@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · FlareBelt · promo con música, horizontal y vertical (Claude, charla del hub)
+Ber pidió «música, horizontal y vertical».
+- 4 MP4 de 53 s a 30 cuadros, H.264 + AAC: español e inglés × horizontal 1920×1080 y vertical 1080×1920 (~13 MB cada uno). **No están en el repo** (pesan): se regeneran con [promo/fuente/README.md](promo/fuente/README.md).
+- La música es **propia**, sintetizada con `numpy` (La menor, pad + arpegio + bajo, bombo desde el seg. 11, whoosh en cada cambio de escena y golpe al aparecer el logo final). Sin samples ni derechos de terceros. Claude no pudo escucharla: Ber tiene que oírla y decir si le gusta.
+- El HTML ahora tiene modo vertical (`?v=1`) y todas las animaciones dependen solo del tiempo, para poder grabar cuadro a cuadro.
+
 ## 2026-12-11 · FlareBelt · video de promoción en HTML (Claude, charla del hub)
 Ber: «dale» al video corto.
 - [promo/flarebelt-promo.html](promo/flarebelt-promo.html): 53 s, 1920×1080, un solo archivo (fuentes e imágenes adentro). Español por defecto en navegadores en español, inglés si no; se fuerza con `?lang=es` / `?lang=en`. `?t=12` salta a un segundo, `?rec=1` esconde la barra, Espacio pausa, ←/→ saltan 2 s. `window.seek(t)` para grabar cuadro a cuadro.

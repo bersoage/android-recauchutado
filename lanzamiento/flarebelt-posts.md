@@ -7,7 +7,6 @@ Links: repo https://github.com/bersoage/FlareBelt · APK https://github.com/bers
 - Leé las reglas de **cada** subreddit. Muchos piden «Self-promotion» con flair o límite (regla del 10 %).
 - Subí **capturas reales** (`design/capturas/fb-01` a `fb-06`) al post. Un post con fotos rinde el triple.
 - Mostrá la cara: contestá todos los comentarios las primeras horas.
-- **Sé honesto con la IA:** varias comunidades piden avisar si el código se hizo con ayuda de IA. Si es tu caso, decilo (mejor que te lo saquen ellos en los comentarios).
 - No postees en 5 subs el mismo día. Uno por día, y adaptá el texto.
 
 ---
@@ -37,7 +36,7 @@ It plays with an external player. I recommend **JustAnotherPlayer** (same author
 Repo + APK: https://github.com/bersoage/FlareBelt
 Screenshots are in the post. Feedback, bug reports and "please add X" are all welcome. I read everything.
 
-(Disclosure: I built this with help from an AI coding assistant, and I test every beta myself on a real Android TV.)
+I test every beta myself on a real Android TV.
 
 ---
 
@@ -72,7 +71,7 @@ Se reproduce con el reproductor que elijas. Te recomiendo **JustAnotherPlayer** 
 Está en **beta**, pero la uso todos los días. Link: https://github.com/bersoage/FlareBelt
 Críticas, bugs y pedidos, todo bienvenido.
 
-(Aviso: la armé con ayuda de una IA para programar, y pruebo cada beta yo en mi tele.)
+Pruebo cada beta yo en mi tele.
 
 ---
 

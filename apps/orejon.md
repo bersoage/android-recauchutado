@@ -5,10 +5,16 @@
   del teléfono (o el de un auricular Bluetooth, como micrófono a distancia) a los auriculares, con reducción de ruido,
   ecualizador, amplificación con tope y subtítulos en vivo.
 - **Docs:** en el repo, `CLAUDE.md` y `docs/` (REQUISITOS, ARQUITECTURA, PENDIENTES). Leelos enteros antes de tocar nada.
-- **Quién la programa:** Ber pidió que la haga «su Claude del laburo» (otra sesión). Esta charla solo dejó las ideas.
+- **Quién la programa:** «su Claude del laburo» (sesión en la nube). La charla que dejó las ideas no programa.
+- **Descarga:** https://github.com/bersoage/Orejon/releases/latest/download/Orejon.apk
+- **Compilar y publicar:** igual que FlareBelt: push a `main` → Actions compila, firma y publica `beta-N`. Firma en 4 secretos del repo (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`=`orejon`, `KEY_PASSWORD`); el `.jks` lo tiene Ber en su Drive, nunca en el repo.
+- **Compilar en la nube:** sin SDK de Android en el contenedor; bajarlo de dl.google.com (entorno «Android recauchutado» lo permite): cmdline-tools + `platforms;android-35` + `build-tools;35.0.0`, `local.properties` con `sdk.dir`. Emulador sin KVM anda con `ANDROID_I_WANT_MY_TCG=yes -accel off` (lento, ~5 min en bootear).
 
 ## Estado
-- **2026-12-11:** repo creado con las ideas. **Sin código.** Antes de la beta 1, preguntarle a Ber las decisiones de `docs/PENDIENTES.md`.
+- **2026-12-11:** repo creado con las ideas.
+- **2026-12-11 · beta 1:** escuchar en vivo (mic del teléfono → auriculares), volumen con tope, rampa, limitador, servicio en primer plano, avisos visuales, actualizador y Acerca de. Inglés y español.
+  Código: `audio/Engine.kt` (hilo de audio), `audio/Dsp.kt` (limitador, rampa; con tests), `audio/Routes.kt`, `ListenService.kt`, `Live.kt` (estado compartido), `ui/`.
+- Decisiones de `docs/PENDIENTES.md`: 1, 2 y 9 provisorias con la recomendada; el resto sin contestar.
 
 ## Puntos delicados (resumen; detalle en ARQUITECTURA)
 - Micrófono Bluetooth clásico = calidad de llamada (8/16 kHz). LE Audio, mejor si el auricular lo tiene.

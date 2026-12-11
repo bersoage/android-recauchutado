@@ -2,6 +2,15 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · Orejón · beta 1: escuchar en vivo (Claude, Orejón 1)
+Ber: «hacé la beta 1» (antes de contestar las 10 preguntas de `docs/PENDIENTES.md`).
+- **Beta 1** (51acd7e): Kotlin + Compose, `app.orejon`, minSdk 28. Botón gigante ESCUCHAR/PARAR con anillo medidor; mic del teléfono (`MIC`) → auriculares (cable > USB-C > Bluetooth) con `AudioRecord`/`AudioTrack` de baja latencia; volumen con tope (raya roja, se cambia en Ajustes), rampa de 300 ms y limitador fijo a -3 dBFS siempre prendido; servicio en primer plano tipo micrófono con «Parar»; sin auriculares no arranca; si se desconectan, pausa y avisa (franja, notificación y vibración); aviso de volumen alto una vez. Ajustes: tope, actualizador (copiado de FlareBelt) y Acerca de. Inglés y español.
+- Provisorio con la opción recomendada (anotado en `docs/PENDIENTES.md` del repo): 1 minSdk 28, 2 pausar y avisar, 9 diseño (oscuro/claro, acento naranja, ícono de oreja con ondas).
+- Firma: keystore nuevo generado en la sesión (Ber estaba en el laburo sin admin, eligió esa opción); Ber cargó los 4 secretos a mano en GitHub y lo guarda en su Drive. Desde la nube no se pueden cargar secretos (`gh` sin sesión).
+- Compila, 5 tests JVM (limitador y rampa) pasan. En emulador: arranca, escucha, para, avisa sin auriculares; sin crash. No se probó el sonido real ni la latencia.
+- Ojo: el repo es privado → el actualizador de la app no ve las betas y el link pide estar logueado. Recomendado hacerlo público (Ber no decidió).
+- El acceso de la app de Claude a Orejon se cayó a mitad de la charla; volvió cuando Ber lo agregó en github.com/settings/installations.
+
 ## 2026-12-11 · Orejón · charla nueva (Claude)
 - Nació **Orejón**: audífono de emergencia para cuando Ber se olvida los audífonos (micrófono del teléfono o Bluetooth → auriculares, con mejoras y subtítulos).
 - Se creó el repo privado `bersoage/Orejon` con `CLAUDE.md`, README y `docs/` (REQUISITOS, ARQUITECTURA, PENDIENTES). Sin código.

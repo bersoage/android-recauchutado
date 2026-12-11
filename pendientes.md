@@ -220,7 +220,10 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 
 ## Orejón
 - [x] Crear el repo `bersoage/Orejon` con las ideas en `docs/` (2026-12-11).
-- [ ] Contestar las 10 decisiones de `docs/PENDIENTES.md` del repo (minSdk, subtítulos, diseño, etc.).
 - [ ] ¿Qué Android tiene el Xiaomi de Ber? (define cómo se hacen los subtítulos).
-- [ ] Beta 1: botón ESCUCHAR, mic del teléfono → auriculares, volumen con tope y limitador, actualizador.
-- [ ] Copiar el workflow de FlareBelt y cargar los 4 secretos de firma (keystore nuevo, fuera del repo).
+- [x] Beta 1: botón ESCUCHAR, mic del teléfono → auriculares, volumen con tope y limitador, actualizador (2026-12-11).
+- [x] Copiar el workflow de FlareBelt y cargar los 4 secretos de firma (2026-12-11, Ber los cargó a mano).
+- [ ] Probar la beta 1: ¿se oye?, ¿cuánto atraso?, ¿el anillo se mueve?, pantalla apagada, desenchufar auriculares, ¿el tope alcanza?
+- [ ] ¿Repo público? (si sigue privado, el actualizador no ve las betas).
+- [ ] Contestar las otras decisiones de `docs/PENDIENTES.md` (1, 2 y 9 quedaron provisorias con la recomendada).
+- [ ] Beta 2: elegir entrada y salida, micrófono Bluetooth (SCO y LE Audio), avisos de atraso y acople.

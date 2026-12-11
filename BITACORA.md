@@ -2,6 +2,13 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · Orejón · beta 5: sonido más limpio + balance (Claude, Orejón 1)
+Ber: «hace las 2» (cartel claro en vez del 404 + sonido más limpio y balance). A mitad de camino avisó: «tiene mucho filtro anti ruido, se escucha bien lo que está cerca y lo lejos nada».
+- **Beta 5** (a680d66): reductor de ruido con interruptor, **apagado por defecto**: apagado, el micrófono del teléfono/USB va crudo (`UNPROCESSED` si el equipo lo tiene, si no `MIC`) y oye lo lejano; prendido, `VOICE_RECOGNITION` + `NoiseSuppressor` del sistema (reinicia el audio). Bluetooth sigue con `VOICE_RECOGNITION`. Silencio limpio (expansor 1:3 bajo -50 dBFS, hasta -24 dB; apagado por defecto). Atajos de EQ Voces/Agudos+/Calle/Plano (biquads RBJ). En Ajustes: cortar retumbe (pasa altos 100 Hz, prendido) y balance I/D (solo baja el otro lado). Cadena: graves → EQ → silencio → volumen → limitador → balance.
+- Actualizador: si GitHub da 404 (repo privado) lo dice claro en vez de «404». Hacer público el repo lo tiene que hacer Ber (Settings → Change visibility).
+- Compila, 14 tests JVM pasan (5 nuevos: EQ, estantes, silencio limpio, balance). Emulador: escucha con fuente cruda y con reductor, cambia EQ en vivo, Ajustes bien; sin crash. No se probó en el teléfono.
+- Ojo: el micrófono de un auricular Bluetooth trae su propio filtro de cerca (en el firmware): eso no se puede apagar desde Android.
+
 ## 2026-12-11 · Orejón · beta 4: Bluetooth sin filtros de llamada (Claude, Orejón 1)
 Ber probó la 3: con el micrófono del FiiO BTR13 «casi no hay latencia», pero «se escucha horrible». «Hacelo».
 - **Beta 4** (23831ca): micrófono Bluetooth con `VOICE_RECOGNITION` (antes `VOICE_COMMUNICATION`, con cancelación de eco/ruido de llamada) y `setPreferredDevice` a la entrada SCO/LE (`Routes.btMicInput`). `BandMeter` (pasa altos Butterworth de orden 8 a 6 y 11 kHz) mide del sonido si llegan ≈8 kHz, ≈16 kHz o banda completa; se muestra con micrófonos que no son el del teléfono. 4 tests nuevos.

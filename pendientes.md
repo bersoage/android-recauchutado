@@ -232,6 +232,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [x] Probar la beta 3: el micrófono del BTR13 conecta y casi no atrasa, pero suena horrible.
 - [x] Beta 4: Bluetooth sin filtros de llamada + calidad medida en pantalla (2026-12-11).
 - [ ] Probar la beta 4: ¿suena mejor el BTR13? ¿Qué calidad marca (8, 16 o completa)? ¿Aparece «USB» con el BTR13 por cable?
-- [ ] ¿Repo público o cartel claro en vez del 404 del actualizador? (Ber no contestó).
-- [ ] Propuesto, sin «hacelo»: sonido más limpio (reductor de ruido, compuerta de silencio, filtro de graves, atajos de EQ) + balance izquierda/derecha. Ber: «mucho ruido, faltan modificadores» y «necesitamos balance».
+- [x] Cartel claro en vez del 404 del actualizador (beta 5). Falta que Ber haga público el repo (lo tiene que tocar él).
+- [x] Beta 5: sonido más limpio (reductor con interruptor, silencio limpio, cortar retumbe, EQ) + balance (2026-12-11).
+- [ ] Probar la beta 5: con el reductor apagado, ¿se oye lo lejano? ¿Qué atajo de EQ sirve? ¿Silencio limpio ayuda o corta palabras? ¿Balance?
 - [ ] Después: elegir salida, aviso de acople.

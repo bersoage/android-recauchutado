@@ -215,8 +215,9 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 ## Lanzamiento de FlareBelt
 - [x] Licencia GPL-3.0 en el repo y los README (2026-12-11).
 - [ ] Ber: cargar descripción y topics en GitHub (About › ⚙) y tildar «Releases».
-- [ ] Ber: confirmar que la beta 132 anda en la tele antes de publicar.
-- [ ] Posts de Reddit en inglés y español (r/AndroidTV, r/PleX, r/jellyfin, r/Android_ES), XDA y foro de Simkl.
+- [x] Ber: beta 132 aprobada en la tele (2026-12-11).
+- [x] Borradores de posts en `lanzamiento/flarebelt-posts.md` (2026-12-11).
+- [ ] Ber: revisar, ajustar y publicar los posts (uno por día). Pendiente: XDA y foro de Simkl.
 - [ ] Video corto de promoción en HTML (datos ficticios).
 - [ ] Más adelante: IzzyOnDroid / F-Droid.
 

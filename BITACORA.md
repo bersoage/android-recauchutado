@@ -2,6 +2,10 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · FlareBelt · borradores de posts de lanzamiento (Claude, charla del hub)
+Ber aprobó la beta 132 en la tele («132 aprobada»).
+- Borradores en [lanzamiento/flarebelt-posts.md](lanzamiento/flarebelt-posts.md): r/AndroidTV, r/jellyfin / r/PleX (inglés) y r/Android_ES / r/argentina (español), más título para Show HN. Falta que Ber los revise y los publique él (Reddit: sin clave ni automatización).
+
 ## 2026-12-11 · FlareBelt · licencia GPL-3.0 y plan de lanzamiento (Claude, charla del hub)
 Ber quiere mostrar FlareBelt al mundo. «Empecemos» y «gpl».
 - **Licencia GPL-3.0** agregada al repo (`LICENSE` + sección «License / Licencia» en los dos README), rama `claude/festive-babbage-x1sae4`.

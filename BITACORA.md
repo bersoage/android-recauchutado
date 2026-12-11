@@ -2,6 +2,11 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · FlareBelt · primer post y rebote en r/droidappshowcase (Claude, charla del hub)
+Ber publicó en r/droidappshowcase pegando el README entero; el bot `domain-guard` lo sacó por un link a simkl.com.
+- Causa: lista de dominios aprobados del sub. Solución: editar y sacar los links (dejar «Simkl» como texto) o repostear con el borrador corto, que lleva solo `github.com/bersoage/FlareBelt`. Borrador guardado en [lanzamiento/flarebelt-posts.md](lanzamiento/flarebelt-posts.md).
+- Lección para los otros subs: leer las reglas y la wiki de dominios antes de postear; no pegar el README entero.
+
 ## 2026-12-11 · FlareBelt · videos en la portada del repo (Claude, charla del hub)
 Ber: «los videos promocionales a la portada y descripción».
 - Los dos horizontales (`design/promo/flarebelt-promo-en.mp4` y `-es.mp4`, ~14 MB c/u) van en `design/promo/` de FlareBelt y salen arriba de todo en `README.md` (inglés) y `README.es.md` (español), con un `<video>` y un link de respaldo. Los verticales no se suben (son para redes). Rama `claude/festive-babbage-x1sae4`; sale en `main` cuando Ber haga el merge.

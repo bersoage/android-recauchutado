@@ -77,3 +77,32 @@ Pruebo cada beta yo en mi tele.
 
 ## Título corto para Hacker News (opcional)
 `Show HN: FlareBelt – local video library for Android TV with Simkl sync (GPL-3.0)`
+
+---
+
+## r/droidappshowcase (inglés) — versión sin links raros
+El 2026-12-11 un bot (`domain-guard`) sacó el post de Ber por llevar un link a simkl.com. Solo se deja el link de GitHub, sin `https://`. Nada de links a Simkl, TMDb ni PayPal. Subir el video horizontal en inglés y 3 o 4 capturas, y mirar si el sub pide flair.
+
+**Title:** FlareBelt: a free, ad-free library for your local movies & TV shows on Android TV (Simkl sync, 13 languages)
+
+**Body:**
+
+Hi! I'm a solo dev from Argentina. I liked NOVA Video Player's library idea but got tired of its flaws, so I built FlareBelt.
+
+What it does:
+- Indexes your mkv/mp4 files from the TV, USB drives/SD cards and a PC on your network (SMB)
+- Matches them with TMDb: posters, backdrops, cast, collections. If it gets one wrong, fix one episode and the whole show is fixed
+- Never deletes what it can't see: PC off or USB unplugged = "offline", not "gone"
+- Rename or move a file and it's still recognized, no duplicates
+- Real two-way Simkl sync, with an offline queue
+- HDR10+, Dolby Vision and Atmos badges on every file
+- Built for the remote: focus never jumps to the side menu. Also works on phones, with 4 widgets
+- 13 languages. Free, no ads, open source (GPL-3.0)
+
+It plays with an external player. I recommend JustAnotherPlayer, same author, which can auto-translate embedded subtitles offline.
+
+Status: beta. I use it every day and test each beta on my own Android TV. Updates arrive by themselves.
+
+Download and source: github.com/bersoage/FlareBelt
+
+Feedback and bug reports welcome, I read everything.

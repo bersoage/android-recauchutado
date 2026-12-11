@@ -2,6 +2,11 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · Orejón · beta 3: elegir el micrófono (Claude, Orejón 1)
+Ber probó la 2: «anda», pero «mucho ruido, faltan modificadores de audio». Igual pidió primero «quiero poder usar el micrófono del fiio» (beta 3 ya aprobada). También pidió balance (propuesto para después, sin «hacelo»).
+- **Beta 3** (ed6c027): selector «Escuchar desde» (teléfono, USB-C, cable, Bluetooth), guardado en Prefs. Bluetooth en modo llamada: Android 12+ `setCommunicationDevice` (prefiere LE Audio), antes `startBluetoothSco` esperando `SCO_AUDIO_STATE_CONNECTED`; `Bt.off` siempre al terminar. Fuente `VOICE_COMMUNICATION` para Bluetooth; si micrófono y salida son el mismo Bluetooth, salida `USAGE_VOICE_COMMUNICATION` y aviso de atraso. Todo el arranque pasa al hilo de audio. Si el elegido no está, usa el del teléfono y avisa; si se desconecta, pausa. 3 s de gracia al arrancar (el modo llamada mueve dispositivos). Permisos: MODIFY_AUDIO_SETTINGS, BLUETOOTH (≤30), BLUETOOTH_CONNECT (se pide al elegir Bluetooth).
+- Compila, tests JVM pasan, emulador: el menú y el micrófono del teléfono andan. **El Bluetooth no se pudo probar** (el emulador no tiene).
+
 ## 2026-12-11 · Orejón · beta 2: menos atraso (Claude, Orejón 1)
 Ber probó la 1: «hay mucha latencia». Usa un FiiO BTR13 (Bluetooth, también placa USB-C). Pidió el micrófono Bluetooth; se priorizó el atraso. «Hacelo».
 - **Beta 2** (da6ea3d): reconoce placas USB-C (`TYPE_USB_DEVICE`/`USB_ACCESSORY`; antes el BTR13 por cable daba «Sin auriculares»). Cola de salida propia de 2 bloques que crece de a uno con cada corte; si la cola o el micrófono se atrasan, se tira lo viejo (no se confía en `bufferSizeInFrames`: el emulador lo ignora). Micrófono `VOICE_RECOGNITION`, siempre el del teléfono. Atraso aproximado en pantalla (timestamps de `AudioRecord` y `AudioTrack`).

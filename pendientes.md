@@ -228,4 +228,7 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
 - [ ] Contestar las otras decisiones de `docs/PENDIENTES.md` (1, 2 y 9 quedaron provisorias con la recomendada).
 - [x] Beta 2: menos atraso + placas USB-C (2026-12-11).
 - [ ] Probar la beta 2: atraso en ms por Bluetooth (BTR13) y por cable USB-C; ¿se corta el sonido?
-- [ ] Beta 3: micrófono Bluetooth (el del BTR13), a distancia o todo en el mismo auricular, con aviso de atraso. Después: elegir salida, aviso de acople.
+- [x] Beta 3: elegir micrófono, incluido Bluetooth (BTR13) y USB-C (2026-12-11).
+- [ ] Probar la beta 3: micrófono del BTR13 por Bluetooth (¿conecta?, ¿la salida queda en el BTR13?, atraso) y, si aparece, por USB-C.
+- [ ] Propuesto, sin «hacelo»: sonido más limpio (reductor de ruido, compuerta de silencio, filtro de graves, atajos de EQ) + balance izquierda/derecha. Ber: «mucho ruido, faltan modificadores» y «necesitamos balance».
+- [ ] Después: elegir salida, aviso de acople.

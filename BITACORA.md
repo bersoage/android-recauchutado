@@ -7,6 +7,7 @@ Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Format
 - Se creó el repo privado `bersoage/Orejon` con `CLAUDE.md`, README y `docs/` (REQUISITOS, ARQUITECTURA, PENDIENTES). Sin código.
 - Ficha nueva: [apps/orejon.md](apps/orejon.md).
 - Decisiones de Ber: el nombre «Orejón» («me gusta»); la programa «su Claude del laburo» con estas ideas.
+
 ## 2026-12-10 · FlareBelt · beta 132: abrir videos grandes por red vuelve a ser rápido (Claude, FlareBelt 5)
 Ber: con la 131 «más estable pero entra más lento a videos grandes». «Hacelo».
 - Causa: desde la 130 cada pedido leía 8 MB por adelantado; al abrir un MKV Just hace varios pedidos chicos y cada uno traía 8 MB de la PC.

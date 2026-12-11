@@ -212,6 +212,14 @@ Cada charla tacha lo que hace (`- [x]`) y suma lo nuevo.
   - [x] JustAnotherPlayer (README, 2026-12-10)
   - [ ] Probar el cartel nuevo en G2B 20, Q'App 28 y JAP 22 (en la tele, los QR de JAP con PayPal primero y logos).
 
+## Lanzamiento de FlareBelt
+- [x] Licencia GPL-3.0 en el repo y los README (2026-12-11).
+- [ ] Ber: cargar descripción y topics en GitHub (About › ⚙) y tildar «Releases».
+- [ ] Ber: confirmar que la beta 132 anda en la tele antes de publicar.
+- [ ] Posts de Reddit en inglés y español (r/AndroidTV, r/PleX, r/jellyfin, r/Android_ES), XDA y foro de Simkl.
+- [ ] Video corto de promoción en HTML (datos ficticios).
+- [ ] Más adelante: IzzyOnDroid / F-Droid.
+
 ## Herramientas
 - [ ] graphify en el script de arranque del entorno "Android recauchutado" (Ber aprueba el cartel). Ver [herramientas/graphify.md](herramientas/graphify.md).
 - [ ] Pasar los `; private set` a dos renglones en FlareBelt y GestuBernS para que graphify lea bien Kotlin (esperar "hacelo").

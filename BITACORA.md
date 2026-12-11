@@ -2,6 +2,12 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-11 · FlareBelt · licencia GPL-3.0 y plan de lanzamiento (Claude, charla del hub)
+Ber quiere mostrar FlareBelt al mundo. «Empecemos» y «gpl».
+- **Licencia GPL-3.0** agregada al repo (`LICENSE` + sección «License / Licencia» en los dos README), rama `claude/festive-babbage-x1sae4`.
+- El proxy de la sesión no deja cambiar descripción ni topics del repo: los carga Ber a mano (texto en inglés pasado en la charla).
+- Plan acordado: vidriera del repo, video corto de 30–60 s, posts en Reddit/XDA/foro de Simkl, después IzzyOnDroid/F-Droid. Falta que Ber confirme que la beta 132 anda en la tele antes de salir.
+
 ## 2026-12-11 · Orejón · beta 2: menos atraso (Claude, Orejón 1)
 Ber probó la 1: «hay mucha latencia». Usa un FiiO BTR13 (Bluetooth, también placa USB-C). Pidió el micrófono Bluetooth; se priorizó el atraso. «Hacelo».
 - **Beta 2** (da6ea3d): reconoce placas USB-C (`TYPE_USB_DEVICE`/`USB_ACCESSORY`; antes el BTR13 por cable daba «Sin auriculares»). Cola de salida propia de 2 bloques que crece de a uno con cada corte; si la cola o el micrófono se atrasan, se tira lo viejo (no se confía en `bufferSizeInFrames`: el emulador lo ignora). Micrófono `VOICE_RECOGNITION`, siempre el del teléfono. Atraso aproximado en pantalla (timestamps de `AudioRecord` y `AudioTrack`).

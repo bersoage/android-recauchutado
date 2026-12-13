@@ -2,6 +2,11 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-13 · FlareBelt · beta 134: la ficha no corta el título en la tele chica (Claude, FlareBelt)
+- En una Android TV vieja (poca resolución) el título y la primera línea de la ficha de película quedaban cortados: Compose corría la pantalla para acomodar «Reproducir». Ahora, con el foco en los botones de arriba, la ficha vuelve al tope y baja solo lo justo si los botones no entran (`Levels.kt`, `FichaScroll`). Compila; no se vio en la tele vieja.
+- Releases: a pedido de Ber se borraron las releases beta-1 a beta-130 (quedan 131-133; las etiquetas siguen). Efecto colateral: CI numeraba contando releases y publicó una "beta-4" sobre la etiqueta vieja; se borró (0 descargas), la 133 volvió a ser la última, y CI ahora numera por la etiqueta beta-N más alta + 1 (`build.yml`).
+- Descargas al 2026-12-12: 284 en total; beta 132 con 19 (unas 17 ajenas), 3 estrellas de cuentas desconocidas, 33 visitantes únicos en 14 días, 1 desde Reddit.
+
 ## 2026-12-11 · Orejón · beta 5: sonido más limpio + balance (Claude, Orejón 1)
 Ber: «hace las 2» (cartel claro en vez del 404 + sonido más limpio y balance). A mitad de camino avisó: «tiene mucho filtro anti ruido, se escucha bien lo que está cerca y lo lejos nada».
 - **Beta 5** (a680d66): reductor de ruido con interruptor, **apagado por defecto**: apagado, el micrófono del teléfono/USB va crudo (`UNPROCESSED` si el equipo lo tiene, si no `MIC`) y oye lo lejano; prendido, `VOICE_RECOGNITION` + `NoiseSuppressor` del sistema (reinicia el audio). Bluetooth sigue con `VOICE_RECOGNITION`. Silencio limpio (expansor 1:3 bajo -50 dBFS, hasta -24 dB; apagado por defecto). Atajos de EQ Voces/Agudos+/Calle/Plano (biquads RBJ). En Ajustes: cortar retumbe (pasa altos 100 Hz, prendido) y balance I/D (solo baja el otro lado). Cadena: graves → EQ → silencio → volumen → limitador → balance.

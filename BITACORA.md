@@ -2,6 +2,10 @@
 
 Cada charla agrega su entrada **arriba de todo** (lo más nuevo primero). Formato en [LEER-PRIMERO.md](LEER-PRIMERO.md).
 
+## 2026-12-18 · FlareBelt · beta 135: el control llega a los botones de cada carpeta (Claude, FlareBelt)
+- En Ajustes › Fuentes, Explorar/Escanear/Quitar de cada carpeta están a la derecha y "Agregar desde la TV" / "Agregar carpeta" a la izquierda: con arriba/abajo el control los salteaba (pasaba directo de un agregar al otro). Ahora se encadenan a mano con focusProperties: agregar ↔ Explorar de la carpeta vecina (`SourcesUi.kt`). Compila; no se vio en la tele.
+- También 2026-12-14: licencia GPL-3.0 en el repo (sin beta, [skip ci]) para la ficha de AlternativeTo que cargó Ber (pendiente de aprobación).
+
 ## 2026-12-13 · FlareBelt · beta 134: la ficha no corta el título en la tele chica (Claude, FlareBelt)
 - En una Android TV vieja (poca resolución) el título y la primera línea de la ficha de película quedaban cortados: Compose corría la pantalla para acomodar «Reproducir». Ahora, con el foco en los botones de arriba, la ficha vuelve al tope y baja solo lo justo si los botones no entran (`Levels.kt`, `FichaScroll`). Compila; no se vio en la tele vieja.
 - Releases: a pedido de Ber se borraron las releases beta-1 a beta-130 (quedan 131-133; las etiquetas siguen). Efecto colateral: CI numeraba contando releases y publicó una "beta-4" sobre la etiqueta vieja; se borró (0 descargas), la 133 volvió a ser la última, y CI ahora numera por la etiqueta beta-N más alta + 1 (`build.yml`).
